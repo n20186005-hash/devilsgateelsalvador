@@ -11,7 +11,6 @@ export type Place = {
   group: 'panchimalco' | 'historic' | 'metro' | 'daytrip';
   kind: 'park' | 'square' | 'church' | 'museum' | 'outdoor' | 'town' | 'culture';
   source: string;
-  map?: string;
   photo?: string;
   photoSource?: string;
   description: Localized;
@@ -20,12 +19,16 @@ export type Place = {
   nextStop: Localized;
   hours?: Localized;
   fees?: Localized;
-  manager?: string;
+  background: Localized;
+  photoTip: Localized;
+  management: Localized;
+  managementSource: string;
+  visitFaq: Record<SiteLocale, { question: string; answer: string }>;
 };
 export const places: Place[] = placesData as Place[];
 
 export function mapUrl(place: Place) {
-  return place.map ?? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.localName + ', ' + place.area + ', El Salvador')}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.localName + ', ' + place.area + ', El Salvador')}`;
 }
 
 export function nearbyMetadata(locale: SiteLocale, path: string, title: string, description: string, photo?: string): Metadata {

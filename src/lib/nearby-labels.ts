@@ -2,7 +2,7 @@ export const labels = {
   en: {
     title: 'Places to visit near Devil’s Gate', intro: 'Start with the hill country around Panchimalco, then choose a walk through San Salvador or a separate day trip.',
     home: 'Devil’s Gate guide', directory: 'All nearby places', map: 'Open in Google Maps', reviews: 'Visitor reviews', readReviews: 'Read reviews for this place on Google Maps',
-    about: 'About the site', operator: 'Management', basics: 'Practical information', location: 'Entrance or area', localName: 'Local name', type: 'Type',
+    about: 'About', operator: 'Management and visitor information', background: 'History and what to look for', basics: 'Practical information', location: 'Entrance or area', localName: 'Local name', type: 'Type',
     hours: 'Opening hours', admission: 'Admission', transport: 'Getting there', route: 'How to explore', photo: 'Photo stop', photoSource: 'Photo source', plan: 'Plan the visit',
     faq: 'Frequently asked questions', source: 'Visitor information', related: 'More places in this area',
     when: 'When can I visit?', cost: 'How much does it cost?', where: 'What should I enter in my map?', what: 'What should I look for first?', next: 'Where can I go next?',
@@ -16,7 +16,7 @@ export const labels = {
   es: {
     title: 'Lugares que visitar cerca de la Puerta del Diablo', intro: 'Empieza por las alturas de Panchimalco y sigue con un paseo por San Salvador o una excursión aparte.',
     home: 'Guía de la Puerta del Diablo', directory: 'Todos los lugares cercanos', map: 'Abrir en Google Maps', reviews: 'Opiniones de visitantes', readReviews: 'Lee las opiniones de este lugar en Google Maps',
-    about: 'Sobre el lugar', operator: 'Administración', basics: 'Información práctica', location: 'Entrada o sector', localName: 'Nombre local', type: 'Tipo',
+    about: 'Acerca de', operator: 'Gestión e información para visitantes', background: 'Historia y detalles para observar', basics: 'Información práctica', location: 'Entrada o sector', localName: 'Nombre local', type: 'Tipo',
     hours: 'Horario de visita', admission: 'Entrada', transport: 'Cómo llegar', route: 'Cómo recorrer el lugar', photo: 'Punto para fotos', photoSource: 'Origen de la foto', plan: 'Organiza tu visita',
     faq: 'Preguntas frecuentes', source: 'Información para visitantes', related: 'Más lugares en esta zona',
     when: '¿Cuándo puedo ir?', cost: '¿Cuánto cuesta la visita?', where: '¿Qué destino busco en el mapa?', what: '¿En qué me fijo primero?', next: '¿Qué puedo visitar después?',
@@ -30,7 +30,7 @@ export const labels = {
   zh: {
     title: '魔鬼之门周边景点', intro: '先游览潘奇马尔科山区，再选一段圣萨尔瓦多市区步行路线，或另留时间去郊外。',
     home: '魔鬼之门游览指南', directory: '全部周边景点', map: '在 Google 地图中打开', reviews: '游客评价', readReviews: '查看该景点的 Google 地图评价',
-    about: '关于景点', operator: '管理主体', basics: '基础信息', location: '入口或所在区域', localName: '当地名称', type: '景点类型',
+    about: '关于', operator: '管理主体与参观信息', background: '历史背景与观察重点', basics: '基础信息', location: '入口或所在区域', localName: '当地名称', type: '景点类型',
     hours: '开放时间', admission: '门票与费用', transport: '交通方式', route: '游览路线', photo: '拍照机位', photoSource: '照片出处', plan: '行程与住宿',
     faq: '常见问题', source: '游览信息', related: '同一区域更多景点',
     when: '什么时间可以去？', cost: '参观要花多少钱？', where: '地图导航要搜哪里？', what: '刚到时先看哪里？', next: '下一站可以去哪里？',

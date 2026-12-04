@@ -65,6 +65,7 @@ export default async function NearbyPlacePage({ params }: Props) {
     [t.where, place.arrival[locale]],
     [t.what, place.highlight[locale]],
     [t.next, place.nextStop[locale]],
+    [place.visitFaq[locale].question, place.visitFaq[locale].answer],
   ];
 
   return (
@@ -87,9 +88,12 @@ export default async function NearbyPlacePage({ params }: Props) {
         </div>
         <article className="section-padding">
           <div className="max-w-4xl mx-auto space-y-10">
-            <Section title={t.about}>
-              <p>{description}</p>
-              {place.manager && <p><strong>{t.operator}</strong> · {place.manager}</p>}
+            <Section title={`${t.about}${locale === 'zh' ? '' : ' '}${name}`}>
+              <p>{place.management[locale]}</p>
+              <p>{place.background[locale]}</p>
+              <p><a className="underline" href={place.managementSource}>{t.operator}</a></p>
+            </Section>
+            <Section title={t.background}>
               <p>{place.highlight[locale]}</p>
               {place.photo && (
                 <figure className="mt-5">
@@ -118,9 +122,11 @@ export default async function NearbyPlacePage({ params }: Props) {
               <ol className="list-decimal pl-6 space-y-2">
                 <li>{place.arrival[locale]}</li>
                 <li>{place.highlight[locale]}</li>
+                <li>{place.nextStop[locale]}</li>
               </ol>
             </Section>
-            <Section title={t.plan}><p>{place.nextStop[locale]}</p><p>{t.stay[place.group]}</p></Section>
+            <Section title={t.photo}><p>{place.photoTip[locale]}</p></Section>
+            <Section title={t.plan}><p>{t.stay[place.group]}</p></Section>
             <div id="visitor-reviews" className="scroll-mt-24">
               <Section title={t.reviews}><p><a href={map} className="underline">{t.readReviews}</a></p></Section>
             </div>

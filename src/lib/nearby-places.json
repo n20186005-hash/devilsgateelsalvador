@@ -31,9 +31,38 @@
       "es": "Añade Balboa para caminar entre árboles al regresar a San Salvador.",
       "zh": "回圣萨尔瓦多的路上可加一站巴尔博亚公园。"
     },
-    "map": "https://maps.app.goo.gl/3yqUpYh5xuJnVUs59",
     "photo": "/nearby/panchimalco.webp",
-    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/panchimalco.jpg"
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/panchimalco.jpg",
+    "background": {
+      "en": "Panchimalco traces its roots to a pre-Hispanic settlement. The Flowers and Palms festival continues the town’s tradition of decorating palm fronds with flowers.",
+      "es": "Panchimalco tiene raíces prehispánicas. La fiesta de las Flores y las Palmas mantiene la costumbre de adornar las palmas con flores.",
+      "zh": "潘奇马尔科源自前西班牙时期的聚落。鲜花棕榈节保留了用鲜花装饰棕榈叶的习俗。"
+    },
+    "photoTip": {
+      "en": "Stand across from the church and frame the frontage with the sloping street.",
+      "es": "Desde el lado opuesto del templo encuadra la fachada con la calle en pendiente.",
+      "zh": "站在教堂对面，把正立面与坡街一起取景。"
+    },
+    "managementSource": "https://www.sansalvadorsur.gob.sv/paginas/municipio.html",
+    "management": {
+      "en": "Panchimalco is a district of San Salvador Sur. The municipal government is responsible for district services and public spaces.",
+      "es": "Panchimalco es un distrito de San Salvador Sur. La alcaldía se encarga de los servicios municipales y el espacio público del distrito.",
+      "zh": "潘奇马尔科是圣萨尔瓦多南市下辖行政区。南市政府负责当地市政服务和公共空间。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "Where should a short town walk start?",
+        "answer": "Begin at the colonial church and return by the public cobbled streets around the center."
+      },
+      "es": {
+        "question": "¿Dónde empiezo un paseo corto por el pueblo?",
+        "answer": "Empieza en la iglesia colonial y vuelve por las calles empedradas del centro."
+      },
+      "zh": {
+        "question": "镇上短游从哪里开始？",
+        "answer": "从殖民时期教堂出发，沿镇中心的公共石板街返回。"
+      }
+    }
   },
   {
     "slug": "parque-natural-balboa",
@@ -67,7 +96,6 @@
       "es": "Combínalo con los peñascos de la Puerta del Diablo, al sur de Balboa.",
       "zh": "接着往南到魔鬼之门看巨岩。"
     },
-    "manager": "Instituto Salvadoreño de Turismo (ISTU)",
     "hours": {
       "en": "Daily 06:00–22:00 on the ISTU schedule. Vehicle entry has its own cutoff.",
       "es": "Todos los días de 06:00 a 22:00 según el ISTU. El ingreso vehicular tiene su propio cierre.",
@@ -79,7 +107,37 @@
       "zh": "步行入园免费，小型车停车 2 美元，大型车 3 美元。"
     },
     "photo": "/nearby/parque-natural-balboa.webp",
-    "photoSource": "https://diarioelsalvador.media/2025/10/WhatsApp-Image-2025-10-26-at-7.34.41-AM.jpeg"
+    "photoSource": "https://diarioelsalvador.media/2025/10/WhatsApp-Image-2025-10-26-at-7.34.41-AM.jpeg",
+    "background": {
+      "en": "Opened in 1949, Balboa was an early Salvadoran tourist park. Its obelisk, maze and picnic areas show how the wooded grounds were laid out for public recreation.",
+      "es": "Inaugurado en 1949, Balboa fue uno de los primeros parques turísticos del país. El obelisco, el laberinto y los merenderos muestran cómo se organizó el bosque para el paseo público.",
+      "zh": "巴尔博亚公园于1949年开放，是萨尔瓦多早期的旅游公园。方尖碑、迷宫和野餐区体现了林地如何被规划为公共游憩空间。"
+    },
+    "photoTip": {
+      "en": "Frame the entrance obelisk from the pedestrian side, keeping the road clear.",
+      "es": "Encuadra el obelisco desde el lado peatonal, sin ocupar la calzada.",
+      "zh": "从行人一侧拍入口方尖碑，避开车道。"
+    },
+    "management": {
+      "en": "This site is managed by the Salvadoran Tourism Institute (ISTU).",
+      "es": "El lugar está a cargo de el Instituto Salvadoreño de Turismo (ISTU).",
+      "zh": "这里由萨尔瓦多旅游局（ISTU）负责管理。"
+    },
+    "managementSource": "https://istu.gob.sv/parques-naturales/parque-natural-balboa/",
+    "visitFaq": {
+      "en": {
+        "question": "Where can children take a break?",
+        "answer": "Use the picnic areas between the maze and a woodland walk."
+      },
+      "es": {
+        "question": "¿Dónde pueden descansar los niños?",
+        "answer": "Usa los merenderos entre la visita al laberinto y el paseo arbolado."
+      },
+      "zh": {
+        "question": "带孩子在哪里休息？",
+        "answer": "逛完迷宫可在野餐区休息，再走林间步道。"
+      }
+    }
   },
   {
     "slug": "catedral-metropolitana",
@@ -113,7 +171,6 @@
       "es": "Vuelve a cruzar hacia el Palacio Nacional para otra visita.",
       "zh": "回到广场另一侧，可继续参观国家宫。"
     },
-    "manager": "Arquidiócesis de San Salvador",
     "hours": {
       "en": "Plan an interior visit around the cathedral’s services.",
       "es": "Organiza la visita interior alrededor de los oficios de la catedral.",
@@ -125,7 +182,37 @@
       "zh": "免费入内。"
     },
     "photo": "/nearby/catedral-metropolitana.webp",
-    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/CATEDRAL.jpg"
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/CATEDRAL.jpg",
+    "background": {
+      "en": "The present cathedral was consecrated in 1999. The exterior towers draw the eye upward, while the Romero memorial gives the building a distinct role as a place of pilgrimage.",
+      "es": "La catedral actual se consagró en 1999. Las torres conducen la mirada hacia arriba y el memorial de Romero le da al templo un papel especial como lugar de peregrinación.",
+      "zh": "现存主教座堂于1999年祝圣。外部双塔引导视线向上，罗梅罗纪念空间也让这里成为一处朝圣地点。"
+    },
+    "photoTip": {
+      "en": "Use the open square to photograph the whole frontage without tilting the camera sharply.",
+      "es": "Desde la plaza abierta encuadra la fachada completa sin inclinar demasiado la cámara.",
+      "zh": "从广场开阔处拍完整立面，可以少仰一点镜头。"
+    },
+    "management": {
+      "en": "This site is managed by the Archdiocese of San Salvador.",
+      "es": "El lugar está a cargo de la Arquidiócesis de San Salvador.",
+      "zh": "这里由圣萨尔瓦多总教区负责管理。"
+    },
+    "managementSource": "https://centrohistorico.gob.sv/destinos-turisticos/catedral-metropolitana/",
+    "visitFaq": {
+      "en": {
+        "question": "Can I visit during Mass?",
+        "answer": "Plan sightseeing outside Mass so you can visit the memorial without disrupting worship."
+      },
+      "es": {
+        "question": "¿Puedo visitar durante la misa?",
+        "answer": "Haz el recorrido fuera de misa para acercarte al memorial sin interrumpir el culto."
+      },
+      "zh": {
+        "question": "弥撒期间可以进堂参观吗？",
+        "answer": "把观光安排在弥撒之外，方便安静参观纪念空间。"
+      }
+    }
   },
   {
     "slug": "palacio-nacional",
@@ -159,9 +246,38 @@
       "es": "Deja la Biblioteca Nacional como otra parada bajo techo en la misma plaza.",
       "zh": "同一广场边的国家图书馆可以另留时间参观。"
     },
-    "manager": "Ministerio de Cultura de El Salvador",
     "photo": "/nearby/palacio-nacional.webp",
-    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/Palacio-Nacional-Centro-Historico_069114358dd4a3e93855160d5ecbb1e63b1502481f551676ed58fb6db31fc2d1-scaled.jpg"
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/Palacio-Nacional-Centro-Historico_069114358dd4a3e93855160d5ecbb1e63b1502481f551676ed58fb6db31fc2d1-scaled.jpg",
+    "background": {
+      "en": "The early-twentieth-century palace housed national institutions. The courtyard gives you a reference point for reading the wings that once served different functions.",
+      "es": "El palacio de comienzos del siglo XX albergó instituciones nacionales. El patio permite orientarse y distinguir las alas que cumplían diferentes funciones.",
+      "zh": "这座20世纪初的宫殿曾容纳国家机关。以中央庭院为参照，可以辨认过去承担不同职能的各翼。"
+    },
+    "photoTip": {
+      "en": "From Plaza Barrios, line up with the central entrance for an even view of the frontage.",
+      "es": "Desde la Plaza Barrios alinéate con la entrada central para encuadrar la fachada simétrica.",
+      "zh": "在巴里奥斯广场对准中央入口，拍出立面的对称结构。"
+    },
+    "management": {
+      "en": "This site is managed by El Salvador’s Ministry of Culture.",
+      "es": "El lugar está a cargo de el Ministerio de Cultura de El Salvador.",
+      "zh": "这里由萨尔瓦多文化部负责管理。"
+    },
+    "managementSource": "https://centrohistorico.gob.sv/destinos-turisticos/palacio-nacional/",
+    "visitFaq": {
+      "en": {
+        "question": "What can I see from outside?",
+        "answer": "From Plaza Barrios, look for the central entrance and compare the two sides of the palace frontage."
+      },
+      "es": {
+        "question": "¿Qué puedo ver desde fuera?",
+        "answer": "Desde la Plaza Barrios observa la entrada central y compara los dos lados de la fachada."
+      },
+      "zh": {
+        "question": "只在外面能看到什么？",
+        "answer": "从巴里奥斯广场看中央入口，再比较国家宫两侧的立面。"
+      }
+    }
   },
   {
     "slug": "teatro-nacional",
@@ -195,13 +311,42 @@
       "es": "Continúa a la Plaza Libertad para una parada al aire libre después del teatro.",
       "zh": "剧院之后到自由广场走走，换一段室外行程。"
     },
-    "manager": "Ministerio de Cultura de El Salvador",
     "photo": "/nearby/teatro-nacional.webp",
     "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/09/teatro.jpeg",
     "hours": {
       "en": "The historic-center authority lists guided visits Monday to Friday, 08:00–16:00. Performances follow the theatre program.",
       "es": "La autoridad del Centro Histórico indica visitas guiadas de lunes a viernes de 08:00 a 16:00. Las funciones siguen la cartelera.",
       "zh": "历史中心管理机构公布的导览时段为周一至周五 08:00–16:00，演出时间按剧院节目表。"
+    },
+    "background": {
+      "en": "The theatre opened in 1917. Its ceremonial frontage faces Plaza Morazán, and the auditorium reveals the building’s original role as a venue for staged performances.",
+      "es": "El teatro se inauguró en 1917. Su fachada ceremonial mira hacia la Plaza Morazán y la sala muestra su función original de recinto escénico.",
+      "zh": "剧院于1917年启用。礼仪性立面朝向莫拉桑广场，观众厅保留了剧场建筑围绕舞台组织的特点。"
+    },
+    "photoTip": {
+      "en": "Place the plaza statue in the foreground and the theatre behind it.",
+      "es": "Coloca la estatua de la plaza en primer plano y el teatro al fondo.",
+      "zh": "把广场雕像放在前景，以剧院为背景。"
+    },
+    "management": {
+      "en": "This site is managed by El Salvador’s Ministry of Culture.",
+      "es": "El lugar está a cargo de el Ministerio de Cultura de El Salvador.",
+      "zh": "这里由萨尔瓦多文化部负责管理。"
+    },
+    "managementSource": "https://centrohistorico.gob.sv/destinos-turisticos/teatro-nacional/",
+    "visitFaq": {
+      "en": {
+        "question": "Is a performance the same as a guided visit?",
+        "answer": "They follow different schedules. Pick the guided tour for architecture and the theatre program for a show."
+      },
+      "es": {
+        "question": "¿La función y la visita guiada son la misma actividad?",
+        "answer": "Tienen horarios distintos. Elige la visita guiada para conocer el edificio y la cartelera para ver una función."
+      },
+      "zh": {
+        "question": "看演出和参加导览是同一种活动吗？",
+        "answer": "二者分开排期。想了解建筑选导览，想看演出查节目表。"
+      }
     }
   },
   {
@@ -236,9 +381,38 @@
       "es": "Combina la biblioteca con la catedral o el Palacio Nacional en la misma plaza.",
       "zh": "同一广场上的主教座堂和国家宫适合串联游览。"
     },
-    "manager": "Ministerio de Cultura de El Salvador",
     "photo": "/nearby/binaes-biblioteca-nacional-de-el-salvador.webp",
-    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/06/WhatsApp-Image-2025-07-04-at-9.52.09-PM-1-scaled.jpeg"
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/06/WhatsApp-Image-2025-07-04-at-9.52.09-PM-1-scaled.jpeg",
+    "background": {
+      "en": "The modern library opened in 2023. Its glass exterior contrasts with the masonry of the palace and cathedral around Plaza Barrios.",
+      "es": "La biblioteca moderna abrió en 2023. Su exterior acristalado contrasta con la mampostería del palacio y la catedral alrededor de la Plaza Barrios.",
+      "zh": "现代图书馆于2023年开放。玻璃外墙与巴里奥斯广场周围宫殿、教堂的石砌质感形成对比。"
+    },
+    "photoTip": {
+      "en": "From the square, include the library and part of an older façade in one frame.",
+      "es": "Desde la plaza incluye la biblioteca y parte de una fachada histórica en el mismo encuadre.",
+      "zh": "在广场同时拍进图书馆和一角老建筑立面。"
+    },
+    "management": {
+      "en": "This site is managed by El Salvador’s Ministry of Culture.",
+      "es": "El lugar está a cargo de el Ministerio de Cultura de El Salvador.",
+      "zh": "这里由萨尔瓦多文化部负责管理。"
+    },
+    "managementSource": "https://centrohistorico.gob.sv/destinos-turisticos/binaes-biblioteca-nacional-de-el-salvador/",
+    "visitFaq": {
+      "en": {
+        "question": "What can I explore on a short visit?",
+        "answer": "Choose one exhibition or reading area before returning to Plaza Barrios."
+      },
+      "es": {
+        "question": "¿Qué puedo ver en una visita breve?",
+        "answer": "Elige una exposición o un área de lectura antes de volver a la Plaza Barrios."
+      },
+      "zh": {
+        "question": "停留时间短可以看什么？",
+        "answer": "先挑一处展览或阅览区，再回巴里奥斯广场。"
+      }
+    }
   },
   {
     "slug": "plaza-libertad",
@@ -273,7 +447,37 @@
       "zh": "玫瑰圣母堂开放时，可从广场再进教堂参观。"
     },
     "photo": "/nearby/plaza-libertad.webp",
-    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/PLAZA-LIBERTAD-scaled.jpg"
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/PLAZA-LIBERTAD-scaled.jpg",
+    "background": {
+      "en": "The square grew out of the old civic center. The independence monument gives it a vertical focal point, while El Rosario presents a long, low edge beside it.",
+      "es": "La plaza surgió del antiguo núcleo cívico. El monumento a la independencia es su eje vertical y El Rosario dibuja un borde bajo y alargado.",
+      "zh": "广场从旧城公共中心发展而来。独立纪念碑构成垂直焦点，旁边玫瑰圣母堂的低长轮廓与之呼应。"
+    },
+    "photoTip": {
+      "en": "Photograph from the edge nearest El Rosario to set the monument against the square.",
+      "es": "Fotografía desde el borde cercano a El Rosario para situar el monumento dentro de la plaza.",
+      "zh": "从靠玫瑰圣母堂的一侧取景，同时收进纪念碑和广场空间。"
+    },
+    "managementSource": "https://centrohistorico.gob.sv/directorio/?cat_slug=plazas-y-parques",
+    "management": {
+      "en": "The square is a public space in San Salvador’s historic center. APLAN supervises projects for the rehabilitation and upkeep of public spaces in the district.",
+      "es": "La plaza es un espacio público del Centro Histórico de San Salvador. APLAN supervisa proyectos de rehabilitación y mantenimiento de los espacios públicos de la zona.",
+      "zh": "这里是圣萨尔瓦多历史中心的公共空间。历史中心规划局（APLAN）负责监督区内公共空间的修复与维护项目。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "What helps me identify the square?",
+        "answer": "Look for the independence monument and the curved roof of El Rosario nearby."
+      },
+      "es": {
+        "question": "¿Cómo reconozco la plaza?",
+        "answer": "Busca el monumento a la independencia y la cubierta curva de El Rosario."
+      },
+      "zh": {
+        "question": "怎样辨认自由广场？",
+        "answer": "认准独立纪念碑和旁边玫瑰圣母堂的弧形屋顶。"
+      }
+    }
   },
   {
     "slug": "plaza-morazan",
@@ -308,7 +512,37 @@
       "zh": "可以步行续游自由广场，也能把广场安排在剧院演出前后。"
     },
     "photo": "/nearby/plaza-morazan.webp",
-    "photoSource": "https://www.siempretur.com/media/com_jbusinessdirectory/pictures/companies/0/cropped-1622944448.jpeg"
+    "photoSource": "https://www.siempretur.com/media/com_jbusinessdirectory/pictures/companies/0/cropped-1622944448.jpeg",
+    "background": {
+      "en": "The square links the public commemoration of Francisco Morazán with the city’s performance history. Notice how the monument and theatre entrance serve different roles around the same open space.",
+      "es": "La plaza reúne la memoria pública de Francisco Morazán y la historia escénica de la ciudad. Observa cómo el monumento y el acceso al teatro cumplen funciones distintas en un mismo espacio.",
+      "zh": "广场把弗朗西斯科·莫拉桑的公共纪念与城市剧场历史联系起来。留意纪念碑和剧院入口在同一个开放空间中各自的位置。"
+    },
+    "photoTip": {
+      "en": "Step to one side of the statue so its outline stays clear of the theatre doorway.",
+      "es": "Hazte a un lado de la estatua para que su silueta no se superponga con la puerta del teatro.",
+      "zh": "从雕像侧边取景，避免轮廓与剧院入口重叠。"
+    },
+    "managementSource": "https://centrohistorico.gob.sv/directorio/?cat_slug=plazas-y-parques",
+    "management": {
+      "en": "The square is a public space in San Salvador’s historic center. APLAN supervises projects for the rehabilitation and upkeep of public spaces in the district.",
+      "es": "La plaza es un espacio público del Centro Histórico de San Salvador. APLAN supervisa proyectos de rehabilitación y mantenimiento de los espacios públicos de la zona.",
+      "zh": "这里是圣萨尔瓦多历史中心的公共空间。历史中心规划局（APLAN）负责监督区内公共空间的修复与维护项目。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "Where can my group meet before a show?",
+        "answer": "Meet on the square near the Morazán monument, leaving room for the theatre entrance queue."
+      },
+      "es": {
+        "question": "¿Dónde puede reunirse mi grupo antes de una función?",
+        "answer": "Reúnanse en la plaza cerca del monumento a Morazán y dejen espacio para la fila del teatro."
+      },
+      "zh": {
+        "question": "演出前在哪里会合？",
+        "answer": "在广场的莫拉桑纪念像附近会合，给剧院入口的队伍留出空间。"
+      }
+    }
   },
   {
     "slug": "plaza-bolivar",
@@ -343,7 +577,37 @@
       "zh": "接着可到圣心圣殿看教堂建筑。"
     },
     "photo": "/nearby/plaza-bolivar.webp",
-    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/09/PARQUE-SIMON-BOLIVAR-_--scaled.jpg"
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/09/PARQUE-SIMON-BOLIVAR-_--scaled.jpg",
+    "background": {
+      "en": "The monument honors Simón Bolívar within the historic street grid. The modest size of the square makes the relationship between the memorial and surrounding streets easy to see.",
+      "es": "El monumento honra a Simón Bolívar en la trama histórica. La escala de la plaza permite apreciar la relación entre el homenaje y las calles aledañas.",
+      "zh": "纪念像位于旧城街网之中。广场尺度较小，很容易看清纪念设施与周围街道的关系。"
+    },
+    "photoTip": {
+      "en": "Take a wider frame from a corner to show both the monument and the street pattern.",
+      "es": "Desde una esquina toma una vista amplia que muestre el monumento y las calles.",
+      "zh": "在广场一角取广角，把纪念像和街道路网一同拍下。"
+    },
+    "managementSource": "https://centrohistorico.gob.sv/directorio/?cat_slug=plazas-y-parques",
+    "management": {
+      "en": "The square is a public space in San Salvador’s historic center. APLAN supervises projects for the rehabilitation and upkeep of public spaces in the district.",
+      "es": "La plaza es un espacio público del Centro Histórico de San Salvador. APLAN supervisa proyectos de rehabilitación y mantenimiento de los espacios públicos de la zona.",
+      "zh": "这里是圣萨尔瓦多历史中心的公共空间。历史中心规划局（APLAN）负责监督区内公共空间的修复与维护项目。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "Is it a long stop?",
+        "answer": "Treat it as a short monument stop while walking toward the Sacred Heart Basilica."
+      },
+      "es": {
+        "question": "¿Es una parada larga?",
+        "answer": "Haz una parada breve en el monumento durante el paseo hacia la basílica del Sagrado Corazón."
+      },
+      "zh": {
+        "question": "需要在这里停留很久吗？",
+        "answer": "前往圣心圣殿时，可以在纪念像旁作短暂停留。"
+      }
+    }
   },
   {
     "slug": "iglesia-el-rosario",
@@ -383,6 +647,36 @@
       "en": "Monday to Saturday, 09:00–17:00. Sunday morning is reserved around services.",
       "es": "De lunes a sábado de 09:00 a 17:00. El domingo por la mañana la actividad gira en torno a las misas.",
       "zh": "周一至周六 09:00–17:00，周日上午以弥撒安排为主。"
+    },
+    "background": {
+      "en": "Rubén Martínez designed the modern church. The concrete arch shapes the interior and the stained glass gives different parts of the nave their color.",
+      "es": "Rubén Martínez diseñó el templo moderno. El arco de concreto define el interior y los vitrales tiñen distintos sectores de la nave.",
+      "zh": "现代教堂由鲁文·马丁内斯设计。混凝土拱顶塑造内部空间，彩色玻璃则给中殿的不同区域染上颜色。"
+    },
+    "photoTip": {
+      "en": "When photography is permitted, frame the arch from the aisle with the flash off.",
+      "es": "Si permiten fotografiar, encuadra el arco desde el pasillo sin flash.",
+      "zh": "获准拍照时，从过道拍拱顶并关闭闪光灯。"
+    },
+    "managementSource": "https://misas.org/p/iglesia-el-rosario-san-salvador",
+    "management": {
+      "en": "The Dominican friars serve El Rosario. Plan church visits around the community’s worship schedule.",
+      "es": "Los frailes dominicos atienden El Rosario. Organiza la visita al templo en torno a los horarios de culto.",
+      "zh": "玫瑰圣母堂由道明会修士服务。参观可避开堂内礼拜时段。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "Where is the stained glass easiest to see?",
+        "answer": "When the nave is open to visitors, look up from the aisle at the glass set along the arch."
+      },
+      "es": {
+        "question": "¿Desde dónde se ven mejor los vitrales?",
+        "answer": "Cuando la nave esté abierta, mira desde el pasillo hacia los vitrales del arco."
+      },
+      "zh": {
+        "question": "在哪里最容易看清彩窗？",
+        "answer": "中殿开放时，在过道抬头看沿拱顶布置的彩窗。"
+      }
     }
   },
   {
@@ -423,6 +717,36 @@
       "en": "Plan a quiet interior visit outside the published Mass times.",
       "es": "Planea una visita tranquila al interior fuera de los horarios de misa publicados.",
       "zh": "想安静参观内部，可以避开教堂公布的弥撒时段。"
+    },
+    "background": {
+      "en": "The church’s pointed arches and vertically arranged details give the frontage a Gothic character. Follow the lines from the main portal toward the upper windows.",
+      "es": "Los arcos apuntados y los detalles verticales dan a la fachada su carácter gótico. Sigue las líneas desde la portada hasta las ventanas altas.",
+      "zh": "尖拱与竖向装饰给立面带来哥特式特征。可以顺着主门向上观察高窗。"
+    },
+    "photoTip": {
+      "en": "Use a clear stretch of sidewalk to frame the upper arches without blocking the entrance.",
+      "es": "Desde un tramo despejado de acera encuadra los arcos altos y deja libre el acceso.",
+      "zh": "在空旷人行道拍高处尖拱，给出入口留出位置。"
+    },
+    "managementSource": "https://centrohistorico.gob.sv/rutas-turisticas/ruta-religiosa/",
+    "management": {
+      "en": "El Calvario is a Somascan parish. The parish organizes worship in the church.",
+      "es": "El Calvario es una parroquia somasca. La parroquia organiza el culto en el templo.",
+      "zh": "加尔瓦略教堂是索马斯加会堂区，由堂区安排礼拜。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "Which detail should I look for at street level?",
+        "answer": "Start with the pointed outline of the main portal and follow it upward to the windows."
+      },
+      "es": {
+        "question": "¿Qué detalle puedo ver desde la calle?",
+        "answer": "Empieza por el perfil apuntado de la portada y sigue hacia las ventanas."
+      },
+      "zh": {
+        "question": "站在街面先看什么？",
+        "answer": "先看正门的尖拱轮廓，再沿立面往上看窗户。"
+      }
     }
   },
   {
@@ -463,6 +787,36 @@
       "en": "Daily, 06:30–19:00. The church’s service schedule takes priority.",
       "es": "Todos los días de 06:30 a 19:00. Los oficios tienen prioridad.",
       "zh": "每天 06:30–19:00，以教堂礼拜安排优先。"
+    },
+    "background": {
+      "en": "The basilica brings a Gothic silhouette to Calle Arce. Compare the pointed openings at street level with the more delicate details higher up.",
+      "es": "La basílica aporta una silueta gótica a la Calle Arce. Compara los vanos apuntados de abajo con los detalles más finos de la parte alta.",
+      "zh": "圣殿给阿尔塞街带来鲜明的哥特式轮廓。可比较街面附近的尖拱开口与高处更细密的装饰。"
+    },
+    "photoTip": {
+      "en": "Try a vertical frame that follows one side of the frontage from doorway to spire.",
+      "es": "Prueba un encuadre vertical desde la puerta hasta el pináculo de un lado.",
+      "zh": "沿立面一侧竖拍，从门口一直收到尖塔顶端。"
+    },
+    "managementSource": "https://centrohistorico.gob.sv/rutas-turisticas/ruta-religiosa/",
+    "management": {
+      "en": "The Sacred Heart parish serves the basilica and organizes its services.",
+      "es": "La parroquia del Sagrado Corazón atiende la basílica y organiza sus oficios.",
+      "zh": "耶稣圣心堂区负责圣殿的堂务和礼拜安排。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "What makes Calle Arce a useful approach?",
+        "answer": "The street lets you see the frontage as you approach and choose a clear place to pause."
+      },
+      "es": {
+        "question": "¿Por qué conviene llegar por la Calle Arce?",
+        "answer": "La calle permite ver la fachada al acercarte y escoger un punto despejado para detenerte."
+      },
+      "zh": {
+        "question": "为什么宜从阿尔塞街走来？",
+        "answer": "沿这条街靠近时能看到立面，也容易找到不挡路的停留位置。"
+      }
     }
   },
   {
@@ -498,7 +852,37 @@
       "zh": "行程有国家剧院的话，接着朝莫拉桑广场走。"
     },
     "photo": "/nearby/parque-san-jose.webp",
-    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/SAN-JOSE.webp"
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/SAN-JOSE.webp",
+    "background": {
+      "en": "The park preserves the scale of a neighborhood square within the historic grid. Its trees and open edges make it a pause between the surrounding building fronts.",
+      "es": "El parque conserva la escala de una plaza de barrio en la trama histórica. Los árboles y los bordes abiertos crean una pausa entre las fachadas de alrededor.",
+      "zh": "公园保留了旧街网中街区广场的尺度。树木与开敞边缘在密集建筑之间留出一处停顿。"
+    },
+    "photoTip": {
+      "en": "Use a corner of the park to frame a path and one of the adjacent streets together.",
+      "es": "Desde una esquina incluye un sendero y una calle aledaña en el mismo encuadre.",
+      "zh": "在公园转角把步道和相邻街道一起拍入画面。"
+    },
+    "managementSource": "https://centrohistorico.gob.sv/directorio/?cat_slug=plazas-y-parques",
+    "management": {
+      "en": "The square is a public space in San Salvador’s historic center. APLAN supervises projects for the rehabilitation and upkeep of public spaces in the district.",
+      "es": "La plaza es un espacio público del Centro Histórico de San Salvador. APLAN supervisa proyectos de rehabilitación y mantenimiento de los espacios públicos de la zona.",
+      "zh": "这里是圣萨尔瓦多历史中心的公共空间。历史中心规划局（APLAN）负责监督区内公共空间的修复与维护项目。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "How can I include it in an old town walk?",
+        "answer": "Use it as an outdoor pause before continuing toward the National Theatre and Plaza Morazán."
+      },
+      "es": {
+        "question": "¿Cómo lo incorporo al paseo por el centro?",
+        "answer": "Haz una pausa al aire libre antes de seguir al Teatro Nacional y la Plaza Morazán."
+      },
+      "zh": {
+        "question": "怎么把公园串进老城步行路线？",
+        "answer": "把它安排为室外短休站，再往国家剧院和莫拉桑广场走。"
+      }
+    }
   },
   {
     "slug": "plaza-barrios",
@@ -533,7 +917,37 @@
       "zh": "下一站可从主教座堂、国家宫和国家图书馆里选一处入内。"
     },
     "photo": "/nearby/plaza-barrios.webp",
-    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/CENTRO-HISTORICO-DETALLES-09122023-CD-3-1-300x206.jpg"
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/CENTRO-HISTORICO-DETALLES-09122023-CD-3-1-300x206.jpg",
+    "background": {
+      "en": "The equestrian statue commemorates Gerardo Barrios. The square lets you compare three periods of civic architecture through the palace, cathedral and modern library.",
+      "es": "La estatua ecuestre recuerda a Gerardo Barrios. El palacio, la catedral y la biblioteca moderna permiten comparar distintas etapas de la arquitectura cívica.",
+      "zh": "骑马雕像纪念赫拉尔多·巴里奥斯。同一广场上的国家宫、主教座堂和现代图书馆呈现了不同时期的公共建筑。"
+    },
+    "photoTip": {
+      "en": "Use the statue as foreground and take separate frames toward the palace and cathedral.",
+      "es": "Usa la estatua como primer plano y toma vistas separadas hacia el palacio y la catedral.",
+      "zh": "用雕像作前景，分别朝国家宫和教堂拍一张。"
+    },
+    "managementSource": "https://centrohistorico.gob.sv/directorio/?cat_slug=plazas-y-parques",
+    "management": {
+      "en": "The square is a public space in San Salvador’s historic center. APLAN supervises projects for the rehabilitation and upkeep of public spaces in the district.",
+      "es": "La plaza es un espacio público del Centro Histórico de San Salvador. APLAN supervisa proyectos de rehabilitación y mantenimiento de los espacios públicos de la zona.",
+      "zh": "这里是圣萨尔瓦多历史中心的公共空间。历史中心规划局（APLAN）负责监督区内公共空间的修复与维护项目。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "Which buildings face the square?",
+        "answer": "Compare the cathedral, National Palace and BINAES from the open square."
+      },
+      "es": {
+        "question": "¿Qué edificios rodean la plaza?",
+        "answer": "Compara la catedral, el Palacio Nacional y BINAES desde el espacio abierto."
+      },
+      "zh": {
+        "question": "广场周边能看到哪些建筑？",
+        "answer": "从广场开阔处对照主教座堂、国家宫和国家图书馆。"
+      }
+    }
   },
   {
     "slug": "parque-cuscatlan",
@@ -578,7 +992,37 @@
       "zh": "公园免费开放，儿童博物馆单独入场。"
     },
     "photo": "/nearby/parque-cuscatlan.webp",
-    "photoSource": "https://parquecuscatlan.org/wp-content/uploads/2022/06/JARDINES-1.jpeg"
+    "photoSource": "https://parquecuscatlan.org/wp-content/uploads/2022/06/JARDINES-1.jpeg",
+    "background": {
+      "en": "The park reopened in 2019 after a redesign that retained its civic role. The memorial wall, planted paths and elevated walkways give distinct settings for remembrance and recreation.",
+      "es": "El parque reabrió en 2019 tras una renovación que conservó su función cívica. El muro de la memoria, los jardines y las pasarelas ofrecen espacios distintos de reflexión y paseo.",
+      "zh": "公园翻修后于2019年重新开放，保留了公共游憩功能。纪念墙、花园步道及高架步道分别提供了凭吊和散步的空间。"
+    },
+    "photoTip": {
+      "en": "Frame the gardens from a walkway and keep memorial photographs unobtrusive.",
+      "es": "Encuadra los jardines desde una pasarela y toma fotos discretas en el memorial.",
+      "zh": "从高架步道拍花园，在纪念墙附近低调取景。"
+    },
+    "managementSource": "https://parquecuscatlan.org/visitanos/",
+    "management": {
+      "en": "The San Salvador municipal government and Fundación Parque Cuscatlán work together to manage the park.",
+      "es": "La alcaldía de San Salvador y la Fundación Parque Cuscatlán colaboran en la gestión del parque.",
+      "zh": "库斯卡特兰公园由圣萨尔瓦多市政府与库斯卡特兰公园基金会共同管理。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "How can families combine the park and the museum?",
+        "answer": "Walk the garden paths first or after the museum. Allow a distinct visit slot for Tin Marín."
+      },
+      "es": {
+        "question": "¿Cómo combina una familia el parque con el museo?",
+        "answer": "Recorre los jardines antes o después del museo y reserva tiempo aparte para Tin Marín."
+      },
+      "zh": {
+        "question": "亲子行程怎么串联公园和博物馆？",
+        "answer": "花园步道可安排在进馆前或出馆后，丁马林博物馆单独预留时间。"
+      }
+    }
   },
   {
     "slug": "tin-marin",
@@ -590,8 +1034,8 @@
       "es": "Tin Marín, Museo de los Niños",
       "zh": "丁马林儿童博物馆"
     },
-    "area": "Parque Cuscatlán, San Salvador",
-    "source": "https://tinmarin.org/",
+    "area": "6.ª–10.ª Calle Poniente, Colonia Flor Blanca, San Salvador",
+    "source": "https://tinmarin.org/planea-tu-visita/",
     "description": {
       "en": "Hands-on exhibits let children explore science and everyday tasks through play.",
       "es": "Las exhibiciones interactivas acercan la ciencia y las actividades cotidianas a través del juego.",
@@ -613,7 +1057,47 @@
       "zh": "出馆后可以到公园步道散步休息。"
     },
     "photo": "/nearby/tin-marin.webp",
-    "photoSource": "https://parquecuscatlan.org/wp-content/uploads/2022/06/Tin-Marin-scaled-1.jpeg"
+    "photoSource": "https://parquecuscatlan.org/wp-content/uploads/2022/06/Tin-Marin-scaled-1.jpeg",
+    "background": {
+      "en": "The children’s museum structures its galleries around hands-on learning. Family visitors can alternate an activity station with a quieter exhibition or a planetarium session.",
+      "es": "El museo infantil organiza sus salas en torno al aprendizaje práctico. Las familias pueden alternar una estación de actividades con una exhibición tranquila o el planetario.",
+      "zh": "这座儿童博物馆以动手学习组织展厅。亲子游客可在互动活动之间穿插较安静的展项或天文馆场次。"
+    },
+    "photoTip": {
+      "en": "Photograph the exterior from the entrance plaza without including other children in close-up.",
+      "es": "Fotografía el exterior desde la entrada, evitando primeros planos de otros niños.",
+      "zh": "在入口空地拍馆外景，避免把其他孩子拍进近景。"
+    },
+    "managementSource": "https://tinmarin.org/planea-tu-visita/",
+    "management": {
+      "en": "Tin Marín is operated by AMUNI, the nonprofit association behind the children’s museum.",
+      "es": "Tin Marín está a cargo de AMUNI, la asociación privada sin fines de lucro del museo infantil.",
+      "zh": "丁马林儿童博物馆由非营利机构 AMUNI 运营。"
+    },
+    "hours": {
+      "en": "Tuesday to Friday 13:00–17:00, Saturday and Sunday 09:00–17:00.",
+      "es": "Martes a viernes de 13:00 a 17:00 y fines de semana de 09:00 a 17:00.",
+      "zh": "周二至周五 13:00–17:00，周末 09:00–17:00。"
+    },
+    "fees": {
+      "en": "US$3.50 general admission, free under age two. The planetarium has a separate ticket or combo.",
+      "es": "Entrada general de US$3.50, gratis para menores de dos años. El planetario tiene entrada aparte o combinada.",
+      "zh": "常规门票 3.50 美元，未满两岁免费。天文馆可单独购票或购买套票。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "How long does the planetarium show last?",
+        "answer": "The museum lists a 30-minute planetarium session. Keep it separate from the exhibition time."
+      },
+      "es": {
+        "question": "¿Cuánto dura el planetario?",
+        "answer": "El museo indica 30 minutos para el planetario. Añádelos al tiempo para las exhibiciones."
+      },
+      "zh": {
+        "question": "天文馆一场多久？",
+        "answer": "馆方公布的天文馆场次为30分钟，需在看展时间之外另留时间。"
+      }
+    }
   },
   {
     "slug": "mupi",
@@ -647,13 +1131,42 @@
       "es": "Continúa el tema en el monumento a la memoria del Parque Cuscatlán.",
       "zh": "可续游库斯卡特兰公园的纪念墙，接着了解这一主题。"
     },
-    "manager": "Museo de la Palabra y la Imagen (MUPI)",
     "photo": "/nearby/mupi.webp",
     "photoSource": "https://cdns3.museumspedia.net/media/items/originals/18553-Museo-de-la-Palabra-y-la-Imagen-nmcCI.jpg",
     "hours": {
       "en": "Monday to Friday, 08:00–12:00 and 14:00–16:30. Saturday, 08:00–12:00.",
       "es": "De lunes a viernes de 08:00 a 12:00 y de 14:00 a 16:30. Sábado de 08:00 a 12:00.",
       "zh": "周一至周五 08:00–12:00、14:00–16:30，周六 08:00–12:00。"
+    },
+    "background": {
+      "en": "The museum grew out of efforts to preserve Salvadoran social memory. Each photograph or recording can be read alongside its caption to connect personal testimony to a wider event.",
+      "es": "El museo nació de iniciativas para conservar la memoria social salvadoreña. Lee las cédulas junto a cada foto o grabación para relacionar el testimonio con un hecho más amplio.",
+      "zh": "博物馆源于保存萨尔瓦多社会记忆的民间行动。结合说明阅读照片或录音，可以把个人见证放回更大的历史背景中。"
+    },
+    "photoTip": {
+      "en": "Use the façade for an exterior photo and follow gallery rules for archival objects.",
+      "es": "Usa la fachada para una foto exterior y respeta las normas de la sala para las piezas de archivo.",
+      "zh": "可拍摄外立面，馆藏展品按展厅要求拍摄。"
+    },
+    "management": {
+      "en": "This site is managed by the Museum of the Word and Image (MUPI).",
+      "es": "El lugar está a cargo de el Museo de la Palabra y la Imagen (MUPI).",
+      "zh": "这里由文字与影像博物馆（MUPI）负责管理。"
+    },
+    "managementSource": "https://museo.com.sv/",
+    "visitFaq": {
+      "en": {
+        "question": "How should I read the archive displays?",
+        "answer": "Read the chronology before the individual photographs to see how personal testimony fits into each period."
+      },
+      "es": {
+        "question": "¿Cómo recorro las muestras de archivo?",
+        "answer": "Lee la cronología antes de las fotos para entender cómo encajan los testimonios en cada época."
+      },
+      "zh": {
+        "question": "档案展应该怎么看？",
+        "answer": "先读时间线再看单张照片，理解个人见证如何对应历史时期。"
+      }
     }
   },
   {
@@ -689,7 +1202,37 @@
       "zh": "室外停留后，可转往圣贝尼托参观博物馆。"
     },
     "photo": "/nearby/plaza-salvador-del-mundo.webp",
-    "photoSource": "https://www.cultura.gob.sv/wp-content/uploads/2022/11/NOTA_W-11.jpg"
+    "photoSource": "https://www.cultura.gob.sv/wp-content/uploads/2022/11/NOTA_W-11.jpg",
+    "background": {
+      "en": "The monument was unveiled in 1942 and the plaza was later recognized as a cultural asset. The globe and the tall pedestal are best read together as a single composition.",
+      "es": "El monumento se inauguró en 1942 y la plaza se reconoció después como bien cultural. El globo y el pedestal alto forman una sola composición.",
+      "zh": "纪念碑于1942年揭幕，广场后来被列为文化资产。地球雕塑与高基座应放在同一个构图中观察。"
+    },
+    "photoTip": {
+      "en": "Use the pedestrian paths to include the base and globe in one vertical frame.",
+      "es": "Desde el sendero peatonal incluye el pedestal y el globo en un encuadre vertical.",
+      "zh": "从广场步道竖拍，把基座和地球雕塑完整纳入画面。"
+    },
+    "managementSource": "https://www.cultura.gob.sv/plaza-salvador-del-mundo-de-san-salvador-cumple-10-anos-como-bien-cultural/",
+    "management": {
+      "en": "This public square is in San Salvador. The Ministry of Culture’s Register of Cultural Assets records the square’s protected cultural status.",
+      "es": "La plaza es un espacio público de San Salvador. El Registro de Bienes Culturales del Ministerio de Cultura recoge su declaratoria patrimonial.",
+      "zh": "这里是圣萨尔瓦多的公共广场。文化部文化资产登记部门负责登记其文化资产保护身份。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "How do I reach the monument on foot?",
+        "answer": "Use the marked crossings on Alameda Roosevelt and approach through the plaza paths."
+      },
+      "es": {
+        "question": "¿Cómo llego al monumento a pie?",
+        "answer": "Usa los cruces señalizados de la Alameda Roosevelt y llega por los senderos de la plaza."
+      },
+      "zh": {
+        "question": "步行怎么靠近纪念碑？",
+        "answer": "从罗斯福大道的标示过街点进入，再走广场步道。"
+      }
+    }
   },
   {
     "slug": "parque-bicentenario",
@@ -723,7 +1266,6 @@
       "es": "Considera el jardín botánico de Antiguo Cuscatlán para otro paseo centrado en las plantas.",
       "zh": "还想看植物，可另去安蒂瓜库斯卡特兰的植物园。"
     },
-    "map": "https://maps.app.goo.gl/3PmKiuBVjYtnaWS58",
     "photo": "/nearby/parque-bicentenario.webp",
     "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/DestinationBicentenario.jpg",
     "hours": {
@@ -735,6 +1277,36 @@
       "en": "El Salvador Travel lists parking at US$1 on weekdays and US$2 on weekends.",
       "es": "El Salvador Travel indica parqueo de US$1 entre semana y US$2 el fin de semana.",
       "zh": "萨尔瓦多旅游局公布的停车费为平日 1 美元、周末 2 美元。"
+    },
+    "background": {
+      "en": "The park occupies part of the former El Espino coffee landscape. Today the wooded paths illustrate how planted land has become a metropolitan green space.",
+      "es": "El parque ocupa parte del antiguo paisaje cafetalero de El Espino. Los senderos muestran cómo el terreno cultivado se convirtió en un espacio verde metropolitano.",
+      "zh": "公园占据原埃尔埃斯皮诺咖啡种植区的一部分。今天的林间步道体现了农地向都会绿地的转变。"
+    },
+    "photoTip": {
+      "en": "Frame a trail bend beneath the canopy from the wide part of the path.",
+      "es": "Encuadra una curva bajo el dosel desde un tramo ancho del sendero.",
+      "zh": "从较宽的步道路段拍树冠下的转弯处。"
+    },
+    "managementSource": "https://www.salvanatura.org.sv/ubicacion-y-horarios/",
+    "management": {
+      "en": "The park straddles the municipal jurisdictions of San Salvador and Antiguo Cuscatlán. Choose your access before setting out.",
+      "es": "El parque abarca las jurisdicciones municipales de San Salvador y Antiguo Cuscatlán. Elige el acceso antes de salir.",
+      "zh": "公园横跨圣萨尔瓦多与安蒂瓜库斯卡特兰两地市政辖区。出发前宜先选好入口。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "Where are the pedestrian and vehicle approaches?",
+        "answer": "Look for the pedestrian access at the end of Calle La Mascota and vehicle access on Avenida Jerusalén."
+      },
+      "es": {
+        "question": "¿Dónde están los accesos a pie y en vehículo?",
+        "answer": "Busca el acceso peatonal al final de la Calle La Mascota y el vehicular sobre la Avenida Jerusalén."
+      },
+      "zh": {
+        "question": "步行和驾车分别走哪个入口？",
+        "answer": "步行可走拉马斯科塔街尽头，驾车可找耶路撒冷大道入口。"
+      }
     }
   },
   {
@@ -769,7 +1341,6 @@
       "es": "Combina MARTE con el museo de antropología para contrastar arte y colecciones arqueológicas.",
       "zh": "可接着参观人类学博物馆，对照艺术展与考古馆藏。"
     },
-    "manager": "Asociación Museo de Arte de El Salvador",
     "hours": {
       "en": "Thursday to Sunday, 10:00–16:00. Holiday and private-event closures are listed by the museum.",
       "es": "De jueves a domingo, de 10:00 a 16:00. El museo publica cierres por feriados y eventos privados.",
@@ -781,7 +1352,37 @@
       "zh": "萨尔瓦多游客 1 美元，外国游客 5 美元。周日免费。"
     },
     "photo": "/nearby/marte.webp",
-    "photoSource": "https://museomarte.org/wp-content/uploads/2023/08/banner-visitanos.jpg"
+    "photoSource": "https://museomarte.org/wp-content/uploads/2023/08/banner-visitanos.jpg",
+    "background": {
+      "en": "The museum opened in 2003 beside the Monument to the Revolution. Its galleries give indoor artworks a different scale and setting from the adjacent public monument.",
+      "es": "El museo abrió en 2003 junto al Monumento a la Revolución. Las salas dan al arte de interior otra escala y otro contexto frente al monumento público vecino.",
+      "zh": "博物馆于2003年在革命纪念碑旁开放。室内展厅与旁边的公共纪念碑，让人看到艺术作品在两种尺度和环境中的呈现。"
+    },
+    "photoTip": {
+      "en": "From the exterior plaza, use the monument and museum entrance to show the relationship between the two.",
+      "es": "Desde la plaza exterior encuadra el monumento y el ingreso para mostrar la relación entre ambos.",
+      "zh": "从室外广场同时拍进纪念碑和博物馆入口，交代两者的位置。"
+    },
+    "management": {
+      "en": "This site is managed by the El Salvador Museum of Art Association.",
+      "es": "El lugar está a cargo de la Asociación Museo de Arte de El Salvador.",
+      "zh": "这里由萨尔瓦多艺术博物馆协会负责管理。"
+    },
+    "managementSource": "https://museomarte.org/visitanos/",
+    "visitFaq": {
+      "en": {
+        "question": "Can I see the outdoor monument on the same visit?",
+        "answer": "Yes. Allow a short stop outside after the galleries to see the Monument to the Revolution."
+      },
+      "es": {
+        "question": "¿Puedo ver también el monumento exterior?",
+        "answer": "Sí. Después de las salas dedica una parada al Monumento a la Revolución."
+      },
+      "zh": {
+        "question": "可以顺路看室外纪念碑吗？",
+        "answer": "可以，看完展厅后在室外为革命纪念碑留一站。"
+      }
+    }
   },
   {
     "slug": "muna",
@@ -815,7 +1416,6 @@
       "es": "Continúa a MARTE para una parada de artes visuales en el mismo barrio.",
       "zh": "同街区的萨尔瓦多艺术博物馆适合接着看。"
     },
-    "manager": "Ministerio de Cultura de El Salvador",
     "hours": {
       "en": "Tuesday to Sunday, 09:00–16:00.",
       "es": "De martes a domingo, de 09:00 a 16:00.",
@@ -827,7 +1427,37 @@
       "zh": "萨尔瓦多游客 1 美元，外国居民 3 美元，非居民 10 美元。"
     },
     "photo": "/nearby/muna.webp",
-    "photoSource": "https://a.travel-assets.com/findyours-php/viewfinder/images/res70/79000/79627-Natural-History-Museum.jpg"
+    "photoSource": "https://a.travel-assets.com/findyours-php/viewfinder/images/res70/79000/79627-Natural-History-Museum.jpg",
+    "background": {
+      "en": "The national museum’s collections span archaeology and cultural history. Look at the material and function of each displayed object before moving to the next period.",
+      "es": "Las colecciones nacionales abarcan arqueología e historia cultural. Observa el material y la función de cada pieza antes de pasar al siguiente período.",
+      "zh": "国家博物馆的收藏涵盖考古与文化史。看完器物的材质和用途，再走到下一个时期的展区。"
+    },
+    "photoTip": {
+      "en": "Use the public approach for an exterior photograph and check the rules before photographing displays.",
+      "es": "Toma una foto exterior desde el acceso público y consulta las reglas antes de fotografiar vitrinas.",
+      "zh": "在访客通道拍外景，拍展柜前先看展厅规定。"
+    },
+    "management": {
+      "en": "This site is managed by El Salvador’s Ministry of Culture.",
+      "es": "El lugar está a cargo de el Ministerio de Cultura de El Salvador.",
+      "zh": "这里由萨尔瓦多文化部负责管理。"
+    },
+    "managementSource": "https://www.cultura.gob.sv/el-muna-implementa-realidad-virtual-en-sus-salas-permanentes/",
+    "visitFaq": {
+      "en": {
+        "question": "Which exhibits complement an archaeological outing?",
+        "answer": "Start with the archaeological objects and their labels before visiting Joya de Cerén or San Andrés."
+      },
+      "es": {
+        "question": "¿Qué salas complementan una salida arqueológica?",
+        "answer": "Empieza por las piezas arqueológicas y sus cédulas antes de visitar Joya de Cerén o San Andrés."
+      },
+      "zh": {
+        "question": "哪些展品适合搭配遗址行程？",
+        "answer": "去霍亚德塞伦或圣安德烈斯之前，先看考古器物及其说明。"
+      }
+    }
   },
   {
     "slug": "jardin-botanico-la-laguna",
@@ -861,7 +1491,6 @@
       "es": "El Parque Bicentenario es otra opción para una caminata más larga entre árboles.",
       "zh": "想再走一段较长的林间路，可另去二百周年纪念公园。"
     },
-    "manager": "Asociación Jardín Botánico La Laguna",
     "hours": {
       "en": "Tuesday to Sunday, 09:00–17:30.",
       "es": "De martes a domingo, de 09:00 a 17:30.",
@@ -873,7 +1502,37 @@
       "zh": "成人 2 美元，2–12 岁儿童 1.50 美元。"
     },
     "photo": "/nearby/jardin-botanico-la-laguna.webp",
-    "photoSource": "https://irp.cdn-website.com/85c6ac66/dms3rep/multi/opt/20230222_082801-87558fc7-2880w.jpg"
+    "photoSource": "https://irp.cdn-website.com/85c6ac66/dms3rep/multi/opt/20230222_082801-87558fc7-2880w.jpg",
+    "background": {
+      "en": "The garden is set in the former La Laguna crater landscape. Its labeled living collections make the walk useful for comparing leaf shape and growth habit.",
+      "es": "El jardín se encuentra en el antiguo paisaje del cráter La Laguna. Las colecciones vivas con rótulos permiten comparar hojas y formas de crecimiento.",
+      "zh": "植物园位于原拉拉古纳火口地貌内。有标牌的活体植物收藏适合对比叶片形状与生长习性。"
+    },
+    "photoTip": {
+      "en": "Photograph a leaf and its plant label from the same side of the path.",
+      "es": "Fotografía una hoja y su rótulo desde el mismo lado del sendero.",
+      "zh": "留在步道一侧，把叶片和对应标牌一起拍下来。"
+    },
+    "management": {
+      "en": "This site is managed by the La Laguna Botanical Garden Association.",
+      "es": "El lugar está a cargo de la Asociación Jardín Botánico La Laguna.",
+      "zh": "这里由拉拉古纳植物园协会负责管理。"
+    },
+    "managementSource": "https://www.jardinbotanico.org.sv/servicios",
+    "visitFaq": {
+      "en": {
+        "question": "Can I bring a bicycle or a dog?",
+        "answer": "The garden’s rules exclude bicycles and pets. Explore the collections on foot."
+      },
+      "es": {
+        "question": "¿Puedo llevar bicicleta o perro?",
+        "answer": "El reglamento excluye bicicletas y mascotas. Recorre las colecciones a pie."
+      },
+      "zh": {
+        "question": "可以带自行车或宠物狗吗？",
+        "answer": "园方规定自行车和宠物均不入园，植物收藏区可步行游览。"
+      }
+    }
   },
   {
     "slug": "volcan-de-san-salvador-parque-nacional-el-boqueron",
@@ -907,15 +1566,43 @@
       "es": "Reserva la Puerta del Diablo para otra salida, con entrada y miradores de roca propios.",
       "zh": "魔鬼之门可另排一段山脊行程，有自己的入口与巨岩观景台。"
     },
-    "manager": "Corporación Salvadoreña de Turismo (CORSATUR)",
     "hours": {
       "en": "Daily, 08:00–17:00.",
       "es": "Todos los días de 08:00 a 17:00.",
       "zh": "每天 08:00–17:00。"
     },
-    "map": "https://maps.app.goo.gl/dog8ADQyyzusZ3j38",
     "photo": "/nearby/volcan-de-san-salvador-parque-nacional-el-boqueron.webp",
-    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/BoqueronThumb.jpg"
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/BoqueronThumb.jpg",
+    "background": {
+      "en": "The small cone visible below the rim is associated with the 1917 eruption. Looking from the protected platforms makes the difference in scale between the outer crater and inner cone clear.",
+      "es": "El cono pequeño visible desde el borde se asocia con la erupción de 1917. Los miradores habilitados permiten comparar la escala del cráter exterior y el cono interior.",
+      "zh": "火山口内的小锥体与1917年喷发有关。站在开放观景台上，可以看清外火山口和内侧小锥体的尺度差异。"
+    },
+    "photoTip": {
+      "en": "Stay on the designated platform and use a wide frame to show the outer slopes and inner cone together.",
+      "es": "Permanece en el mirador habilitado y usa un encuadre amplio para abarcar laderas y cono interior.",
+      "zh": "留在指定观景台，用广角同时拍下外侧山坡和内侧锥体。"
+    },
+    "management": {
+      "en": "This site is managed by the Salvadoran Tourism Corporation (CORSATUR).",
+      "es": "El lugar está a cargo de la Corporación Salvadoreña de Turismo (CORSATUR).",
+      "zh": "这里由萨尔瓦多旅游发展机构（CORSATUR）负责管理。"
+    },
+    "managementSource": "https://elsalvador.travel/esp/volcan-de-san-salvador-parque-nacional-el-boqueron/",
+    "visitFaq": {
+      "en": {
+        "question": "Can I see the small cone without entering the crater?",
+        "answer": "Yes. Follow the park trail to the designated overlooks and look down into the crater."
+      },
+      "es": {
+        "question": "¿Se ve el cono pequeño sin bajar al cráter?",
+        "answer": "Sí. Sigue el sendero del parque hasta los miradores habilitados y mira al fondo del cráter."
+      },
+      "zh": {
+        "question": "不下火山口能看到小锥体吗？",
+        "answer": "可以，沿园内步道走到指定观景台，向火山口内看。"
+      }
+    }
   },
   {
     "slug": "lago-de-ilopango",
@@ -927,7 +1614,7 @@
       "es": "Lago de Ilopango",
       "zh": "伊洛潘戈湖"
     },
-    "area": "Ilopango, San Salvador",
+    "area": "San Salvador, Cuscatlán y La Paz",
     "source": "https://elsalvador.travel/esp/lago-de-ilopango/",
     "description": {
       "en": "Steep hills ring this broad volcanic lake east of the capital.",
@@ -959,9 +1646,38 @@
       "es": "Las instalaciones del lago tienen tarifas propias. Consulta la entrada del parque en la guía de Apulo.",
       "zh": "各湖畔设施分别收费，阿普洛门票见该公园专页。"
     },
-    "map": "https://maps.app.goo.gl/EJYC3F92MvAkqnWH6",
     "photo": "/nearby/lago-de-ilopango.webp",
-    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/20210130_135810-1.jpg"
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/20210130_135810-1.jpg",
+    "background": {
+      "en": "The lake fills a volcanic caldera. Its steep surrounding slopes help you read the geography from a shore stop or from the distant Devil’s Gate viewpoint.",
+      "es": "El lago ocupa una caldera volcánica. Sus laderas empinadas ayudan a leer el relieve desde la orilla o desde el mirador lejano de la Puerta del Diablo.",
+      "zh": "湖水填满了一处火山塌陷形成的破火山口。从湖岸或远处魔鬼之门观景台，都能借周围陡坡看清地貌。"
+    },
+    "photoTip": {
+      "en": "Frame a near shoreline and a distant ridge together to show the width of the water.",
+      "es": "Encuadra una orilla cercana y una loma lejana para mostrar la anchura del lago.",
+      "zh": "同时拍进近处湖岸与远处山脊，表现湖面的宽度。"
+    },
+    "managementSource": "https://addn.gob.sv/2024/04/12/proceso-lago-de-ilopango/",
+    "management": {
+      "en": "The lake basin spans eight municipalities that coordinate with national agencies on watershed management. ISTU operates the separate visitor park at Apulo.",
+      "es": "Ocho municipios de la cuenca coordinan su gestión con entidades nacionales. El ISTU opera el parque recreativo de Apulo.",
+      "zh": "湖泊流域涉及八个市镇，由各市镇与国家机构协调治理。湖岸的阿普洛游憩公园由萨尔瓦多旅游局运营。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "Where can I plan a shore stop with a defined entrance?",
+        "answer": "Choose Parque Recreativo Apulo on the Ilopango side for a named visitor entrance."
+      },
+      "es": {
+        "question": "¿Dónde puedo llegar a la orilla por un acceso definido?",
+        "answer": "Elige el Parque Recreativo Apulo, del lado de Ilopango, para llegar por un acceso de visitantes señalizado."
+      },
+      "zh": {
+        "question": "想去湖边，有明确入口的地点在哪里？",
+        "answer": "可选伊洛潘戈一侧的阿普洛游憩公园，有独立的访客入口。"
+      }
+    }
   },
   {
     "slug": "parque-recreativo-apulo",
@@ -995,7 +1711,6 @@
       "es": "Consulta la guía del lago para conocer el paisaje volcánico más allá del parque.",
       "zh": "公园以外的火山湖景观可看伊洛潘戈湖专页。"
     },
-    "manager": "Instituto Salvadoreño de Turismo (ISTU)",
     "hours": {
       "en": "Daily 08:00–16:00.",
       "es": "Todos los días de 08:00 a 16:00.",
@@ -1006,9 +1721,38 @@
       "es": "US$1.50 para nacionales y US$3 para extranjeros.",
       "zh": "萨尔瓦多游客 1.50 美元，外国游客 3 美元。"
     },
-    "map": "https://maps.app.goo.gl/ab3jQ7dDzir2zpUX9",
     "photo": "/nearby/parque-recreativo-apulo.webp",
-    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/apulo-01.jpg"
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/apulo-01.jpg",
+    "background": {
+      "en": "Apulo is a defined public recreation site on the larger caldera lake. Follow the waterfront to see how the visitor grounds meet the shore.",
+      "es": "Apulo es un recinto recreativo público junto al lago de caldera. Recorre la ribera para ver cómo las instalaciones se encuentran con el agua.",
+      "zh": "阿普洛是大火山湖边的一处公共游憩设施。沿岸走一段，可以看到公园场地如何接到水边。"
+    },
+    "photoTip": {
+      "en": "Choose a dry spot on the park waterfront and use the opposite shore as the background.",
+      "es": "Elige un punto seco de la ribera del parque y usa la orilla opuesta como fondo.",
+      "zh": "在园内岸边选干燥位置，用对岸作背景。"
+    },
+    "management": {
+      "en": "This site is managed by the Salvadoran Tourism Institute (ISTU).",
+      "es": "El lugar está a cargo de el Instituto Salvadoreño de Turismo (ISTU).",
+      "zh": "这里由萨尔瓦多旅游局（ISTU）负责管理。"
+    },
+    "managementSource": "https://elsalvador.travel/esp/parque-recreativo-apulo/",
+    "visitFaq": {
+      "en": {
+        "question": "Where should I arrange a return pickup?",
+        "answer": "Use the signed park entrance as the pickup point and save it before heading to the waterfront."
+      },
+      "es": {
+        "question": "¿Dónde conviene acordar la recogida de regreso?",
+        "answer": "Usa el acceso señalizado como punto de recogida y guárdalo antes de bajar a la orilla."
+      },
+      "zh": {
+        "question": "回程在哪里约车？",
+        "answer": "把有标识的公园入口设为上车点，下到湖边前先保存位置。"
+      }
+    }
   },
   {
     "slug": "parque-arqueologico-joya-de-ceren",
@@ -1042,14 +1786,42 @@
       "es": "Visita San Andrés por separado para comparar una aldea agrícola con un centro ceremonial.",
       "zh": "可另访圣安德烈斯，对比农业村落和古代仪式中心。"
     },
-    "manager": "Ministerio de Cultura de El Salvador",
-    "map": "https://maps.app.goo.gl/a1Mndzv9yQKC17fCA",
     "photo": "/nearby/parque-arqueologico-joya-de-ceren.webp",
     "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/joyadeceren.jpg",
     "hours": {
       "en": "El Salvador Travel lists 09:00–16:00. Check the park’s schedule when planning a Monday visit.",
       "es": "El Salvador Travel indica de 09:00 a 16:00. Para ir un lunes consulta el horario del parque.",
       "zh": "萨尔瓦多旅游局公布的时段为 09:00–16:00。周一出行请看园方当日开放安排。"
+    },
+    "background": {
+      "en": "Ash preserved the layout of an agricultural community, including domestic and storage spaces. Read the structures at household scale and compare the adjacent work areas.",
+      "es": "La ceniza conservó la distribución de una comunidad agrícola, incluidos espacios domésticos y de almacenamiento. Observa la escala de las viviendas y sus áreas de trabajo cercanas.",
+      "zh": "火山灰保存了农业聚落的格局，包括住家与储藏空间。可以从家庭尺度观察建筑，再比较旁边的劳作区域。"
+    },
+    "photoTip": {
+      "en": "Use the permitted edge of the shelter to show both a structure and its protective roof.",
+      "es": "Desde el borde permitido de la cubierta encuadra una estructura y su techo protector.",
+      "zh": "从遮棚开放边缘同时拍进遗存和保护屋顶。"
+    },
+    "management": {
+      "en": "This site is managed by El Salvador’s Ministry of Culture.",
+      "es": "El lugar está a cargo de el Ministerio de Cultura de El Salvador.",
+      "zh": "这里由萨尔瓦多文化部负责管理。"
+    },
+    "managementSource": "https://elsalvador.travel/esp/parque-arqueologico-joya-de-ceren/",
+    "visitFaq": {
+      "en": {
+        "question": "What makes the ruins different from San Andrés?",
+        "answer": "Joya de Cerén preserves farm village buildings and domestic spaces. San Andrés offers a raised ceremonial complex."
+      },
+      "es": {
+        "question": "¿Qué distingue estas ruinas de San Andrés?",
+        "answer": "Joya de Cerén conserva viviendas y espacios de una aldea agrícola. San Andrés presenta un conjunto ceremonial elevado."
+      },
+      "zh": {
+        "question": "这里和圣安德烈斯有什么不同？",
+        "answer": "霍亚德塞伦保留农业村落的住家和生活空间，圣安德烈斯则以抬高的仪式建筑群为主。"
+      }
     }
   },
   {
@@ -1084,14 +1856,42 @@
       "es": "Combínalo con Joya de Cerén dejando tiempo para los dos ingresos y recorridos.",
       "zh": "可和霍亚德塞伦安排同一天，给两个入口各留游览时间。"
     },
-    "manager": "Ministerio de Cultura de El Salvador",
-    "map": "https://maps.app.goo.gl/6MMTuVrmgPWfQYLA7",
     "photo": "/nearby/parque-arqueologico-san-andres.webp",
     "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/Sitio-Arqueologico-San-Andres-3.jpg",
     "hours": {
       "en": "El Salvador Travel lists 09:00–16:00. Check the park’s schedule when planning a Monday visit.",
       "es": "El Salvador Travel indica de 09:00 a 16:00. Para ir un lunes consulta el horario del parque.",
       "zh": "萨尔瓦多旅游局公布的时段为 09:00–16:00。周一出行请看园方当日开放安排。"
+    },
+    "background": {
+      "en": "The buildings of the raised Acropolis show how the ceremonial center was separated vertically from the surrounding ground. Look for the relationship between the platforms and the mounds.",
+      "es": "Los edificios de la Acrópolis muestran cómo el centro ceremonial se elevaba sobre el terreno circundante. Observa la relación entre plataformas y montículos.",
+      "zh": "卫城建筑展示了仪式中心如何高出周围地面。留意各处平台和土丘之间的高差。"
+    },
+    "photoTip": {
+      "en": "Take a side view from the visitor path to show the rise from ground to platform.",
+      "es": "Desde el sendero toma una vista lateral que muestre la altura entre el suelo y la plataforma.",
+      "zh": "从访客步道侧拍，显示地面到台基的高度变化。"
+    },
+    "management": {
+      "en": "This site is managed by El Salvador’s Ministry of Culture.",
+      "es": "El lugar está a cargo de el Ministerio de Cultura de El Salvador.",
+      "zh": "这里由萨尔瓦多文化部负责管理。"
+    },
+    "managementSource": "https://elsalvador.travel/esp/parque-arqueologico-san-andres/",
+    "visitFaq": {
+      "en": {
+        "question": "What should I look for at the Acropolis?",
+        "answer": "Look at how the platform changes the level of the ceremonial buildings relative to the valley floor."
+      },
+      "es": {
+        "question": "¿Qué detalle debo buscar en la Acrópolis?",
+        "answer": "Observa cómo la plataforma eleva los edificios ceremoniales respecto al terreno del valle."
+      },
+      "zh": {
+        "question": "在卫城应观察什么？",
+        "answer": "观察台基如何让仪式建筑高出谷地地面。"
+      }
     }
   },
   {
@@ -1126,14 +1926,42 @@
       "es": "De regreso a la ciudad, el MUNA añade contexto a una salida arqueológica.",
       "zh": "返回市区后，可在人类学博物馆继续了解相关考古背景。"
     },
-    "manager": "Ministerio de Cultura de El Salvador",
-    "map": "https://maps.app.goo.gl/7PdXdYcp89p119u69",
     "photo": "/nearby/parque-arqueologico-cihuatan.webp",
     "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/DestinationCihuatan.jpg",
     "hours": {
       "en": "El Salvador Travel lists 09:00–16:00. Start early for a longer walk through the exposed site.",
       "es": "El Salvador Travel indica de 09:00 a 16:00. Empieza temprano para recorrer el sitio al aire libre.",
       "zh": "萨尔瓦多旅游局公布的时段为 09:00–16:00。遗址多为露天区域，适合早些开始走。"
+    },
+    "background": {
+      "en": "The settlement preserves evidence of a post-Classic urban center. The contrast between long ball courts and raised ceremonial structures shows how space was organized for different activities.",
+      "es": "El asentamiento conserva vestigios de un centro urbano posclásico. El contraste entre canchas alargadas y estructuras ceremoniales elevadas muestra distintos usos del espacio.",
+      "zh": "遗址保留了后古典期城市中心的痕迹。长形球场与抬高的仪式建筑形成对比，呈现空间的不同用途。"
+    },
+    "photoTip": {
+      "en": "Frame a court lengthwise from the designated path to make its proportions visible.",
+      "es": "Encuadra una cancha a lo largo desde el sendero habilitado para mostrar sus proporciones.",
+      "zh": "在规定步道上沿球场长边取景，显示它的比例。"
+    },
+    "management": {
+      "en": "This site is managed by El Salvador’s Ministry of Culture.",
+      "es": "El lugar está a cargo de el Ministerio de Cultura de El Salvador.",
+      "zh": "这里由萨尔瓦多文化部负责管理。"
+    },
+    "managementSource": "https://elsalvador.travel/esp/parque-arqueologico-cihuatan/",
+    "visitFaq": {
+      "en": {
+        "question": "Where should I start to understand the site layout?",
+        "answer": "Use the site map to locate the ball courts, then compare their position with the raised structures."
+      },
+      "es": {
+        "question": "¿Dónde empiezo para entender el trazado?",
+        "answer": "Ubica en el plano los juegos de pelota y compara su posición con las estructuras elevadas."
+      },
+      "zh": {
+        "question": "在哪里开始看更容易理解遗址布局？",
+        "answer": "先在导览图上找到球场，再比较它们和抬高建筑的位置。"
+      }
     }
   },
   {
@@ -1168,7 +1996,6 @@
       "es": "Deja tiempo después para otra parada en una playa de La Libertad.",
       "zh": "行程结束后可以另留时间到拉利伯塔德海边。"
     },
-    "manager": "Instituto Salvadoreño de Turismo (ISTU)",
     "hours": {
       "en": "Wednesday through Sunday, 08:00–16:00.",
       "es": "De miércoles a domingo, de 08:00 a 16:00.",
@@ -1179,9 +2006,38 @@
       "es": "US$5 nacionales y US$10 extranjeros. El parqueo se paga aparte.",
       "zh": "萨尔瓦多游客 5 美元，外国游客 10 美元。停车另收费。"
     },
-    "map": "https://maps.app.goo.gl/EgK7vCAmnQ3ZFBgT8",
     "photo": "/nearby/parque-de-aventuras-surf-city-walter-thilo-deininger.webp",
-    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/WTD-10032022-ISTU-3.jpg"
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/WTD-10032022-ISTU-3.jpg",
+    "background": {
+      "en": "The protected park conserves a stretch of coastal forest near San Diego. Watch how the terrain and shade change as you move away from the visitor area.",
+      "es": "El parque protegido conserva un tramo de bosque costero cerca de San Diego. Observa cómo cambian el relieve y la sombra al alejarte de la recepción.",
+      "zh": "保护区保留了圣迭戈附近的一片海岸森林。离开接待处后，留意一路上的地形和树荫变化。"
+    },
+    "photoTip": {
+      "en": "At a guide-approved stop, look back along a trail to show the forest layers.",
+      "es": "En una parada indicada por el guía mira hacia atrás por el sendero para mostrar las capas del bosque.",
+      "zh": "在向导允许停留的位置，沿步道回拍，表现森林的层次。"
+    },
+    "management": {
+      "en": "This site is managed by the Salvadoran Tourism Institute (ISTU).",
+      "es": "El lugar está a cargo de el Instituto Salvadoreño de Turismo (ISTU).",
+      "zh": "这里由萨尔瓦多旅游局（ISTU）负责管理。"
+    },
+    "managementSource": "https://elsalvador.travel/esp/parque-de-aventuras-surf-city-walter-thilo-deininger/",
+    "visitFaq": {
+      "en": {
+        "question": "Where do I arrange a guided walk?",
+        "answer": "Go first to the visitor desk at kilometer 55 to choose an available route."
+      },
+      "es": {
+        "question": "¿Dónde organizo una caminata guiada?",
+        "answer": "Ve primero a la recepción del kilómetro 55 para elegir un recorrido disponible."
+      },
+      "zh": {
+        "question": "在哪里安排向导步行？",
+        "answer": "先到滨海公路55公里处的接待台，选择当日可走的路线。"
+      }
+    }
   },
   {
     "slug": "playa-el-tunco",
@@ -1226,7 +2082,37 @@
       "zh": "公共海滩免费进入，课程和租赁另计。"
     },
     "photo": "/nearby/playa-el-tunco.webp",
-    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/07/el_tunco.jpg"
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/07/el_tunco.jpg",
+    "background": {
+      "en": "The village developed around surf tourism, and the offshore rock became its visual landmark. From the shore, compare the breakers with the sheltered spaces behind the beachfront.",
+      "es": "El pueblo creció con el turismo de surf y la roca marina se convirtió en su hito visual. Desde la orilla compara el oleaje con los espacios resguardados detrás de la primera línea.",
+      "zh": "村镇随冲浪旅游发展，海中岩石成为地标。从岸上可以比较浪区与海滨街巷里的避风空间。"
+    },
+    "photoTip": {
+      "en": "Keep to dry ground and use the rock’s silhouette against the light near sunset.",
+      "es": "Quédate en suelo seco y encuadra la silueta de la roca a contraluz al atardecer.",
+      "zh": "日落前从干燥地面逆光拍巨石剪影。"
+    },
+    "managementSource": "https://www.asamblea.gob.sv/node/12806",
+    "management": {
+      "en": "El Tunco is in the Tamanique district of La Libertad Costa municipality. Beach businesses arrange their own lessons and rentals.",
+      "es": "El Tunco pertenece al distrito de Tamanique, municipio de La Libertad Costa. Los negocios de la playa organizan sus propias clases y alquileres.",
+      "zh": "埃尔通科海滩位于拉利伯塔德海岸市塔马尼克区。冲浪课程与租赁由各经营者安排。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "Can I see the surf without going into the water?",
+        "answer": "Yes. Watch from the dry beach and use the offshore rock to orient yourself."
+      },
+      "es": {
+        "question": "¿Puedo ver el surf sin entrar al agua?",
+        "answer": "Sí. Observa desde la playa seca y usa la roca marina como referencia."
+      },
+      "zh": {
+        "question": "不下水能看到冲浪吗？",
+        "answer": "可以，站在干燥沙滩上看，以海中巨石辨认方向。"
+      }
+    }
   },
   {
     "slug": "playa-el-zonte",
@@ -1271,7 +2157,37 @@
       "zh": "公共海滩免费进入，课程和租赁另计。"
     },
     "photo": "/nearby/playa-el-zonte.webp",
-    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/07/el_zonte.jpg"
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/07/el_zonte.jpg",
+    "background": {
+      "en": "The coast here is shaped by dark volcanic sand and Pacific surf. Beach and low rocks give two different textures to look for as the light changes.",
+      "es": "La costa se distingue por la arena volcánica oscura y el oleaje del Pacífico. La playa y las rocas bajas ofrecen dos texturas al cambiar la luz.",
+      "zh": "海岸由深色火山砂和太平洋涌浪塑造。随着光线变化，沙滩与低矮岩石会显出不同质感。"
+    },
+    "photoTip": {
+      "en": "Point along the coast from dry land so successive waves make diagonal lines in the frame.",
+      "es": "Desde suelo seco apunta a lo largo de la costa para que las olas formen diagonales.",
+      "zh": "站在干燥地面沿海岸拍，让接连的浪线在画面形成斜线。"
+    },
+    "managementSource": "https://www.asamblea.gob.sv/node/12806",
+    "management": {
+      "en": "El Zonte is in the Chiltiupán district of La Libertad Costa municipality. Beach businesses arrange their own lessons and rentals.",
+      "es": "El Zonte pertenece al distrito de Chiltiupán, municipio de La Libertad Costa. Los negocios de la playa organizan sus propias clases y alquileres.",
+      "zh": "埃尔松特海滩位于拉利伯塔德海岸市奇尔蒂乌潘区。冲浪课程与租赁由各经营者安排。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "Which El Zonte should I choose in the map?",
+        "answer": "Choose Playa El Zonte in Chiltiupán and follow the beach access from the village."
+      },
+      "es": {
+        "question": "¿Qué El Zonte elijo en el mapa?",
+        "answer": "Elige Playa El Zonte en Chiltiupán y sigue el acceso a la playa desde el pueblo."
+      },
+      "zh": {
+        "question": "地图里应该选哪个埃尔松特？",
+        "answer": "选择奇尔蒂乌潘的埃尔松特海滩，从村镇步行到海滩入口。"
+      }
+    }
   },
   {
     "slug": "volcan-de-san-vicente-chinchontepec",
@@ -1283,7 +2199,7 @@
       "es": "Volcán de San Vicente (Chinchontepec)",
       "zh": "圣维森特火山"
     },
-    "area": "San Vicente, El Salvador",
+    "area": "San Vicente y La Paz",
     "source": "https://elsalvador.travel/esp/volcan-de-san-vicente-chinchontepec/",
     "description": {
       "en": "The twin summits are a distant landmark from Devil’s Gate and a separate mountain outing.",
@@ -1315,8 +2231,37 @@
       "es": "Pide a tu guía local el precio de la ruta antes de organizar el ascenso.",
       "zh": "安排登山前，可先向当地向导询问具体线路的费用。"
     },
-    "map": "https://maps.app.goo.gl/7KVVd8NBe1QcheLQ9",
     "photo": "/nearby/volcan-de-san-vicente-chinchontepec.webp",
-    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/Volcan-Chinchontepeq-scaled-1.jpg"
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/Volcan-Chinchontepeq-scaled-1.jpg",
+    "background": {
+      "en": "Chinchontepec’s twin summits give it a recognizable profile from central El Salvador. The broad silhouette is often easier to understand from a distant viewpoint than from the approach slopes.",
+      "es": "Las dos cumbres del Chinchontepec dibujan un perfil reconocible desde el centro del país. La silueta se aprecia mejor desde un mirador distante que desde las laderas de acceso.",
+      "zh": "钦琼特佩克双峰在萨尔瓦多中部很容易辨认。从远处观景台比从登山坡道更容易看清完整轮廓。"
+    },
+    "photoTip": {
+      "en": "Use a public viewpoint to frame both summits together rather than approaching exposed terrain for the shot.",
+      "es": "Desde un mirador público encuadra ambas cumbres sin acercarte a terreno expuesto.",
+      "zh": "在公共观景台把双峰收进同一画面，留在开放范围内取景。"
+    },
+    "managementSource": "https://www.snet.gob.sv/ver/vulcanologia/vigilancia/",
+    "management": {
+      "en": "The Ministry of Environment and Natural Resources (MARN) monitors volcanic activity. Local guides arrange hikes and their starting points.",
+      "es": "El Ministerio de Medio Ambiente y Recursos Naturales (MARN) vigila la actividad volcánica. Los guías locales organizan las caminatas y sus puntos de partida.",
+      "zh": "环境与自然资源部（MARN）负责火山活动监测，登山行程和集合地点由当地向导安排。"
+    },
+    "visitFaq": {
+      "en": {
+        "question": "Is the summit map pin a trailhead?",
+        "answer": "Arrange the trailhead separately with your guide. The map identifies the volcano as a landmark."
+      },
+      "es": {
+        "question": "¿El punto de la cumbre es el inicio del sendero?",
+        "answer": "Acuerda el inicio del sendero con tu guía. El mapa identifica el volcán como referencia."
+      },
+      "zh": {
+        "question": "山顶定位就是登山口吗？",
+        "answer": "地图点位用于辨认火山，登山口应另外与向导约定。"
+      }
+    }
   }
 ]
