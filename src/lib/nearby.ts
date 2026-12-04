@@ -21,6 +21,10 @@ export type Place = {
   fees?: Localized;
   background: Localized;
   photoTip: Localized;
+  entrance: Localized;
+  minutes: string;
+  visitTip: Localized;
+  practicalSource?: string;
   management: Localized;
   managementSource: string;
   visitFaq: Record<SiteLocale, { question: string; answer: string }>;

@@ -62,6 +62,17 @@
         "question": "镇上短游从哪里开始？",
         "answer": "从殖民时期教堂出发，沿镇中心的公共石板街返回。"
       }
+    },
+    "minutes": "45–75",
+    "entrance": {
+      "en": "Old town around the parish church, Panchimalco",
+      "es": "Casco urbano junto a la iglesia parroquial, Panchimalco",
+      "zh": "潘奇马尔科老镇，堂区教堂周围"
+    },
+    "visitTip": {
+      "en": "Walk the church block first and keep the steepest side streets for the return if your group wants a longer circuit.",
+      "es": "Rodea primero la iglesia y reserva las calles más empinadas para el regreso si el grupo quiere alargar el paseo.",
+      "zh": "先绕教堂街区走一圈。同行人还想多走时，再从坡度较大的支路折返。"
     }
   },
   {
@@ -137,6 +148,17 @@
         "question": "带孩子在哪里休息？",
         "answer": "逛完迷宫可在野餐区休息，再走林间步道。"
       }
+    },
+    "minutes": "60–90",
+    "entrance": {
+      "en": "Signed Balboa gate, Los Planes de Renderos road",
+      "es": "Entrada señalizada de Balboa, carretera a Los Planes de Renderos",
+      "zh": "洛斯普拉内斯德伦德罗斯公路，巴尔博亚公园标示入口"
+    },
+    "visitTip": {
+      "en": "For a family visit, choose the maze or playground before the picnic stop so you do not have to cross the park twice.",
+      "es": "Si vas en familia, elige el laberinto o la zona de juegos antes de comer para evitar cruzar el parque dos veces.",
+      "zh": "带孩子可先在迷宫和游乐场里选一站，再去野餐，省去两次穿越公园。"
     }
   },
   {
@@ -212,6 +234,17 @@
         "question": "弥撒期间可以进堂参观吗？",
         "answer": "把观光安排在弥撒之外，方便安静参观纪念空间。"
       }
+    },
+    "minutes": "25–45",
+    "entrance": {
+      "en": "Cathedral façade on Plaza Gerardo Barrios, San Salvador",
+      "es": "Fachada frente a la Plaza Gerardo Barrios, San Salvador",
+      "zh": "圣萨尔瓦多赫拉尔多·巴里奥斯广场，主教座堂正面"
+    },
+    "visitTip": {
+      "en": "Leave the middle aisle clear during services and use the square for photos of the full building.",
+      "es": "Deja libre el pasillo central durante los oficios y usa la plaza para fotografiar el edificio completo.",
+      "zh": "礼拜时给中间过道留出通道，拍建筑全景可以回到广场。"
     }
   },
   {
@@ -277,6 +310,28 @@
         "question": "只在外面能看到什么？",
         "answer": "从巴里奥斯广场看中央入口，再比较国家宫两侧的立面。"
       }
+    },
+    "minutes": "45–60",
+    "entrance": {
+      "en": "National Palace entrance by Plaza Gerardo Barrios, San Salvador",
+      "es": "Acceso del Palacio Nacional junto a Plaza Gerardo Barrios, San Salvador",
+      "zh": "圣萨尔瓦多赫拉尔多·巴里奥斯广场，国家宫访客入口"
+    },
+    "visitTip": {
+      "en": "Start in the square and leave a separate slot for the guided interior visit before heading to the library.",
+      "es": "Empieza en la plaza y reserva un turno aparte para el recorrido interior antes de ir a la biblioteca.",
+      "zh": "先逛广场，给国家宫室内导览单独留一段时间，再去图书馆。"
+    },
+    "practicalSource": "https://www.cultura.gob.sv/disfrute-de-los-recorridos-guiados-en-el-palacio-nacional/",
+    "hours": {
+      "en": "Guided visits Tuesday to Sunday, 10:00 to midnight, on the Ministry of Culture listing.",
+      "es": "Visitas guiadas de martes a domingo, de 10:00 a medianoche, según el Ministerio de Cultura.",
+      "zh": "文化部公布的导览时段为周二至周日10:00至午夜。"
+    },
+    "fees": {
+      "en": "US$1 for Salvadorans, US$3 for foreign residents and US$5 for nonresidents.",
+      "es": "US$1 para salvadoreños, US$3 para extranjeros residentes y US$5 para no residentes.",
+      "zh": "萨尔瓦多游客1美元，外国居民3美元，外国非居民5美元。"
     }
   },
   {
@@ -347,6 +402,17 @@
         "question": "看演出和参加导览是同一种活动吗？",
         "answer": "二者分开排期。想了解建筑选导览，想看演出查节目表。"
       }
+    },
+    "minutes": "20–45",
+    "entrance": {
+      "en": "Theatre frontage on Plaza Morazán, San Salvador",
+      "es": "Fachada del teatro en Plaza Morazán, San Salvador",
+      "zh": "圣萨尔瓦多莫拉桑广场，国家剧院正面"
+    },
+    "visitTip": {
+      "en": "For a show, build your evening around curtain time. The estimate here is for the square and an architecture stop.",
+      "es": "Para una función, organiza la noche según su hora de inicio. El tiempo sugerido aquí corresponde a la plaza y la visita arquitectónica.",
+      "zh": "看演出时按开场时间安排晚上行程。这里的建议时长用于游览广场和观赏建筑。"
     }
   },
   {
@@ -412,6 +478,28 @@
         "question": "停留时间短可以看什么？",
         "answer": "先挑一处展览或阅览区，再回巴里奥斯广场。"
       }
+    },
+    "minutes": "45–75",
+    "entrance": {
+      "en": "BINAES public entrance on Plaza Gerardo Barrios",
+      "es": "Entrada pública de BINAES en la Plaza Gerardo Barrios",
+      "zh": "巴里奥斯广场旁国家图书馆公共入口"
+    },
+    "visitTip": {
+      "en": "Pick one floor or reading area first. Keep voices low around people using the collections.",
+      "es": "Elige primero un piso o una sala de lectura. Habla en voz baja cerca de quienes usan las colecciones.",
+      "zh": "先选一层或一个阅览区，在读者附近放低音量。"
+    },
+    "practicalSource": "https://www.cultura.gob.sv/presidente-bukele-inauguro-la-nueva-binaes/",
+    "hours": {
+      "en": "Open 24 hours daily.",
+      "es": "Abierta las 24 horas todos los días.",
+      "zh": "每日24小时开放。"
+    },
+    "fees": {
+      "en": "General library access is free.",
+      "es": "El acceso general a la biblioteca es gratuito.",
+      "zh": "图书馆公共区域免费进入。"
     }
   },
   {
@@ -477,6 +565,17 @@
         "question": "怎样辨认自由广场？",
         "answer": "认准独立纪念碑和旁边玫瑰圣母堂的弧形屋顶。"
       }
+    },
+    "minutes": "15–25",
+    "entrance": {
+      "en": "Plaza Libertad, beside Iglesia El Rosario, central San Salvador",
+      "es": "Plaza Libertad, junto a la iglesia El Rosario, Centro Histórico",
+      "zh": "圣萨尔瓦多历史中心自由广场，玫瑰圣母堂旁"
+    },
+    "visitTip": {
+      "en": "Use the church-side edge to meet your group and cross the plaza together toward the monument.",
+      "es": "Reúne al grupo en el borde de la iglesia y cruza la plaza hacia el monumento.",
+      "zh": "可在靠教堂的一侧集合，再一起穿过广场看纪念碑。"
     }
   },
   {
@@ -542,6 +641,17 @@
         "question": "演出前在哪里会合？",
         "answer": "在广场的莫拉桑纪念像附近会合，给剧院入口的队伍留出空间。"
       }
+    },
+    "minutes": "10–20",
+    "entrance": {
+      "en": "Plaza Morazán, directly in front of the National Theatre",
+      "es": "Plaza Morazán, frente al Teatro Nacional",
+      "zh": "莫拉桑广场，国家剧院正对面"
+    },
+    "visitTip": {
+      "en": "Keep the monument and the theatre doorway as two stops so you have room to observe the alignment between them.",
+      "es": "Haz dos paradas, una en el monumento y otra en la puerta del teatro, para apreciar su alineación.",
+      "zh": "分别在纪念像和剧院入口停留，两个角度都能看清它们的相对位置。"
     }
   },
   {
@@ -607,6 +717,17 @@
         "question": "需要在这里停留很久吗？",
         "answer": "前往圣心圣殿时，可以在纪念像旁作短暂停留。"
       }
+    },
+    "minutes": "10–20",
+    "entrance": {
+      "en": "Parque Simón Bolívar, San Salvador historic center",
+      "es": "Parque Simón Bolívar, Centro Histórico de San Salvador",
+      "zh": "圣萨尔瓦多历史中心，西蒙·玻利瓦尔公园"
+    },
+    "visitTip": {
+      "en": "Start at a corner to read the shape of the square, then approach the monument from the pedestrian edge.",
+      "es": "Empieza en una esquina para distinguir la forma de la plaza y después acércate al monumento por el borde peatonal.",
+      "zh": "先在广场一角看空间形状，再从行人一侧靠近纪念像。"
     }
   },
   {
@@ -632,9 +753,9 @@
       "zh": "步行穿过自由广场，在广场旁找教堂入口。"
     },
     "highlight": {
-      "en": "Look up from the aisle to see how the curved roof and colored light work together. Follow the church’s photography rules.",
-      "es": "Mira desde el pasillo cómo se unen la cubierta curva y la luz de color. Respeta las normas de fotografía del templo.",
-      "zh": "从过道抬头看弧顶和彩光如何连在一起，并遵守教堂拍摄规定。"
+      "en": "Observe the breadth of the concrete arch from Plaza Libertad and compare it with the adjoining street fronts.",
+      "es": "Observa la amplitud del arco de concreto desde la Plaza Libertad y compárala con las fachadas vecinas.",
+      "zh": "从自由广场观察混凝土拱形的跨度，再对照相邻街屋的立面。"
     },
     "nextStop": {
       "en": "Return to Plaza Libertad to see the independence monument from the other side.",
@@ -644,9 +765,9 @@
     "photo": "/nearby/iglesia-el-rosario.webp",
     "photoSource": "https://d2vbr83hnyiux1.cloudfront.net/image/975050285728/image_3vff1j7g4p18rd8adbfo87aa2p/-FWEBP-C2050x1153%2C0%2C106-S1440x810",
     "hours": {
-      "en": "Monday to Saturday, 09:00–17:00. Sunday morning is reserved around services.",
-      "es": "De lunes a sábado de 09:00 a 17:00. El domingo por la mañana la actividad gira en torno a las misas.",
-      "zh": "周一至周六 09:00–17:00，周日上午以弥撒安排为主。"
+      "en": "The parish suspended tourist visits in September 2026. View the exterior from Plaza Libertad.",
+      "es": "La parroquia suspendió las visitas turísticas en septiembre de 2026. Visita el exterior desde la Plaza Libertad.",
+      "zh": "堂区于2026年9月暂停旅游参观，可从自由广场看教堂外观。"
     },
     "background": {
       "en": "Rubén Martínez designed the modern church. The concrete arch shapes the interior and the stained glass gives different parts of the nave their color.",
@@ -654,9 +775,9 @@
       "zh": "现代教堂由鲁文·马丁内斯设计。混凝土拱顶塑造内部空间，彩色玻璃则给中殿的不同区域染上颜色。"
     },
     "photoTip": {
-      "en": "When photography is permitted, frame the arch from the aisle with the flash off.",
-      "es": "Si permiten fotografiar, encuadra el arco desde el pasillo sin flash.",
-      "zh": "获准拍照时，从过道拍拱顶并关闭闪光灯。"
+      "en": "From Plaza Libertad, frame the church’s curved roof with the open area in the foreground.",
+      "es": "Desde la Plaza Libertad, encuadra la cubierta curva del templo con el espacio abierto en primer plano.",
+      "zh": "从自由广场取景，把开敞的广场作为前景，拍进教堂的弧形屋顶。"
     },
     "managementSource": "https://misas.org/p/iglesia-el-rosario-san-salvador",
     "management": {
@@ -666,17 +787,34 @@
     },
     "visitFaq": {
       "en": {
-        "question": "Where is the stained glass easiest to see?",
-        "answer": "When the nave is open to visitors, look up from the aisle at the glass set along the arch."
+        "question": "Where can I see the church from outside?",
+        "answer": "From Plaza Libertad, frame the church’s curved roof with the open area in the foreground."
       },
       "es": {
-        "question": "¿Desde dónde se ven mejor los vitrales?",
-        "answer": "Cuando la nave esté abierta, mira desde el pasillo hacia los vitrales del arco."
+        "question": "¿Desde dónde se puede ver el exterior?",
+        "answer": "Desde la Plaza Libertad, encuadra la cubierta curva del templo con el espacio abierto en primer plano."
       },
       "zh": {
-        "question": "在哪里最容易看清彩窗？",
-        "answer": "中殿开放时，在过道抬头看沿拱顶布置的彩窗。"
+        "question": "从哪里看教堂外观？",
+        "answer": "从自由广场取景，把开敞的广场作为前景，拍进教堂的弧形屋顶。"
       }
+    },
+    "minutes": "10–20",
+    "entrance": {
+      "en": "4.ª Calle Oriente, next to Plaza Libertad",
+      "es": "4.ª Calle Oriente, junto a Plaza Libertad",
+      "zh": "自由广场旁，东四街"
+    },
+    "visitTip": {
+      "en": "Use the public plaza for an exterior visit. Look for how the concrete arch meets the square at street level.",
+      "es": "Haz la visita exterior desde la plaza pública. Observa cómo el arco de concreto se encuentra con la calle.",
+      "zh": "从公共广场参观外观，留意混凝土拱形在街面如何收边。"
+    },
+    "practicalSource": "https://www.elsalvador.com/turismo/cultura-viva/iglesia-el-rosario-entrada-de-turistas/1292626/2026/",
+    "fees": {
+      "en": "The exterior can be viewed for free from Plaza Libertad.",
+      "es": "La vista exterior desde la Plaza Libertad es gratuita.",
+      "zh": "从自由广场免费观览外观。"
     }
   },
   {
@@ -747,6 +885,17 @@
         "question": "站在街面先看什么？",
         "answer": "先看正门的尖拱轮廓，再沿立面往上看窗户。"
       }
+    },
+    "minutes": "15–30",
+    "entrance": {
+      "en": "Pasaje José Simeón Cañas, San Salvador historic center",
+      "es": "Pasaje José Simeón Cañas, Centro Histórico de San Salvador",
+      "zh": "圣萨尔瓦多历史中心，何塞·西梅翁·卡尼亚斯巷"
+    },
+    "visitTip": {
+      "en": "Give the façade time even on an exterior-only stop. The pointed portal and upper windows are best compared from the same position.",
+      "es": "Dedica tiempo a la fachada incluso en una parada exterior. Compara la portada apuntada y los vanos altos desde el mismo lugar.",
+      "zh": "即使只看外观，也可以从同一位置比较正门尖拱和上方高窗。"
     }
   },
   {
@@ -817,6 +966,17 @@
         "question": "为什么宜从阿尔塞街走来？",
         "answer": "沿这条街靠近时能看到立面，也容易找到不挡路的停留位置。"
       }
+    },
+    "minutes": "15–30",
+    "entrance": {
+      "en": "Calle Arce 810, San Salvador",
+      "es": "Calle Arce 810, San Salvador",
+      "zh": "圣萨尔瓦多阿尔塞街810号"
+    },
+    "visitTip": {
+      "en": "Approach on Calle Arce and stop to look up only where the pavement stays clear for passing pedestrians.",
+      "es": "Acércate por la Calle Arce y detente a mirar arriba donde quede espacio para los peatones.",
+      "zh": "沿阿尔塞街靠近，选不妨碍行人的位置停下仰看。"
     }
   },
   {
@@ -882,6 +1042,17 @@
         "question": "怎么把公园串进老城步行路线？",
         "answer": "把它安排为室外短休站，再往国家剧院和莫拉桑广场走。"
       }
+    },
+    "minutes": "10–20",
+    "entrance": {
+      "en": "Parque San José, San Salvador historic center",
+      "es": "Parque San José, Centro Histórico de San Salvador",
+      "zh": "圣萨尔瓦多历史中心，圣何塞公园"
+    },
+    "visitTip": {
+      "en": "Treat this as a neighborhood-scale outdoor pause and continue to Morazán while you are still on the historic-center walking route.",
+      "es": "Úsalo como pausa al aire libre y continúa a Morazán dentro del mismo paseo por el Centro Histórico.",
+      "zh": "把它当作街区短休站，再沿老城步行路线走到莫拉桑广场。"
     }
   },
   {
@@ -947,6 +1118,17 @@
         "question": "广场周边能看到哪些建筑？",
         "answer": "从广场开阔处对照主教座堂、国家宫和国家图书馆。"
       }
+    },
+    "minutes": "15–30",
+    "entrance": {
+      "en": "Equestrian monument at Plaza Gerardo Barrios, San Salvador",
+      "es": "Monumento ecuestre de Plaza Gerardo Barrios, San Salvador",
+      "zh": "圣萨尔瓦多赫拉尔多·巴里奥斯广场，骑马纪念像"
+    },
+    "visitTip": {
+      "en": "Set the equestrian statue as your meeting point before splitting off toward the cathedral or library.",
+      "es": "Usa la estatua ecuestre como punto de encuentro antes de ir hacia la catedral o la biblioteca.",
+      "zh": "以骑马雕像为会合点，再分别前往主教座堂或图书馆。"
     }
   },
   {
@@ -1022,6 +1204,17 @@
         "question": "亲子行程怎么串联公园和博物馆？",
         "answer": "花园步道可安排在进馆前或出馆后，丁马林博物馆单独预留时间。"
       }
+    },
+    "minutes": "45–75",
+    "entrance": {
+      "en": "Pedestrian entrances on Alameda Roosevelt, San Salvador",
+      "es": "Accesos peatonales sobre la Alameda Roosevelt, San Salvador",
+      "zh": "圣萨尔瓦多罗斯福大道，公园步行入口"
+    },
+    "visitTip": {
+      "en": "Use the garden paths for an active walk and keep the memorial stop quiet.",
+      "es": "Usa los senderos del jardín para caminar y mantén tranquila la parada en el memorial.",
+      "zh": "在花园步道上散步，到了纪念空间放低声音。"
     }
   },
   {
@@ -1097,6 +1290,17 @@
         "question": "天文馆一场多久？",
         "answer": "馆方公布的天文馆场次为30分钟，需在看展时间之外另留时间。"
       }
+    },
+    "minutes": "120–150",
+    "entrance": {
+      "en": "6.ª–10.ª Calle Poniente, Colonia Flor Blanca, San Salvador",
+      "es": "6.ª–10.ª Calle Poniente, colonia Flor Blanca, San Salvador",
+      "zh": "圣萨尔瓦多弗洛尔布兰卡区，西六街至西十街一带"
+    },
+    "visitTip": {
+      "en": "Arrange the planetarium before starting the hands-on rooms so its session fits the family visit.",
+      "es": "Organiza el planetario antes de comenzar las salas interactivas para que la función encaje en la visita familiar.",
+      "zh": "先安排好天文馆场次，再逛互动展厅，避免游览与场次时间重叠。"
     }
   },
   {
@@ -1167,7 +1371,19 @@
         "question": "档案展应该怎么看？",
         "answer": "先读时间线再看单张照片，理解个人见证如何对应历史时期。"
       }
-    }
+    },
+    "minutes": "45–75",
+    "entrance": {
+      "en": "27 Avenida Norte, Urbanización La Esperanza #1140, between 19 and 21 Calle Poniente",
+      "es": "27 Avenida Norte, Urbanización La Esperanza #1140, entre 19 y 21 Calle Poniente",
+      "zh": "拉埃斯佩兰萨住宅区1140号，北27大道与西19街、西21街之间"
+    },
+    "visitTip": {
+      "en": "Reserve archival consultation separately and allow a quieter visit for the public exhibitions.",
+      "es": "Reserva por separado la consulta de archivos y deja tiempo para recorrer con calma las exposiciones públicas.",
+      "zh": "查阅档案须单独预约，公共展览可另留时间慢慢看。"
+    },
+    "practicalSource": "https://museo.com.sv/wp-content/uploads/2025/05/Boletin-Informativo-MUPI-60-abril-y-mayo-2025-Museo-de-la-Palabra-y-la-Imagen.pdf"
   },
   {
     "slug": "plaza-salvador-del-mundo",
@@ -1232,6 +1448,17 @@
         "question": "步行怎么靠近纪念碑？",
         "answer": "从罗斯福大道的标示过街点进入，再走广场步道。"
       }
+    },
+    "minutes": "15–25",
+    "entrance": {
+      "en": "Public approaches from Alameda Roosevelt, San Salvador",
+      "es": "Accesos peatonales desde la Alameda Roosevelt, San Salvador",
+      "zh": "圣萨尔瓦多罗斯福大道，广场步行入口"
+    },
+    "visitTip": {
+      "en": "Walk the paved approaches around the monument and use marked crossings when leaving.",
+      "es": "Recorre los accesos pavimentados alrededor del monumento y usa los cruces señalizados al salir.",
+      "zh": "沿纪念碑周围的铺装通道走，离开时走有标识的过街点。"
     }
   },
   {
@@ -1307,6 +1534,17 @@
         "question": "步行和驾车分别走哪个入口？",
         "answer": "步行可走拉马斯科塔街尽头，驾车可找耶路撒冷大道入口。"
       }
+    },
+    "minutes": "60–90",
+    "entrance": {
+      "en": "Avenida Jerusalén or the end of Calle La Mascota",
+      "es": "Avenida Jerusalén o final de la Calle La Mascota",
+      "zh": "耶路撒冷大道或拉马斯科塔街尽头"
+    },
+    "visitTip": {
+      "en": "Choose a signed loop that returns to your entrance. Keep a map of that gate for the return ride.",
+      "es": "Elige un circuito señalizado que vuelva al mismo acceso y guarda en el mapa el punto de recogida.",
+      "zh": "选能回到原入口的标示环线，并保存入口位置供回程上车。"
     }
   },
   {
@@ -1382,6 +1620,17 @@
         "question": "可以顺路看室外纪念碑吗？",
         "answer": "可以，看完展厅后在室外为革命纪念碑留一站。"
       }
+    },
+    "minutes": "60–90",
+    "entrance": {
+      "en": "End of Avenida La Revolución, San Benito, San Salvador",
+      "es": "Final de la Avenida La Revolución, San Benito, San Salvador",
+      "zh": "圣萨尔瓦多圣贝尼托区，革命大道尽头"
+    },
+    "visitTip": {
+      "en": "Start with the outdoor monument, then choose an exhibition according to the museum’s program.",
+      "es": "Empieza en el monumento exterior y después elige una exposición de la programación del museo.",
+      "zh": "先从室外革命纪念碑看起，再按馆方展览安排选一个展厅。"
     }
   },
   {
@@ -1457,6 +1706,17 @@
         "question": "哪些展品适合搭配遗址行程？",
         "answer": "去霍亚德塞伦或圣安德烈斯之前，先看考古器物及其说明。"
       }
+    },
+    "minutes": "60–100",
+    "entrance": {
+      "en": "Avenida La Revolución, San Benito, San Salvador",
+      "es": "Avenida La Revolución, San Benito, San Salvador",
+      "zh": "圣萨尔瓦多圣贝尼托区，革命大道"
+    },
+    "visitTip": {
+      "en": "Group objects by material or use as you go. This makes the archaeological rooms easier to follow.",
+      "es": "Agrupa mentalmente las piezas por material o uso para seguir con más facilidad las salas arqueológicas.",
+      "zh": "参观时按材质或用途对照器物，考古展厅更容易看懂。"
     }
   },
   {
@@ -1532,6 +1792,17 @@
         "question": "可以带自行车或宠物狗吗？",
         "answer": "园方规定自行车和宠物均不入园，植物收藏区可步行游览。"
       }
+    },
+    "minutes": "60–90",
+    "entrance": {
+      "en": "Plan de La Laguna, Antiguo Cuscatlán",
+      "es": "Plan de La Laguna, Antiguo Cuscatlán",
+      "zh": "安蒂瓜库斯卡特兰，拉拉古纳园区"
+    },
+    "visitTip": {
+      "en": "Follow the marked paths between collections and photograph labels without stepping into beds.",
+      "es": "Sigue los senderos entre colecciones y fotografía los rótulos sin pisar los arriates.",
+      "zh": "沿标示步道穿过不同植物区，拍标牌时留在花坛之外。"
     }
   },
   {
@@ -1602,7 +1873,24 @@
         "question": "不下火山口能看到小锥体吗？",
         "answer": "可以，沿园内步道走到指定观景台，向火山口内看。"
       }
-    }
+    },
+    "minutes": "60–90",
+    "entrance": {
+      "en": "National park gate on Carretera al Boquerón, Santa Tecla",
+      "es": "Entrada del parque nacional en la carretera al Boquerón, Santa Tecla",
+      "zh": "圣特克拉，博克龙公路上的国家公园入口"
+    },
+    "visitTip": {
+      "en": "Allow time to walk to the rim and back. Look at El Boqueroncito from the designated platforms.",
+      "es": "Deja tiempo para subir al borde y regresar. Observa El Boqueroncito desde los miradores habilitados.",
+      "zh": "预留往返火山口边缘的步行时间，在指定观景台观察博克龙小锥体。"
+    },
+    "fees": {
+      "en": "The national tourism site lists US$1 for Salvadorans and US$2 for international visitors. The park posts its ticket rates at the gate.",
+      "es": "El portal nacional de turismo publica US$1 para salvadoreños y US$2 para extranjeros. El parque muestra sus tarifas en la entrada.",
+      "zh": "国家旅游网站列出的票价为萨尔瓦多游客1美元、外国游客2美元，购票以入口公布的票价为准。"
+    },
+    "practicalSource": "https://www.elsalvador.travel/destination/parque-nacional-el-boqueron/en/"
   },
   {
     "slug": "lago-de-ilopango",
@@ -1677,6 +1965,17 @@
         "question": "想去湖边，有明确入口的地点在哪里？",
         "answer": "可选伊洛潘戈一侧的阿普洛游憩公园，有独立的访客入口。"
       }
+    },
+    "minutes": "60–120",
+    "entrance": {
+      "en": "Choose a specific shore access, such as the entrance to Parque Recreativo Apulo",
+      "es": "Elige un acceso concreto, como la entrada del Parque Recreativo Apulo",
+      "zh": "先选具体湖岸入口，例如阿普洛游憩公园入口"
+    },
+    "visitTip": {
+      "en": "Decide on one shore stop before leaving so that the map pin for the lake does not determine your driving route.",
+      "es": "Elige una parada concreta en la ribera antes de salir para que la ruta por carretera lleve a un acceso real.",
+      "zh": "出发前先定一处湖岸停留点，驾车路线以实际入口为终点。"
     }
   },
   {
@@ -1752,6 +2051,17 @@
         "question": "回程在哪里约车？",
         "answer": "把有标识的公园入口设为上车点，下到湖边前先保存位置。"
       }
+    },
+    "minutes": "60–120",
+    "entrance": {
+      "en": "Signed Apulo gate, cantón Dolores Apulo, Ilopango",
+      "es": "Entrada señalizada de Apulo, cantón Dolores Apulo, Ilopango",
+      "zh": "伊洛潘戈多洛雷斯阿普洛，公园标示入口"
+    },
+    "visitTip": {
+      "en": "Start from the signed gate and use the same place to meet your ride after the lakeside walk.",
+      "es": "Empieza en la entrada señalizada y vuelve allí para el transporte después del paseo junto al lago.",
+      "zh": "从有标示的入口进园，走完湖岸后回到同一处搭车。"
     }
   },
   {
@@ -1789,9 +2099,9 @@
     "photo": "/nearby/parque-arqueologico-joya-de-ceren.webp",
     "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/joyadeceren.jpg",
     "hours": {
-      "en": "El Salvador Travel lists 09:00–16:00. Check the park’s schedule when planning a Monday visit.",
-      "es": "El Salvador Travel indica de 09:00 a 16:00. Para ir un lunes consulta el horario del parque.",
-      "zh": "萨尔瓦多旅游局公布的时段为 09:00–16:00。周一出行请看园方当日开放安排。"
+      "en": "Tuesday to Sunday, 09:00–16:00.",
+      "es": "De martes a domingo, de 09:00 a 16:00.",
+      "zh": "周二至周日09:00–16:00。"
     },
     "background": {
       "en": "Ash preserved the layout of an agricultural community, including domestic and storage spaces. Read the structures at household scale and compare the adjacent work areas.",
@@ -1822,6 +2132,23 @@
         "question": "这里和圣安德烈斯有什么不同？",
         "answer": "霍亚德塞伦保留农业村落的住家和生活空间，圣安德烈斯则以抬高的仪式建筑群为主。"
       }
+    },
+    "minutes": "60–90",
+    "entrance": {
+      "en": "Km 35, road from San Salvador to San Juan Opico, La Libertad",
+      "es": "Km 35, carretera de San Salvador a San Juan Opico, La Libertad",
+      "zh": "拉利伯塔德省，圣萨尔瓦多至圣胡安奥皮科公路35公里处"
+    },
+    "visitTip": {
+      "en": "Use the guide and the covered viewing areas to connect the domestic structures with their uses.",
+      "es": "Aprovecha el guía y las áreas cubiertas para relacionar cada estructura doméstica con su uso.",
+      "zh": "跟随导览在遮棚观览区看各处住家遗存，并对照它们原来的用途。"
+    },
+    "practicalSource": "https://www.cultura.gob.sv/parque-arqueologico-joya-de-ceren/",
+    "fees": {
+      "en": "US$1 for Salvadorans, US$3 for Central Americans, US$7 for foreign residents, and US$10 for other nonresidents.",
+      "es": "US$1 para salvadoreños, US$3 para centroamericanos, US$7 para extranjeros residentes y US$10 para otros no residentes.",
+      "zh": "萨尔瓦多游客1美元，中美洲游客3美元，外国居民7美元，其他外国非居民10美元。"
     }
   },
   {
@@ -1859,9 +2186,9 @@
     "photo": "/nearby/parque-arqueologico-san-andres.webp",
     "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/Sitio-Arqueologico-San-Andres-3.jpg",
     "hours": {
-      "en": "El Salvador Travel lists 09:00–16:00. Check the park’s schedule when planning a Monday visit.",
-      "es": "El Salvador Travel indica de 09:00 a 16:00. Para ir un lunes consulta el horario del parque.",
-      "zh": "萨尔瓦多旅游局公布的时段为 09:00–16:00。周一出行请看园方当日开放安排。"
+      "en": "Tuesday to Sunday, 09:00–16:00.",
+      "es": "De martes a domingo, de 09:00 a 16:00.",
+      "zh": "周二至周日09:00–16:00。"
     },
     "background": {
       "en": "The buildings of the raised Acropolis show how the ceremonial center was separated vertically from the surrounding ground. Look for the relationship between the platforms and the mounds.",
@@ -1892,6 +2219,23 @@
         "question": "在卫城应观察什么？",
         "answer": "观察台基如何让仪式建筑高出谷地地面。"
       }
+    },
+    "minutes": "60–90",
+    "entrance": {
+      "en": "Km 35, Carretera Panamericana, Ciudad Arce, La Libertad",
+      "es": "Km 35, carretera Panamericana, Ciudad Arce, La Libertad",
+      "zh": "拉利伯塔德省阿尔塞城，泛美公路35公里处"
+    },
+    "visitTip": {
+      "en": "Stay on designated paths around the Acropolis and set aside travel time for Joya de Cerén as a separate gate.",
+      "es": "Mantente en los senderos de la Acrópolis y reserva tiempo de traslado para la entrada separada de Joya de Cerén.",
+      "zh": "沿卫城的规定步道走，若续游霍亚德塞伦，要另留前往另一个入口的交通时间。"
+    },
+    "practicalSource": "https://www.cultura.gob.sv/parque-arqueologico-san-andres/",
+    "fees": {
+      "en": "US$1 for Salvadorans, US$3 for Central Americans and foreign residents, and US$5 for other nonresidents.",
+      "es": "US$1 para salvadoreños, US$3 para centroamericanos y extranjeros residentes y US$5 para otros no residentes.",
+      "zh": "萨尔瓦多游客1美元，中美洲游客及外国居民3美元，其他外国非居民5美元。"
     }
   },
   {
@@ -1929,9 +2273,9 @@
     "photo": "/nearby/parque-arqueologico-cihuatan.webp",
     "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/DestinationCihuatan.jpg",
     "hours": {
-      "en": "El Salvador Travel lists 09:00–16:00. Start early for a longer walk through the exposed site.",
-      "es": "El Salvador Travel indica de 09:00 a 16:00. Empieza temprano para recorrer el sitio al aire libre.",
-      "zh": "萨尔瓦多旅游局公布的时段为 09:00–16:00。遗址多为露天区域，适合早些开始走。"
+      "en": "Tuesday to Sunday, 09:00–16:00.",
+      "es": "De martes a domingo, de 09:00 a 16:00.",
+      "zh": "周二至周日09:00–16:00。"
     },
     "background": {
       "en": "The settlement preserves evidence of a post-Classic urban center. The contrast between long ball courts and raised ceremonial structures shows how space was organized for different activities.",
@@ -1962,6 +2306,23 @@
         "question": "在哪里开始看更容易理解遗址布局？",
         "answer": "先在导览图上找到球场，再比较它们和抬高建筑的位置。"
       }
+    },
+    "minutes": "45–75",
+    "entrance": {
+      "en": "Km 36.5, Carretera Troncal del Norte, north of Aguilares",
+      "es": "Km 36.5, carretera Troncal del Norte, al norte de Aguilares",
+      "zh": "阿吉拉雷斯以北，北部干线公路36.5公里处"
+    },
+    "visitTip": {
+      "en": "Bring water for the exposed walk and begin with the site plan before visiting the courts.",
+      "es": "Lleva agua para el tramo al sol y mira el plano antes de caminar hacia las canchas.",
+      "zh": "露天步行段要带水，前往球场之前先看园区导览图。"
+    },
+    "practicalSource": "https://www.cultura.gob.sv/parque-arqueologico-cihuatan/",
+    "fees": {
+      "en": "US$1 for Salvadorans, US$3 for Central Americans and foreign residents, and US$5 for other nonresidents.",
+      "es": "US$1 para salvadoreños, US$3 para centroamericanos y extranjeros residentes y US$5 para otros no residentes.",
+      "zh": "萨尔瓦多游客1美元，中美洲游客及外国居民3美元，其他外国非居民5美元。"
     }
   },
   {
@@ -2037,6 +2398,17 @@
         "question": "在哪里安排向导步行？",
         "answer": "先到滨海公路55公里处的接待台，选择当日可走的路线。"
       }
+    },
+    "minutes": "90–150",
+    "entrance": {
+      "en": "Km 55, Carretera del Litoral, near San Diego",
+      "es": "Km 55, carretera del Litoral, cerca de San Diego",
+      "zh": "圣迭戈附近，滨海公路55公里处"
+    },
+    "visitTip": {
+      "en": "Build the visit around the available guided trail and follow the guide’s pace and stopping points.",
+      "es": "Organiza la visita según la ruta guiada disponible y sigue su ritmo y sus paradas.",
+      "zh": "按接待处当天开放的向导路线安排时间，途中跟随向导的节奏和停留点。"
     }
   },
   {
@@ -2112,6 +2484,17 @@
         "question": "不下水能看到冲浪吗？",
         "answer": "可以，站在干燥沙滩上看，以海中巨石辨认方向。"
       }
+    },
+    "minutes": "60–120",
+    "entrance": {
+      "en": "Village beach access, Tamanique, on the coastal highway",
+      "es": "Acceso desde el pueblo, Tamanique, carretera del Litoral",
+      "zh": "滨海公路塔马尼克区，村镇通往海滩的入口"
+    },
+    "visitTip": {
+      "en": "Watch the surf from dry ground and leave a clear path along the shore for people returning from the water.",
+      "es": "Mira el oleaje desde suelo seco y deja libre el paso a quienes salen del agua.",
+      "zh": "站在干燥地面看浪，给从水里上岸的人留出通道。"
     }
   },
   {
@@ -2187,6 +2570,17 @@
         "question": "地图里应该选哪个埃尔松特？",
         "answer": "选择奇尔蒂乌潘的埃尔松特海滩，从村镇步行到海滩入口。"
       }
+    },
+    "minutes": "60–120",
+    "entrance": {
+      "en": "Village beach access, Chiltiupán, on the coastal highway",
+      "es": "Acceso desde el pueblo, Chiltiupán, carretera del Litoral",
+      "zh": "滨海公路奇尔蒂乌潘区，村镇通往海滩的入口"
+    },
+    "visitTip": {
+      "en": "Look along the shoreline from dry sand and give the waves room around the low rocks.",
+      "es": "Observa la costa desde la arena seca y deja margen al oleaje junto a las rocas bajas.",
+      "zh": "从干沙上顺海岸线观察，和低矮岩石附近的涌浪保持距离。"
     }
   },
   {
@@ -2262,6 +2656,17 @@
         "question": "山顶定位就是登山口吗？",
         "answer": "地图点位用于辨认火山，登山口应另外与向导约定。"
       }
+    },
+    "minutes": "20–40",
+    "entrance": {
+      "en": "The volcano map identifies both summits. Use a public lookout for this short visit.",
+      "es": "El mapa identifica las dos cumbres. Para esta visita corta, elige un mirador público.",
+      "zh": "地图定位为火山双峰。短游请选择公共观景台。"
+    },
+    "visitTip": {
+      "en": "Use this time estimate for a viewpoint visit. A summit hike needs a guide and its own trailhead and schedule.",
+      "es": "El tiempo sugerido corresponde al mirador. La subida requiere guía, punto de partida y horario propios.",
+      "zh": "建议时长适用于观景台停留。登顶应另找向导，并单独安排登山口与出发时间。"
     }
   }
 ]
