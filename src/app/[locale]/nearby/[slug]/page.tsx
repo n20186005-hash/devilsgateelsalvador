@@ -8,8 +8,6 @@ import { SITE, type SiteLocale } from '@/lib/site';
 
 type Props = { params: Promise<{ locale: SiteLocale; slug: string }> };
 
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return places.map(({ slug }) => ({ slug }));
 }
