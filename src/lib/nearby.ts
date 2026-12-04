@@ -1,0 +1,53 @@
+import { SITE, SITE_LOCALES, type SiteLocale } from './site';
+import placesData from './nearby-places.json';
+import type { Metadata } from 'next';
+
+type Localized = Record<SiteLocale, string>;
+export type Place = {
+  slug: string;
+  localName: string;
+  name: Localized;
+  area: string;
+  group: 'panchimalco' | 'historic' | 'metro' | 'daytrip';
+  kind: 'park' | 'square' | 'church' | 'museum' | 'outdoor' | 'town' | 'culture';
+  source: string;
+  photo?: string;
+  photoSource?: string;
+  description: Localized;
+  arrival: Localized;
+  highlight: Localized;
+  nextStop: Localized;
+  hours?: Localized;
+  fees?: Localized;
+  background: Localized;
+  photoTip: Localized;
+  entrance: Localized;
+  minutes: string;
+  visitTip: Localized;
+  practicalSource?: string;
+  management: Localized;
+  managementSource: string;
+  visitFaq: Record<SiteLocale, { question: string; answer: string }>;
+};
+export const places: Place[] = placesData as Place[];
+
+export function mapUrl(place: Place) {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.localName + ', ' + place.area + ', El Salvador')}`;
+}
+
+export function nearbyMetadata(locale: SiteLocale, path: string, title: string, description: string, photo?: string): Metadata {
+  const url = `${SITE.url}/${locale}${path}`;
+  return {
+    title: `${title} | Devil’s Gate`,
+    description,
+    alternates: {
+      canonical: url,
+      languages: {
+        ...Object.fromEntries(SITE_LOCALES.map(lang => [lang, `${SITE.url}/${lang}${path}`])),
+        'x-default': `${SITE.url}/es${path}`,
+      },
+    },
+    openGraph: { title, description, url, type: 'website', images: photo ? [{ url: photo, alt: title }] : [] },
+    twitter: { card: photo ? 'summary_large_image' : 'summary', title, description, images: photo ? [photo] : [] },
+  };
+}

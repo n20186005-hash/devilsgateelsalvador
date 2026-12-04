@@ -338,6 +338,7 @@
     "guideContent": "Al visitar, puedes comenzar desde la **entrada** para sentir la atmósfera natural; luego disfruta de las espectaculares vistas de montaña en el **mirador**; a continuación, explora los **senderos naturales** para sentir el fresco aire de montaña; finalmente, descansa en el **área de descanso** para comprender profundamente la importante posición de estos paisajes naturales en la cultura natural de El Salvador."
   },
   "nearby": {
+    "directory": "Explorar todos los lugares cercanos",
     "title": "Lugares y Atracciones Alrededor de Puerta del Diablo",
     "description": "Al visitar Puerta del Diablo, los visitantes pueden explorar fácilmente los puntos de referencia y atracciones cercanas, incluidos el Volcán de San Vicente (Chinchontepec) y el Lago de Ilopango, que pueden admirarse desde los miradores del parque en días despejados.",
     "items": [

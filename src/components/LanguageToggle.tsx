@@ -2,6 +2,7 @@
 
 import { useLocale } from 'next-intl';
 import { usePathname, routing, Link } from '@/i18n/routing';
+import { useParams } from 'next/navigation';
 import { useState, useRef, useEffect } from 'react';
 
 const labels: Record<string, string> = {
@@ -13,6 +14,8 @@ const labels: Record<string, string> = {
 export default function LanguageToggle() {
   const locale = useLocale();
   const pathname = usePathname();
+  const { slug } = useParams<{ slug?: string }>();
+  const href = pathname === '/nearby/[slug]' ? (slug ? { pathname, params: { slug } } : '/nearby' as const) : pathname;
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -56,7 +59,7 @@ export default function LanguageToggle() {
           {routing.locales.map((loc) => (
             <Link
               key={loc}
-              href={pathname}
+              href={href}
               locale={loc}
               onClick={() => setOpen(false)}
               className="w-full text-left px-4 py-2.5 text-sm transition-colors"
