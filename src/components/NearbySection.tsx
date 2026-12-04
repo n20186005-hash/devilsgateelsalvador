@@ -1,6 +1,9 @@
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations, useMessages, useLocale } from 'next-intl';
+
+const landmarkSlugs = ['volcan-de-san-vicente-chinchontepec', 'lago-de-ilopango'];
 
 export default function NearbySection() {
+  const locale = useLocale();
   const t = useTranslations('nearby');
   const messages = useMessages() as any;
   const items = (messages?.nearby?.items || []) as Array<{
@@ -9,7 +12,7 @@ export default function NearbySection() {
   }>;
 
   return (
-    <section className="section-padding" style={{ background: 'var(--bg-primary)' }}>
+    <section id="nearby" className="section-padding" style={{ background: 'var(--bg-primary)' }}>
       <div className="max-w-4xl mx-auto">
         <h2
           className="font-display text-3xl sm:text-4xl font-semibold mb-6"
@@ -44,7 +47,9 @@ export default function NearbySection() {
                   <circle cx="12" cy="10" r="3" />
                 </svg>
                 <h3 className="font-display text-lg font-semibold" style={{ color: 'var(--text-primary)' }}>
-                  {item.name}
+                  {landmarkSlugs[i] ? (
+                    <a className="hover:underline" href={`/${locale}/nearby/${landmarkSlugs[i]}`}>{item.name}</a>
+                  ) : item.name}
                 </h3>
               </div>
               <p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
@@ -53,6 +58,9 @@ export default function NearbySection() {
             </div>
           ))}
         </div>
+        <a href={`/${locale}/nearby`} className="inline-block mt-6 font-semibold underline underline-offset-4" style={{ color: 'var(--accent)' }}>
+          {t('directory')}
+        </a>
       </div>
     </section>
   );

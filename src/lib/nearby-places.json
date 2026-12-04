@@ -1,0 +1,1322 @@
+[
+  {
+    "slug": "panchimalco",
+    "group": "panchimalco",
+    "kind": "town",
+    "localName": "Panchimalco",
+    "name": {
+      "en": "Panchimalco",
+      "es": "Panchimalco",
+      "zh": "潘奇马尔科古镇"
+    },
+    "area": "Panchimalco",
+    "source": "https://elsalvador.travel/esp/panchimalco/",
+    "description": {
+      "en": "Stone-paved streets and the Las Flores y Las Palmas tradition give this hill town its character.",
+      "es": "Las calles empedradas y la tradición de Las Flores y Las Palmas marcan la identidad del pueblo.",
+      "zh": "石板街道和鲜花棕榈节是这座山城的特色。"
+    },
+    "arrival": {
+      "en": "Drive down from Devil’s Gate toward the town center and begin near Santa Cruz de Roma.",
+      "es": "Baja desde la Puerta del Diablo hacia el casco urbano y empieza cerca de Santa Cruz de Roma.",
+      "zh": "从魔鬼之门沿公路下到镇中心，以圣十字教堂一带为起点。"
+    },
+    "highlight": {
+      "en": "Walk the streets around the colonial church and look back along the cobblestones for a street-level view.",
+      "es": "Recorre las calles de la iglesia colonial y mira cuesta arriba para encuadrar el empedrado.",
+      "zh": "沿殖民时期教堂周边的小路走一圈，回身把坡道和石板街拍进同一个画面。"
+    },
+    "nextStop": {
+      "en": "Add Balboa for a wooded walk on your return toward San Salvador.",
+      "es": "Añade Balboa para caminar entre árboles al regresar a San Salvador.",
+      "zh": "回圣萨尔瓦多的路上可加一站巴尔博亚公园。"
+    },
+    "map": "https://maps.app.goo.gl/3yqUpYh5xuJnVUs59",
+    "photo": "/nearby/panchimalco.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/panchimalco.jpg"
+  },
+  {
+    "slug": "parque-natural-balboa",
+    "group": "panchimalco",
+    "kind": "park",
+    "localName": "Parque Natural Balboa",
+    "name": {
+      "en": "Balboa Nature Park",
+      "es": "Parque Natural Balboa",
+      "zh": "巴尔博亚自然公园"
+    },
+    "area": "Los Planes de Renderos, Panchimalco",
+    "source": "https://istu.gob.sv/parques-naturales/parque-natural-balboa/",
+    "description": {
+      "en": "Wooded paths and picnic areas make Balboa a place to stretch your legs in the hills.",
+      "es": "Los senderos arbolados y las áreas de descanso invitan a caminar por el parque.",
+      "zh": "林荫步道和野餐休息区适合在山上散步。"
+    },
+    "arrival": {
+      "en": "Follow the road through Los Planes de Renderos and use Balboa’s own signed entrance.",
+      "es": "Sigue la carretera de Los Planes de Renderos y entra por el acceso señalizado de Balboa.",
+      "zh": "沿洛斯普拉内斯德伦德罗斯公路走，到巴尔博亚公园自己的入口下车。"
+    },
+    "highlight": {
+      "en": "Leave the entrance area for the shaded paths. Use the trees to frame a photo of the walk.",
+      "es": "Deja atrás la entrada y sigue los senderos sombreados. Usa los árboles para enmarcar el camino.",
+      "zh": "从入口走进树荫下，拍照时用两侧树木给步道构图。"
+    },
+    "nextStop": {
+      "en": "Pair it with the rock formations at Devil’s Gate just south of Balboa.",
+      "es": "Combínalo con los peñascos de la Puerta del Diablo, al sur de Balboa.",
+      "zh": "接着往南到魔鬼之门看巨岩。"
+    },
+    "manager": "Instituto Salvadoreño de Turismo (ISTU)",
+    "hours": {
+      "en": "Daily 06:00–22:00 on the ISTU schedule. Vehicle entry has its own cutoff.",
+      "es": "Todos los días de 06:00 a 22:00 según el ISTU. El ingreso vehicular tiene su propio cierre.",
+      "zh": "ISTU 公布的开放时段为每天 06:00–22:00，车辆入园另有截止时间。"
+    },
+    "fees": {
+      "en": "Free on foot. Parking: US$2 light vehicles, US$3 heavy vehicles.",
+      "es": "Acceso peatonal gratis. Parqueo: US$2 vehículos livianos, US$3 pesados.",
+      "zh": "步行入园免费，小型车停车 2 美元，大型车 3 美元。"
+    },
+    "photo": "/nearby/parque-natural-balboa.webp",
+    "photoSource": "https://diarioelsalvador.media/2025/10/WhatsApp-Image-2025-10-26-at-7.34.41-AM.jpeg"
+  },
+  {
+    "slug": "catedral-metropolitana",
+    "group": "historic",
+    "kind": "church",
+    "localName": "Catedral Metropolitana de San Salvador",
+    "name": {
+      "en": "Metropolitan Cathedral",
+      "es": "Catedral Metropolitana de San Salvador",
+      "zh": "圣萨尔瓦多都主教座堂"
+    },
+    "area": "Plaza Gerardo Barrios, San Salvador",
+    "source": "https://centrohistorico.gob.sv/destinos-turisticos/catedral-metropolitana/",
+    "description": {
+      "en": "The cathedral towers face Plaza Barrios, and the church houses the tomb of Saint Óscar Romero.",
+      "es": "Las torres miran hacia la Plaza Barrios y en el templo se encuentra la tumba de san Óscar Romero.",
+      "zh": "双塔面向巴里奥斯广场，教堂内安葬着圣奥斯卡·罗梅罗。"
+    },
+    "arrival": {
+      "en": "Start in Plaza Gerardo Barrios and cross to the cathedral frontage on foot.",
+      "es": "Empieza en la Plaza Gerardo Barrios y cruza a pie hacia la fachada.",
+      "zh": "从赫拉尔多·巴里奥斯广场步行到教堂正门。"
+    },
+    "highlight": {
+      "en": "Frame both towers from the square. Inside, visit the Romero memorial area when the church admits visitors.",
+      "es": "Encuadra las dos torres desde la plaza. Dentro, visita el espacio dedicado a Romero cuando el templo admita visitas.",
+      "zh": "在广场上把双塔一起拍入画面。开放参观时，再入内瞻仰罗梅罗墓。"
+    },
+    "nextStop": {
+      "en": "Cross back toward the National Palace for a separate visit.",
+      "es": "Vuelve a cruzar hacia el Palacio Nacional para otra visita.",
+      "zh": "回到广场另一侧，可继续参观国家宫。"
+    },
+    "manager": "Arquidiócesis de San Salvador",
+    "hours": {
+      "en": "Plan an interior visit around the cathedral’s services.",
+      "es": "Organiza la visita interior alrededor de los oficios de la catedral.",
+      "zh": "入内参观请避开礼拜时段。"
+    },
+    "fees": {
+      "en": "Free admission.",
+      "es": "Entrada libre.",
+      "zh": "免费入内。"
+    },
+    "photo": "/nearby/catedral-metropolitana.webp",
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/CATEDRAL.jpg"
+  },
+  {
+    "slug": "palacio-nacional",
+    "group": "historic",
+    "kind": "culture",
+    "localName": "Palacio Nacional",
+    "name": {
+      "en": "National Palace",
+      "es": "Palacio Nacional",
+      "zh": "萨尔瓦多国家宫"
+    },
+    "area": "Plaza Gerardo Barrios, San Salvador",
+    "source": "https://centrohistorico.gob.sv/destinos-turisticos/palacio-nacional/",
+    "description": {
+      "en": "The National Palace brings together formal halls and a central courtyard behind its ceremonial frontage.",
+      "es": "El Palacio Nacional reúne salones formales y un patio central detrás de su fachada ceremonial.",
+      "zh": "礼仪性立面之后是国家宫的厅室与中央庭院。"
+    },
+    "arrival": {
+      "en": "Approach on foot from Plaza Gerardo Barrios and follow the palace’s visitor signs.",
+      "es": "Llega a pie desde la Plaza Gerardo Barrios y sigue las señales de ingreso del palacio.",
+      "zh": "从巴里奥斯广场步行到国家宫，按现场指示找访客入口。"
+    },
+    "highlight": {
+      "en": "Step back to see the symmetry of the frontage. On an interior visit, compare the halls with the open courtyard.",
+      "es": "Aléjate para ver la simetría de la fachada. En el recorrido interior, compara los salones con el patio abierto.",
+      "zh": "先退到广场上看立面的对称结构，进馆后再对照厅室和敞开的庭院。"
+    },
+    "nextStop": {
+      "en": "Save the National Library for a separate indoor stop on the same square.",
+      "es": "Deja la Biblioteca Nacional como otra parada bajo techo en la misma plaza.",
+      "zh": "同一广场边的国家图书馆可以另留时间参观。"
+    },
+    "manager": "Ministerio de Cultura de El Salvador",
+    "photo": "/nearby/palacio-nacional.webp",
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/Palacio-Nacional-Centro-Historico_069114358dd4a3e93855160d5ecbb1e63b1502481f551676ed58fb6db31fc2d1-scaled.jpg"
+  },
+  {
+    "slug": "teatro-nacional",
+    "group": "historic",
+    "kind": "culture",
+    "localName": "Teatro Nacional de San Salvador",
+    "name": {
+      "en": "National Theatre of San Salvador",
+      "es": "Teatro Nacional de San Salvador",
+      "zh": "圣萨尔瓦多国家剧院"
+    },
+    "area": "Plaza Morazán, San Salvador",
+    "source": "https://centrohistorico.gob.sv/destinos-turisticos/teatro-nacional/",
+    "description": {
+      "en": "The historic theatre presides over Plaza Morazán and gives a walking tour a natural performance stop.",
+      "es": "El teatro histórico domina la Plaza Morazán y es una parada para sumar artes escénicas al paseo.",
+      "zh": "剧院正对莫拉桑广场，逛老城时可以在这里安排一场演出。"
+    },
+    "arrival": {
+      "en": "Walk to Plaza Morazán and use the theatre frontage as your meeting point.",
+      "es": "Camina hasta la Plaza Morazán y usa la fachada del teatro como punto de encuentro.",
+      "zh": "步行到莫拉桑广场，把剧院正门设为会合地点。"
+    },
+    "highlight": {
+      "en": "Photograph the façade before a performance so you have time to look without holding up the entrance line.",
+      "es": "Fotografía la fachada antes de la función, con tiempo para mirar sin detener la fila.",
+      "zh": "演出前先在广场拍立面，留够时间再去排队进场。"
+    },
+    "nextStop": {
+      "en": "Continue to Plaza Libertad for an outdoor stop after the theatre.",
+      "es": "Continúa a la Plaza Libertad para una parada al aire libre después del teatro.",
+      "zh": "剧院之后到自由广场走走，换一段室外行程。"
+    },
+    "manager": "Ministerio de Cultura de El Salvador",
+    "photo": "/nearby/teatro-nacional.webp",
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/09/teatro.jpeg",
+    "hours": {
+      "en": "The historic-center authority lists guided visits Monday to Friday, 08:00–16:00. Performances follow the theatre program.",
+      "es": "La autoridad del Centro Histórico indica visitas guiadas de lunes a viernes de 08:00 a 16:00. Las funciones siguen la cartelera.",
+      "zh": "历史中心管理机构公布的导览时段为周一至周五 08:00–16:00，演出时间按剧院节目表。"
+    }
+  },
+  {
+    "slug": "binaes-biblioteca-nacional-de-el-salvador",
+    "group": "historic",
+    "kind": "culture",
+    "localName": "Biblioteca Nacional de El Salvador (BINAES)",
+    "name": {
+      "en": "National Library of El Salvador",
+      "es": "Biblioteca Nacional de El Salvador (BINAES)",
+      "zh": "萨尔瓦多国家图书馆"
+    },
+    "area": "Plaza Gerardo Barrios, San Salvador",
+    "source": "https://centrohistorico.gob.sv/destinos-turisticos/binaes-biblioteca-nacional-de-el-salvador/",
+    "description": {
+      "en": "The national library offers reading spaces, exhibitions and educational activities near the cathedral.",
+      "es": "La biblioteca ofrece espacios de lectura, exposiciones y actividades educativas cerca de la catedral.",
+      "zh": "国家图书馆就在主教座堂附近，设有阅览空间、展览和教育活动。"
+    },
+    "arrival": {
+      "en": "Walk across Plaza Barrios toward the modern library building and identify the public entrance.",
+      "es": "Cruza la Plaza Barrios hacia el edificio moderno de la biblioteca y busca el acceso público.",
+      "zh": "穿过巴里奥斯广场，朝现代图书馆大楼走，按指示进入公共入口。"
+    },
+    "highlight": {
+      "en": "Take in the contrast between the library exterior and the surrounding historic buildings before choosing a reading or exhibition area.",
+      "es": "Observa el contraste con los edificios históricos antes de elegir un área de lectura o exposición.",
+      "zh": "进馆前先看现代外墙和周围老建筑的对比，再选一个阅览或展览区域。"
+    },
+    "nextStop": {
+      "en": "Link the library with the cathedral or National Palace on the same square.",
+      "es": "Combina la biblioteca con la catedral o el Palacio Nacional en la misma plaza.",
+      "zh": "同一广场上的主教座堂和国家宫适合串联游览。"
+    },
+    "manager": "Ministerio de Cultura de El Salvador",
+    "photo": "/nearby/binaes-biblioteca-nacional-de-el-salvador.webp",
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/06/WhatsApp-Image-2025-07-04-at-9.52.09-PM-1-scaled.jpeg"
+  },
+  {
+    "slug": "plaza-libertad",
+    "group": "historic",
+    "kind": "square",
+    "localName": "Plaza Libertad",
+    "name": {
+      "en": "Liberty Square",
+      "es": "Plaza Libertad",
+      "zh": "圣萨尔瓦多自由广场"
+    },
+    "area": "Centro Histórico, San Salvador",
+    "source": "https://centrohistorico.gob.sv/destinos-turisticos/plaza-libertad/",
+    "description": {
+      "en": "The independence monument and El Rosario church anchor this open square in the old center.",
+      "es": "El monumento a la independencia y la iglesia El Rosario enmarcan esta plaza del casco histórico.",
+      "zh": "独立纪念碑和玫瑰圣母堂是老城自由广场的两处地标。"
+    },
+    "arrival": {
+      "en": "Use the plaza itself as the walking destination, then approach the monument through the open square.",
+      "es": "Marca la plaza como destino y acércate al monumento por el espacio abierto.",
+      "zh": "步行导航到自由广场，再从开阔地走向中央纪念碑。"
+    },
+    "highlight": {
+      "en": "Walk around the monument to compare its silhouette against the surrounding façades.",
+      "es": "Rodea el monumento y compara su silueta con las fachadas que lo rodean.",
+      "zh": "绕纪念碑走半圈，换几个角度拍它与周边立面的轮廓。"
+    },
+    "nextStop": {
+      "en": "Visit El Rosario separately when its doors are open.",
+      "es": "Visita El Rosario por separado cuando el templo esté abierto.",
+      "zh": "玫瑰圣母堂开放时，可从广场再进教堂参观。"
+    },
+    "photo": "/nearby/plaza-libertad.webp",
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/PLAZA-LIBERTAD-scaled.jpg"
+  },
+  {
+    "slug": "plaza-morazan",
+    "group": "historic",
+    "kind": "square",
+    "localName": "Plaza Morazán",
+    "name": {
+      "en": "Morazán Square",
+      "es": "Plaza Morazán",
+      "zh": "莫拉桑广场"
+    },
+    "area": "Centro Histórico, San Salvador",
+    "source": "https://centrohistorico.gob.sv/destinos-turisticos/plaza-morazan/",
+    "description": {
+      "en": "The Morazán monument and the entrance to the National Theatre share this compact civic square.",
+      "es": "El monumento a Morazán y la entrada del Teatro Nacional comparten esta plaza cívica.",
+      "zh": "莫拉桑纪念碑和国家剧院入口分列在这座市民广场上。"
+    },
+    "arrival": {
+      "en": "Navigate to Plaza Morazán and arrive on foot from the neighboring historic-center streets.",
+      "es": "Busca Plaza Morazán y llega a pie desde las calles vecinas del Centro Histórico.",
+      "zh": "导航到莫拉桑广场，从老城相邻街道步行进入。"
+    },
+    "highlight": {
+      "en": "Turn from the statue toward the theatre and look for an angle that includes both landmarks.",
+      "es": "Gira desde la estatua hacia el teatro y busca un ángulo que incluya ambos hitos.",
+      "zh": "在雕像旁转向剧院，找能同时拍到两处地标的位置。"
+    },
+    "nextStop": {
+      "en": "Continue on foot to Plaza Libertad or time your visit around a theatre performance.",
+      "es": "Sigue a pie a la Plaza Libertad o combina el paseo con una función del teatro.",
+      "zh": "可以步行续游自由广场，也能把广场安排在剧院演出前后。"
+    },
+    "photo": "/nearby/plaza-morazan.webp",
+    "photoSource": "https://www.siempretur.com/media/com_jbusinessdirectory/pictures/companies/0/cropped-1622944448.jpeg"
+  },
+  {
+    "slug": "plaza-bolivar",
+    "group": "historic",
+    "kind": "square",
+    "localName": "Plaza Simón Bolívar",
+    "name": {
+      "en": "Simón Bolívar Square",
+      "es": "Plaza Simón Bolívar",
+      "zh": "西蒙·玻利瓦尔广场"
+    },
+    "area": "Centro Histórico, San Salvador",
+    "source": "https://centrohistorico.gob.sv/destinos-turisticos/plaza-bolivar/",
+    "description": {
+      "en": "This square honors Simón Bolívar and makes a short outdoor stop among the older streets of the capital.",
+      "es": "La plaza honra a Simón Bolívar y ofrece una pausa al aire libre entre las calles antiguas de la capital.",
+      "zh": "广场纪念西蒙·玻利瓦尔，适合在首都老街步行途中短暂停留。"
+    },
+    "arrival": {
+      "en": "Search for Parque Simón Bolívar in San Salvador and approach it through the historic center on foot.",
+      "es": "Busca Parque Simón Bolívar en San Salvador y acércate a pie por el Centro Histórico.",
+      "zh": "在地图搜圣萨尔瓦多的西蒙·玻利瓦尔公园，从历史中心步行过去。"
+    },
+    "highlight": {
+      "en": "Locate the Bolívar monument first, then move to the edge to frame the square in its street setting.",
+      "es": "Ubica primero el monumento a Bolívar y después busca el borde de la plaza para encuadrarla con la calle.",
+      "zh": "先找到玻利瓦尔纪念像，再走到广场边缘把街景一同拍进去。"
+    },
+    "nextStop": {
+      "en": "Keep walking toward the Sacred Heart Basilica for an architecture stop.",
+      "es": "Sigue hacia la Basílica del Sagrado Corazón para una parada de arquitectura.",
+      "zh": "接着可到圣心圣殿看教堂建筑。"
+    },
+    "photo": "/nearby/plaza-bolivar.webp",
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/09/PARQUE-SIMON-BOLIVAR-_--scaled.jpg"
+  },
+  {
+    "slug": "iglesia-el-rosario",
+    "group": "historic",
+    "kind": "church",
+    "localName": "Iglesia El Rosario",
+    "name": {
+      "en": "El Rosario Church",
+      "es": "Iglesia El Rosario",
+      "zh": "玫瑰圣母堂"
+    },
+    "area": "Plaza Libertad, San Salvador",
+    "source": "https://centrohistorico.gob.sv/destinos-turisticos/iglesia-el-rosario/",
+    "description": {
+      "en": "Colored glazing washes the interior of this concrete church with light beneath an arched roof.",
+      "es": "Los vitrales iluminan el interior de concreto bajo la cubierta curva.",
+      "zh": "彩色玻璃把光投进弧顶下的混凝土教堂。"
+    },
+    "arrival": {
+      "en": "Cross Plaza Libertad on foot and look for the church entrance beside the square.",
+      "es": "Cruza la Plaza Libertad a pie y busca el acceso al templo junto a la plaza.",
+      "zh": "步行穿过自由广场，在广场旁找教堂入口。"
+    },
+    "highlight": {
+      "en": "Look up from the aisle to see how the curved roof and colored light work together. Follow the church’s photography rules.",
+      "es": "Mira desde el pasillo cómo se unen la cubierta curva y la luz de color. Respeta las normas de fotografía del templo.",
+      "zh": "从过道抬头看弧顶和彩光如何连在一起，并遵守教堂拍摄规定。"
+    },
+    "nextStop": {
+      "en": "Return to Plaza Libertad to see the independence monument from the other side.",
+      "es": "Vuelve a la Plaza Libertad para observar el monumento a la independencia desde el otro lado.",
+      "zh": "回到自由广场，从另一侧看看独立纪念碑。"
+    },
+    "photo": "/nearby/iglesia-el-rosario.webp",
+    "photoSource": "https://d2vbr83hnyiux1.cloudfront.net/image/975050285728/image_3vff1j7g4p18rd8adbfo87aa2p/-FWEBP-C2050x1153%2C0%2C106-S1440x810",
+    "hours": {
+      "en": "Monday to Saturday, 09:00–17:00. Sunday morning is reserved around services.",
+      "es": "De lunes a sábado de 09:00 a 17:00. El domingo por la mañana la actividad gira en torno a las misas.",
+      "zh": "周一至周六 09:00–17:00，周日上午以弥撒安排为主。"
+    }
+  },
+  {
+    "slug": "iglesia-el-calvario",
+    "group": "historic",
+    "kind": "church",
+    "localName": "Iglesia El Calvario",
+    "name": {
+      "en": "El Calvario Church",
+      "es": "Iglesia El Calvario",
+      "zh": "圣萨尔瓦多加尔瓦略教堂"
+    },
+    "area": "Centro Histórico, San Salvador",
+    "source": "https://centrohistorico.gob.sv/destinos-turisticos/iglesia-el-calvario/",
+    "description": {
+      "en": "Pointed arches and a tall façade distinguish this historic church amid the city streets.",
+      "es": "Los arcos apuntados y la fachada alta distinguen este templo entre las calles del centro.",
+      "zh": "尖拱与高耸立面让这座老教堂在市中心街巷中格外显眼。"
+    },
+    "arrival": {
+      "en": "Search for Iglesia El Calvario in central San Salvador and make the last stretch on foot.",
+      "es": "Busca Iglesia El Calvario en el centro de San Salvador y haz a pie el último tramo.",
+      "zh": "搜圣萨尔瓦多历史中心的加尔瓦略教堂，最后一段步行到入口。"
+    },
+    "highlight": {
+      "en": "Look from a clear stretch of sidewalk at the window and arch details. Leave doorways clear during services.",
+      "es": "Desde un tramo despejado de acera, mira los detalles de ventanas y arcos. Deja libres las puertas durante los oficios.",
+      "zh": "在空旷人行道观察窗饰和尖拱，礼拜时给出入口留出通道。"
+    },
+    "nextStop": {
+      "en": "For a comparison of church architecture, continue to El Rosario.",
+      "es": "Para comparar estilos de iglesia, sigue hacia El Rosario.",
+      "zh": "想比较两种教堂建筑风格，可以续游玫瑰圣母堂。"
+    },
+    "photo": "/nearby/iglesia-el-calvario.webp",
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/calvario-02.jpg",
+    "hours": {
+      "en": "Plan a quiet interior visit outside the published Mass times.",
+      "es": "Planea una visita tranquila al interior fuera de los horarios de misa publicados.",
+      "zh": "想安静参观内部，可以避开教堂公布的弥撒时段。"
+    }
+  },
+  {
+    "slug": "parroquia-basilica-del-sagrado-corazon-de-jesus",
+    "group": "historic",
+    "kind": "church",
+    "localName": "Basílica del Sagrado Corazón de Jesús",
+    "name": {
+      "en": "Sacred Heart Basilica",
+      "es": "Basílica del Sagrado Corazón de Jesús",
+      "zh": "耶稣圣心圣殿"
+    },
+    "area": "Centro Histórico, San Salvador",
+    "source": "https://centrohistorico.gob.sv/destinos-turisticos/parroquia-basilica-del-sagrado-corazon-de-jesus/",
+    "description": {
+      "en": "The basilica’s spires and intricate frontage offer a different church silhouette in the historic center.",
+      "es": "Los pináculos y la fachada elaborada dan otra silueta al paisaje de iglesias del centro.",
+      "zh": "尖塔和细密立面装饰，为老城区的教堂天际线增添另一种轮廓。"
+    },
+    "arrival": {
+      "en": "Use the full church name in your map and walk in from the Simón Bolívar square area.",
+      "es": "Usa el nombre completo del templo en el mapa y acércate a pie desde el sector de la Plaza Simón Bolívar.",
+      "zh": "地图输入圣殿全名，从西蒙·玻利瓦尔广场一带步行前往。"
+    },
+    "highlight": {
+      "en": "Look upward from the pavement to see the vertical pattern of the façade and its ornament.",
+      "es": "Mira hacia arriba desde la acera para apreciar el ritmo vertical de la fachada y sus adornos.",
+      "zh": "从人行道仰看，把立面竖向线条与装饰细节一起观察。"
+    },
+    "nextStop": {
+      "en": "Pair it with Plaza Simón Bolívar for a short outdoor break.",
+      "es": "Combínala con la Plaza Simón Bolívar para una pausa al aire libre.",
+      "zh": "可到西蒙·玻利瓦尔广场稍作休息。"
+    },
+    "photo": "/nearby/parroquia-basilica-del-sagrado-corazon-de-jesus.webp",
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/basilica.png",
+    "hours": {
+      "en": "Daily, 06:30–19:00. The church’s service schedule takes priority.",
+      "es": "Todos los días de 06:30 a 19:00. Los oficios tienen prioridad.",
+      "zh": "每天 06:30–19:00，以教堂礼拜安排优先。"
+    }
+  },
+  {
+    "slug": "parque-san-jose",
+    "group": "historic",
+    "kind": "square",
+    "localName": "Parque San José",
+    "name": {
+      "en": "San José Park",
+      "es": "Parque San José",
+      "zh": "圣何塞公园"
+    },
+    "area": "Centro Histórico, San Salvador",
+    "source": "https://centrohistorico.gob.sv/destinos-turisticos/parque-san-jose/",
+    "description": {
+      "en": "This small historic-center park breaks up a longer walk through the downtown grid.",
+      "es": "Este parque del Centro Histórico permite hacer una pausa entre las calles del centro.",
+      "zh": "这座历史中心的小公园适合在市区步行中途停一停。"
+    },
+    "arrival": {
+      "en": "Select Parque San José in the historic center of San Salvador and approach on foot.",
+      "es": "Selecciona Parque San José en el Centro Histórico de San Salvador y llega a pie.",
+      "zh": "选圣萨尔瓦多历史中心内的圣何塞公园，步行前往。"
+    },
+    "highlight": {
+      "en": "Walk the perimeter first to see how the open space meets the neighboring streets.",
+      "es": "Recorre primero el perímetro para ver cómo el espacio abierto se une a las calles cercanas.",
+      "zh": "先绕外围走一段，看看开阔空间怎样接上周围街道。"
+    },
+    "nextStop": {
+      "en": "Continue toward Plaza Morazán if the National Theatre is on your itinerary.",
+      "es": "Sigue hacia la Plaza Morazán si el Teatro Nacional está en tu itinerario.",
+      "zh": "行程有国家剧院的话，接着朝莫拉桑广场走。"
+    },
+    "photo": "/nearby/parque-san-jose.webp",
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/SAN-JOSE.webp"
+  },
+  {
+    "slug": "plaza-barrios",
+    "group": "historic",
+    "kind": "square",
+    "localName": "Plaza Gerardo Barrios",
+    "name": {
+      "en": "Gerardo Barrios Square",
+      "es": "Plaza Gerardo Barrios",
+      "zh": "赫拉尔多·巴里奥斯广场"
+    },
+    "area": "Centro Histórico, San Salvador",
+    "source": "https://centrohistorico.gob.sv/directorio/?cat_slug=plazas-y-parques",
+    "description": {
+      "en": "The equestrian monument stands in the open square between several of the capital’s main civic landmarks.",
+      "es": "El monumento ecuestre se alza en el espacio abierto entre varios edificios cívicos de la capital.",
+      "zh": "骑马纪念像立在开阔广场上，周围是首都的主要公共地标。"
+    },
+    "arrival": {
+      "en": "Ask for Plaza Gerardo Barrios in the historic center and start your walking circuit at the statue.",
+      "es": "Busca la Plaza Gerardo Barrios en el Centro Histórico y comienza la ruta a pie en la estatua.",
+      "zh": "找到历史中心的赫拉尔多·巴里奥斯广场，从骑马雕像开始步行。"
+    },
+    "highlight": {
+      "en": "Take two views from the square, one toward the cathedral and one toward the National Palace.",
+      "es": "Toma dos vistas desde la plaza, una hacia la catedral y otra hacia el Palacio Nacional.",
+      "zh": "在广场拍两个方向，一张对着主教座堂，一张对着国家宫。"
+    },
+    "nextStop": {
+      "en": "Choose the cathedral, National Palace or BINAES as your next indoor stop.",
+      "es": "Elige la catedral, el Palacio Nacional o BINAES como siguiente parada interior.",
+      "zh": "下一站可从主教座堂、国家宫和国家图书馆里选一处入内。"
+    },
+    "photo": "/nearby/plaza-barrios.webp",
+    "photoSource": "https://centrohistorico.gob.sv/wp-content/uploads/2025/07/CENTRO-HISTORICO-DETALLES-09122023-CD-3-1-300x206.jpg"
+  },
+  {
+    "slug": "parque-cuscatlan",
+    "group": "metro",
+    "kind": "park",
+    "localName": "Parque Cuscatlán",
+    "name": {
+      "en": "Cuscatlán Park",
+      "es": "Parque Cuscatlán",
+      "zh": "库斯卡特兰公园"
+    },
+    "area": "Alameda Franklin Delano Roosevelt, San Salvador",
+    "source": "https://parquecuscatlan.org/atractivos-del-parque/",
+    "description": {
+      "en": "Garden paths, raised walkways and the memorial give this city park several distinct stops.",
+      "es": "Los jardines, pasarelas y el monumento a la memoria marcan distintas paradas del parque.",
+      "zh": "花园步道、高架步道与纪念墙是城市公园里不同的停留点。"
+    },
+    "arrival": {
+      "en": "Approach from Alameda Roosevelt and use a marked park entrance.",
+      "es": "Llega por la Alameda Roosevelt y utiliza un ingreso señalizado.",
+      "zh": "从罗斯福大道一侧走，使用有标识的公园入口。"
+    },
+    "highlight": {
+      "en": "Walk through the gardens, then pause at the memorial wall and give visitors there space.",
+      "es": "Recorre los jardines y detente ante el muro de la memoria, dejando espacio a otros visitantes.",
+      "zh": "先逛花园，再到纪念墙前停留，给其他访客留出安静的空间。"
+    },
+    "nextStop": {
+      "en": "With children, plan Tin Marín as a separate timed stop.",
+      "es": "Si vas con niños, organiza Tin Marín como una parada aparte.",
+      "zh": "带孩子可以另留时间进丁马林儿童博物馆。"
+    },
+    "hours": {
+      "en": "Tuesday to Sunday, 05:00–midnight.",
+      "es": "De martes a domingo, de 05:00 a medianoche.",
+      "zh": "周二至周日 05:00 至午夜。"
+    },
+    "fees": {
+      "en": "Free park access. The children’s museum has separate admission.",
+      "es": "El parque es gratuito. El museo infantil tiene su propia entrada.",
+      "zh": "公园免费开放，儿童博物馆单独入场。"
+    },
+    "photo": "/nearby/parque-cuscatlan.webp",
+    "photoSource": "https://parquecuscatlan.org/wp-content/uploads/2022/06/JARDINES-1.jpeg"
+  },
+  {
+    "slug": "tin-marin",
+    "group": "metro",
+    "kind": "museum",
+    "localName": "Tin Marín, Museo de los Niños",
+    "name": {
+      "en": "Tin Marín Children’s Museum",
+      "es": "Tin Marín, Museo de los Niños",
+      "zh": "丁马林儿童博物馆"
+    },
+    "area": "Parque Cuscatlán, San Salvador",
+    "source": "https://tinmarin.org/",
+    "description": {
+      "en": "Hands-on exhibits let children explore science and everyday tasks through play.",
+      "es": "Las exhibiciones interactivas acercan la ciencia y las actividades cotidianas a través del juego.",
+      "zh": "互动展项让孩子通过游戏接触科学和日常生活。"
+    },
+    "arrival": {
+      "en": "Navigate to the museum’s entrance at Parque Cuscatlán so you arrive at the admissions point.",
+      "es": "Busca la entrada del museo en el Parque Cuscatlán para llegar a la taquilla.",
+      "zh": "导航到库斯卡特兰公园内的博物馆入口，直接到售票处。"
+    },
+    "highlight": {
+      "en": "Pick a science activity and a role-play station, leaving time for your child to finish each activity.",
+      "es": "Elige una actividad de ciencia y otra de juego de roles, con tiempo para completar ambas.",
+      "zh": "先选一个科学展项和一个角色扮演区，让孩子有时间做完各项活动。"
+    },
+    "nextStop": {
+      "en": "After the museum, use the park paths for an outdoor break.",
+      "es": "Después del museo, sal a los senderos del parque para descansar al aire libre.",
+      "zh": "出馆后可以到公园步道散步休息。"
+    },
+    "photo": "/nearby/tin-marin.webp",
+    "photoSource": "https://parquecuscatlan.org/wp-content/uploads/2022/06/Tin-Marin-scaled-1.jpeg"
+  },
+  {
+    "slug": "mupi",
+    "group": "metro",
+    "kind": "museum",
+    "localName": "Museo de la Palabra y la Imagen",
+    "name": {
+      "en": "Museum of the Word and Image",
+      "es": "Museo de la Palabra y la Imagen",
+      "zh": "文字与影像博物馆"
+    },
+    "area": "Colonia La Esperanza, San Salvador",
+    "source": "https://museo.com.sv/",
+    "description": {
+      "en": "Archives and exhibitions present Salvadoran memory through documents, photographs and testimony.",
+      "es": "Los archivos y las exposiciones reúnen documentos, fotografías y testimonios de la memoria salvadoreña.",
+      "zh": "馆藏通过文献、照片和口述记录呈现萨尔瓦多的社会记忆。"
+    },
+    "arrival": {
+      "en": "Use the full museum name and Colonia La Esperanza to locate the venue.",
+      "es": "Usa el nombre completo del museo y Colonia La Esperanza para ubicar la sede.",
+      "zh": "导航时输入博物馆全名加拉埃斯佩兰萨街区。"
+    },
+    "highlight": {
+      "en": "Start with an exhibition’s chronology, then read the captions beside the photographs and documents.",
+      "es": "Empieza por la cronología de una exposición y luego lee las cédulas de fotos y documentos.",
+      "zh": "先看展览时间线，再细读照片和文献旁的说明。"
+    },
+    "nextStop": {
+      "en": "Continue the theme at the memorial in Parque Cuscatlán.",
+      "es": "Continúa el tema en el monumento a la memoria del Parque Cuscatlán.",
+      "zh": "可续游库斯卡特兰公园的纪念墙，接着了解这一主题。"
+    },
+    "manager": "Museo de la Palabra y la Imagen (MUPI)",
+    "photo": "/nearby/mupi.webp",
+    "photoSource": "https://cdns3.museumspedia.net/media/items/originals/18553-Museo-de-la-Palabra-y-la-Imagen-nmcCI.jpg",
+    "hours": {
+      "en": "Monday to Friday, 08:00–12:00 and 14:00–16:30. Saturday, 08:00–12:00.",
+      "es": "De lunes a viernes de 08:00 a 12:00 y de 14:00 a 16:30. Sábado de 08:00 a 12:00.",
+      "zh": "周一至周五 08:00–12:00、14:00–16:30，周六 08:00–12:00。"
+    }
+  },
+  {
+    "slug": "plaza-salvador-del-mundo",
+    "group": "metro",
+    "kind": "square",
+    "localName": "Plaza Salvador del Mundo",
+    "name": {
+      "en": "Salvador del Mundo Square",
+      "es": "Plaza Salvador del Mundo",
+      "zh": "救世主广场"
+    },
+    "area": "Alameda Roosevelt, San Salvador",
+    "source": "https://www.cultura.gob.sv/plaza-salvador-del-mundo-de-san-salvador-cumple-10-anos-como-bien-cultural/",
+    "description": {
+      "en": "A tall pedestal and globe mark this landmark square in the western part of the city.",
+      "es": "Un pedestal alto y un globo distinguen esta plaza del sector occidental de la ciudad.",
+      "zh": "高台与地球雕塑标示着市区西部的这座地标广场。"
+    },
+    "arrival": {
+      "en": "Use the pedestrian crossings around Alameda Roosevelt to approach the plaza.",
+      "es": "Usa los pasos peatonales de la Alameda Roosevelt para llegar a la plaza.",
+      "zh": "从罗斯福大道周围的行人过街设施进入广场。"
+    },
+    "highlight": {
+      "en": "Frame the monument from a plaza path to include the globe and the long pedestal.",
+      "es": "Desde un sendero de la plaza, encuadra el globo y el pedestal completo.",
+      "zh": "从广场步道取景，把地球雕塑和长基座完整放进画面。"
+    },
+    "nextStop": {
+      "en": "Head to San Benito for museum visits after the open-air stop.",
+      "es": "Sigue hacia San Benito para visitar museos después de la parada al aire libre.",
+      "zh": "室外停留后，可转往圣贝尼托参观博物馆。"
+    },
+    "photo": "/nearby/plaza-salvador-del-mundo.webp",
+    "photoSource": "https://www.cultura.gob.sv/wp-content/uploads/2022/11/NOTA_W-11.jpg"
+  },
+  {
+    "slug": "parque-bicentenario",
+    "group": "metro",
+    "kind": "park",
+    "localName": "Parque Bicentenario",
+    "name": {
+      "en": "Bicentennial Park",
+      "es": "Parque Bicentenario",
+      "zh": "二百周年纪念公园"
+    },
+    "area": "San Salvador y Antiguo Cuscatlán",
+    "source": "https://elsalvador.travel/esp/parque-bicentenario/",
+    "description": {
+      "en": "Wooded trails give this metropolitan park a quieter rhythm than the roads that surround it.",
+      "es": "Los senderos arbolados le dan al parque metropolitano un ritmo más tranquilo que al tráfico exterior.",
+      "zh": "林间步道让这座都会公园比周围的道路清静许多。"
+    },
+    "arrival": {
+      "en": "Choose your park entrance before setting out and save the same point for your return pickup.",
+      "es": "Elige el acceso al parque antes de salir y guárdalo como punto de recogida al volver.",
+      "zh": "出发前选定公园入口，回程也把同一处设为上车点。"
+    },
+    "highlight": {
+      "en": "Start on a marked trail and stop at a broad bend for a photo of the tree cover.",
+      "es": "Empieza por un sendero señalizado y detente en una curva amplia para fotografiar el dosel.",
+      "zh": "沿有标记的步道走，在宽一些的转弯处停下拍林冠。"
+    },
+    "nextStop": {
+      "en": "Consider the botanical garden in Antiguo Cuscatlán for a separate plant-focused walk.",
+      "es": "Considera el jardín botánico de Antiguo Cuscatlán para otro paseo centrado en las plantas.",
+      "zh": "还想看植物，可另去安蒂瓜库斯卡特兰的植物园。"
+    },
+    "map": "https://maps.app.goo.gl/3PmKiuBVjYtnaWS58",
+    "photo": "/nearby/parque-bicentenario.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/DestinationBicentenario.jpg",
+    "hours": {
+      "en": "06:00–18:00, as listed by El Salvador Travel.",
+      "es": "De 06:00 a 18:00, según El Salvador Travel.",
+      "zh": "萨尔瓦多旅游局公布的开放时段为 06:00–18:00。"
+    },
+    "fees": {
+      "en": "El Salvador Travel lists parking at US$1 on weekdays and US$2 on weekends.",
+      "es": "El Salvador Travel indica parqueo de US$1 entre semana y US$2 el fin de semana.",
+      "zh": "萨尔瓦多旅游局公布的停车费为平日 1 美元、周末 2 美元。"
+    }
+  },
+  {
+    "slug": "marte",
+    "group": "metro",
+    "kind": "museum",
+    "localName": "Museo de Arte de El Salvador (MARTE)",
+    "name": {
+      "en": "El Salvador Museum of Art",
+      "es": "Museo de Arte de El Salvador (MARTE)",
+      "zh": "萨尔瓦多艺术博物馆"
+    },
+    "area": "Final Avenida La Revolución, Colonia San Benito, San Salvador",
+    "source": "https://museomarte.org/visitanos/",
+    "description": {
+      "en": "MARTE gives Salvadoran visual art a dedicated exhibition space in San Benito.",
+      "es": "MARTE dedica sus salas de San Benito a las artes visuales de El Salvador.",
+      "zh": "圣贝尼托街区的 MARTE 设有萨尔瓦多视觉艺术展厅。"
+    },
+    "arrival": {
+      "en": "Reach the museum at the end of Avenida La Revolución. The museum lists bus 30-B for Plaza Italia.",
+      "es": "Ve al final de la Avenida La Revolución. El museo indica la ruta 30-B con parada frente a Plaza Italia.",
+      "zh": "到革命大道尽头找博物馆。馆方列出的公交 30-B 在意大利广场对面停靠。"
+    },
+    "highlight": {
+      "en": "See the current exhibitions first and leave time for the outdoor Monumento a la Revolución.",
+      "es": "Recorre primero las exposiciones y deja tiempo para el Monumento a la Revolución, al aire libre.",
+      "zh": "先看当前展览，再留点时间到室外看看革命纪念碑。"
+    },
+    "nextStop": {
+      "en": "Pair MARTE with the nearby anthropology museum to contrast art with archaeological collections.",
+      "es": "Combina MARTE con el museo de antropología para contrastar arte y colecciones arqueológicas.",
+      "zh": "可接着参观人类学博物馆，对照艺术展与考古馆藏。"
+    },
+    "manager": "Asociación Museo de Arte de El Salvador",
+    "hours": {
+      "en": "Thursday to Sunday, 10:00–16:00. Holiday and private-event closures are listed by the museum.",
+      "es": "De jueves a domingo, de 10:00 a 16:00. El museo publica cierres por feriados y eventos privados.",
+      "zh": "周四至周日 10:00–16:00。节假日和私人活动闭馆日期见馆方公告。"
+    },
+    "fees": {
+      "en": "US$1 for Salvadorans and US$5 for international visitors. Sundays are free.",
+      "es": "US$1 para salvadoreños y US$5 para extranjeros. Domingos gratis.",
+      "zh": "萨尔瓦多游客 1 美元，外国游客 5 美元。周日免费。"
+    },
+    "photo": "/nearby/marte.webp",
+    "photoSource": "https://museomarte.org/wp-content/uploads/2023/08/banner-visitanos.jpg"
+  },
+  {
+    "slug": "muna",
+    "group": "metro",
+    "kind": "museum",
+    "localName": "Museo Nacional de Antropología Dr. David J. Guzmán",
+    "name": {
+      "en": "National Museum of Anthropology",
+      "es": "Museo Nacional de Antropología Dr. David J. Guzmán",
+      "zh": "大卫·古斯曼国家人类学博物馆"
+    },
+    "area": "Avenida La Revolución, Colonia San Benito, San Salvador",
+    "source": "https://www.cultura.gob.sv/el-muna-implementa-realidad-virtual-en-sus-salas-permanentes/",
+    "description": {
+      "en": "The national anthropology museum traces life in El Salvador through archaeological and cultural objects.",
+      "es": "El museo nacional de antropología recorre la vida salvadoreña mediante objetos arqueológicos y culturales.",
+      "zh": "国家人类学博物馆用考古和文化藏品呈现萨尔瓦多人的生活。"
+    },
+    "arrival": {
+      "en": "Search for MUNA on Avenida La Revolución in San Benito and follow signs to the visitor entrance.",
+      "es": "Busca MUNA en la Avenida La Revolución de San Benito y sigue las señales del acceso.",
+      "zh": "导航到圣贝尼托革命大道上的 MUNA，再按标牌走访客入口。"
+    },
+    "highlight": {
+      "en": "Begin with the archaeological cases and compare the labeled objects with what you’ll see at the archaeological parks.",
+      "es": "Empieza por las vitrinas arqueológicas y compara sus piezas con lo que verás en los parques arqueológicos.",
+      "zh": "先看考古展柜，可对照之后在各考古公园看到的遗存。"
+    },
+    "nextStop": {
+      "en": "Continue to MARTE for a visual-arts stop in the same neighborhood.",
+      "es": "Continúa a MARTE para una parada de artes visuales en el mismo barrio.",
+      "zh": "同街区的萨尔瓦多艺术博物馆适合接着看。"
+    },
+    "manager": "Ministerio de Cultura de El Salvador",
+    "hours": {
+      "en": "Tuesday to Sunday, 09:00–16:00.",
+      "es": "De martes a domingo, de 09:00 a 16:00.",
+      "zh": "周二至周日 09:00–16:00。"
+    },
+    "fees": {
+      "en": "US$1 for Salvadorans, US$3 for foreign residents and US$10 for nonresidents.",
+      "es": "US$1 salvadoreños, US$3 extranjeros residentes y US$10 no residentes.",
+      "zh": "萨尔瓦多游客 1 美元，外国居民 3 美元，非居民 10 美元。"
+    },
+    "photo": "/nearby/muna.webp",
+    "photoSource": "https://a.travel-assets.com/findyours-php/viewfinder/images/res70/79000/79627-Natural-History-Museum.jpg"
+  },
+  {
+    "slug": "jardin-botanico-la-laguna",
+    "group": "metro",
+    "kind": "park",
+    "localName": "Jardín Botánico La Laguna",
+    "name": {
+      "en": "La Laguna Botanical Garden",
+      "es": "Jardín Botánico La Laguna",
+      "zh": "拉拉古纳植物园"
+    },
+    "area": "Plan de La Laguna, Antiguo Cuscatlán",
+    "source": "https://www.jardinbotanico.org.sv/servicios",
+    "description": {
+      "en": "This botanical garden offers paths among plant collections in Antiguo Cuscatlán.",
+      "es": "El jardín reúne senderos y colecciones de plantas en Antiguo Cuscatlán.",
+      "zh": "植物园位于安蒂瓜库斯卡特兰，步道穿行于各类植物之间。"
+    },
+    "arrival": {
+      "en": "Look for the garden’s visitor entrance in Plan de La Laguna, in Antiguo Cuscatlán.",
+      "es": "Busca el acceso de visitantes en Plan de La Laguna, Antiguo Cuscatlán.",
+      "zh": "前往安蒂瓜库斯卡特兰的拉拉古纳园区，导航到植物园访客入口。"
+    },
+    "highlight": {
+      "en": "Slow down by the labeled plants and frame close-ups from the path without stepping into planted beds.",
+      "es": "Detente junto a las plantas identificadas y haz fotos de cerca desde el sendero, sin entrar en los arriates.",
+      "zh": "在有标牌的植物旁放慢脚步，从步道上拍细节，留在花坛外。"
+    },
+    "nextStop": {
+      "en": "Bicentennial Park is a separate option for a longer wooded walk.",
+      "es": "El Parque Bicentenario es otra opción para una caminata más larga entre árboles.",
+      "zh": "想再走一段较长的林间路，可另去二百周年纪念公园。"
+    },
+    "manager": "Asociación Jardín Botánico La Laguna",
+    "hours": {
+      "en": "Tuesday to Sunday, 09:00–17:30.",
+      "es": "De martes a domingo, de 09:00 a 17:30.",
+      "zh": "周二至周日 09:00–17:30。"
+    },
+    "fees": {
+      "en": "US$2 adults and US$1.50 ages 2–12.",
+      "es": "US$2 adultos y US$1.50 de 2 a 12 años.",
+      "zh": "成人 2 美元，2–12 岁儿童 1.50 美元。"
+    },
+    "photo": "/nearby/jardin-botanico-la-laguna.webp",
+    "photoSource": "https://irp.cdn-website.com/85c6ac66/dms3rep/multi/opt/20230222_082801-87558fc7-2880w.jpg"
+  },
+  {
+    "slug": "volcan-de-san-salvador-parque-nacional-el-boqueron",
+    "group": "daytrip",
+    "kind": "park",
+    "localName": "Parque Nacional El Boquerón",
+    "name": {
+      "en": "El Boquerón National Park",
+      "es": "Parque Nacional El Boquerón",
+      "zh": "埃尔博克龙国家公园"
+    },
+    "area": "Carretera al Boquerón, Santa Tecla",
+    "source": "https://elsalvador.travel/esp/volcan-de-san-salvador-parque-nacional-el-boqueron/",
+    "description": {
+      "en": "A rim trail opens onto the broad crater of the San Salvador Volcano.",
+      "es": "El sendero del borde se abre hacia el gran cráter del volcán de San Salvador.",
+      "zh": "沿火山口边缘步道走，可以看到圣萨尔瓦多火山的宽阔火山口。"
+    },
+    "arrival": {
+      "en": "Follow the Boquerón road uphill from the metropolitan side and use the national park entrance.",
+      "es": "Sube por la carretera al Boquerón desde el área metropolitana y entra por el acceso del parque nacional.",
+      "zh": "从都会区沿博克龙公路上山，到国家公园入口进入。"
+    },
+    "highlight": {
+      "en": "Walk to the designated rim overlooks and look down for the smaller cone inside the crater.",
+      "es": "Camina hasta los miradores habilitados del borde y busca el cono menor dentro del cráter.",
+      "zh": "走到开放的火山口观景台，向下寻找火山口里的小锥体。"
+    },
+    "nextStop": {
+      "en": "Keep Devil’s Gate for a separate ridge outing, with its own entrance and rock viewpoints.",
+      "es": "Reserva la Puerta del Diablo para otra salida, con entrada y miradores de roca propios.",
+      "zh": "魔鬼之门可另排一段山脊行程，有自己的入口与巨岩观景台。"
+    },
+    "manager": "Corporación Salvadoreña de Turismo (CORSATUR)",
+    "hours": {
+      "en": "Daily, 08:00–17:00.",
+      "es": "Todos los días de 08:00 a 17:00.",
+      "zh": "每天 08:00–17:00。"
+    },
+    "map": "https://maps.app.goo.gl/dog8ADQyyzusZ3j38",
+    "photo": "/nearby/volcan-de-san-salvador-parque-nacional-el-boqueron.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/BoqueronThumb.jpg"
+  },
+  {
+    "slug": "lago-de-ilopango",
+    "group": "daytrip",
+    "kind": "outdoor",
+    "localName": "Lago de Ilopango",
+    "name": {
+      "en": "Lake Ilopango",
+      "es": "Lago de Ilopango",
+      "zh": "伊洛潘戈湖"
+    },
+    "area": "Ilopango, San Salvador",
+    "source": "https://elsalvador.travel/esp/lago-de-ilopango/",
+    "description": {
+      "en": "Steep hills ring this broad volcanic lake east of the capital.",
+      "es": "Laderas empinadas enmarcan este lago volcánico al este de la capital.",
+      "zh": "陡坡环抱着首都以东这片宽阔的火口湖。"
+    },
+    "arrival": {
+      "en": "Choose a specific shore access before setting out. Apulo is a mapped visitor park on the Ilopango side.",
+      "es": "Elige un acceso concreto a la orilla antes de salir. Apulo es un parque de visitantes señalizado del lado de Ilopango.",
+      "zh": "出发前先选好湖岸入口。靠伊洛潘戈镇一侧可导航到阿普洛游憩公园。"
+    },
+    "highlight": {
+      "en": "Set up a wide shot from an accessible lakeshore to show the waterline and surrounding slopes.",
+      "es": "Desde un acceso a la orilla, encuadra el agua y las laderas en una sola vista.",
+      "zh": "在可进入的岸边取广角，把湖面和四周山坡拍在一起。"
+    },
+    "nextStop": {
+      "en": "Use the Apulo guide to plan a visit to its separate park facilities.",
+      "es": "Usa la guía de Apulo para organizar la visita a las instalaciones de ese parque.",
+      "zh": "如果想使用湖边游憩设施，可接着看阿普洛公园的专页。"
+    },
+    "hours": {
+      "en": "Hours depend on the shore access. See the Apulo guide for the recreation park schedule.",
+      "es": "El horario depende del acceso a la orilla. Consulta la guía de Apulo para el horario del parque.",
+      "zh": "开放时段按湖岸入口而异，游憩公园时段见阿普洛专页。"
+    },
+    "fees": {
+      "en": "Lake facilities have separate fees. See the Apulo guide for its park ticket.",
+      "es": "Las instalaciones del lago tienen tarifas propias. Consulta la entrada del parque en la guía de Apulo.",
+      "zh": "各湖畔设施分别收费，阿普洛门票见该公园专页。"
+    },
+    "map": "https://maps.app.goo.gl/EJYC3F92MvAkqnWH6",
+    "photo": "/nearby/lago-de-ilopango.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/20210130_135810-1.jpg"
+  },
+  {
+    "slug": "parque-recreativo-apulo",
+    "group": "daytrip",
+    "kind": "park",
+    "localName": "Parque Recreativo Apulo",
+    "name": {
+      "en": "Apulo Recreation Park",
+      "es": "Parque Recreativo Apulo",
+      "zh": "阿普洛游憩公园"
+    },
+    "area": "Cantón Dolores Apulo, Ilopango",
+    "source": "https://elsalvador.travel/esp/parque-recreativo-apulo/",
+    "description": {
+      "en": "Apulo is a managed recreation park on the shores of Lake Ilopango.",
+      "es": "Apulo es un parque recreativo junto al lago de Ilopango.",
+      "zh": "阿普洛是伊洛潘戈湖畔设有管理设施的游憩公园。"
+    },
+    "arrival": {
+      "en": "Follow the Dolores Apulo road to the signed park entrance and use that point for pickup.",
+      "es": "Sigue por Dolores Apulo hasta el acceso señalizado y usa el mismo punto para la recogida.",
+      "zh": "经多洛雷斯阿普洛道路到有标志的公园入口，回程可以在同一地点上车。"
+    },
+    "highlight": {
+      "en": "Start with a lakeside walk and look back over the water before choosing a place to sit.",
+      "es": "Empieza con un paseo por la orilla y mira el lago antes de elegir dónde sentarte.",
+      "zh": "先沿岸走一段，挑个能看湖的位置坐下。"
+    },
+    "nextStop": {
+      "en": "Read the Lake Ilopango guide for the wider volcanic landscape beyond the park.",
+      "es": "Consulta la guía del lago para conocer el paisaje volcánico más allá del parque.",
+      "zh": "公园以外的火山湖景观可看伊洛潘戈湖专页。"
+    },
+    "manager": "Instituto Salvadoreño de Turismo (ISTU)",
+    "hours": {
+      "en": "Daily 08:00–16:00.",
+      "es": "Todos los días de 08:00 a 16:00.",
+      "zh": "每天 08:00–16:00。"
+    },
+    "fees": {
+      "en": "US$1.50 for Salvadorans and US$3 for international visitors.",
+      "es": "US$1.50 para nacionales y US$3 para extranjeros.",
+      "zh": "萨尔瓦多游客 1.50 美元，外国游客 3 美元。"
+    },
+    "map": "https://maps.app.goo.gl/ab3jQ7dDzir2zpUX9",
+    "photo": "/nearby/parque-recreativo-apulo.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/apulo-01.jpg"
+  },
+  {
+    "slug": "parque-arqueologico-joya-de-ceren",
+    "group": "daytrip",
+    "kind": "museum",
+    "localName": "Parque Arqueológico Joya de Cerén",
+    "name": {
+      "en": "Joya de Cerén Archaeological Park",
+      "es": "Parque Arqueológico Joya de Cerén",
+      "zh": "霍亚德塞伦考古公园"
+    },
+    "area": "San Juan Opico, La Libertad",
+    "source": "https://elsalvador.travel/esp/parque-arqueologico-joya-de-ceren/",
+    "description": {
+      "en": "Volcanic ash preserved the remains of a pre-Hispanic farming village at this World Heritage site.",
+      "es": "La ceniza volcánica conservó una aldea agrícola prehispánica en este sitio de Patrimonio Mundial.",
+      "zh": "火山灰保存了前西班牙时期的农业村落遗迹，这里已列入世界遗产。"
+    },
+    "arrival": {
+      "en": "Navigate to Joya de Cerén near San Juan Opico and enter at the archaeological park’s visitor gate.",
+      "es": "Navega a Joya de Cerén cerca de San Juan Opico y entra por el acceso del parque arqueológico.",
+      "zh": "导航到圣胡安奥皮科附近的霍亚德塞伦，从考古公园访客入口进入。"
+    },
+    "highlight": {
+      "en": "Read the site interpretation before walking the protected structures so you can recognize features of domestic life.",
+      "es": "Lee la interpretación del sitio antes de recorrer las estructuras protegidas para reconocer rasgos de la vida doméstica.",
+      "zh": "先读遗址解说，再看受保护的各处遗存，更容易辨认古代住家的格局。"
+    },
+    "nextStop": {
+      "en": "Visit San Andrés separately to contrast a farming village with an ancient ceremonial center.",
+      "es": "Visita San Andrés por separado para comparar una aldea agrícola con un centro ceremonial.",
+      "zh": "可另访圣安德烈斯，对比农业村落和古代仪式中心。"
+    },
+    "manager": "Ministerio de Cultura de El Salvador",
+    "map": "https://maps.app.goo.gl/a1Mndzv9yQKC17fCA",
+    "photo": "/nearby/parque-arqueologico-joya-de-ceren.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/joyadeceren.jpg",
+    "hours": {
+      "en": "El Salvador Travel lists 09:00–16:00. Check the park’s schedule when planning a Monday visit.",
+      "es": "El Salvador Travel indica de 09:00 a 16:00. Para ir un lunes consulta el horario del parque.",
+      "zh": "萨尔瓦多旅游局公布的时段为 09:00–16:00。周一出行请看园方当日开放安排。"
+    }
+  },
+  {
+    "slug": "parque-arqueologico-san-andres",
+    "group": "daytrip",
+    "kind": "museum",
+    "localName": "Parque Arqueológico San Andrés",
+    "name": {
+      "en": "San Andrés Archaeological Park",
+      "es": "Parque Arqueológico San Andrés",
+      "zh": "圣安德烈斯考古公园"
+    },
+    "area": "Valle de Zapotitán, La Libertad",
+    "source": "https://elsalvador.travel/esp/parque-arqueologico-san-andres/",
+    "description": {
+      "en": "The raised Acropolis anchors this ancient center in the Zapotitán Valley.",
+      "es": "La Acrópolis elevada marca el centro antiguo del valle de Zapotitán.",
+      "zh": "抬高的卫城是萨波蒂坦谷地这处古代聚落中心的主要看点。"
+    },
+    "arrival": {
+      "en": "Select the San Andrés archaeological park in La Libertad and follow signs to its own gate.",
+      "es": "Selecciona el parque arqueológico de San Andrés en La Libertad y sigue las señales de su entrada.",
+      "zh": "认准拉利伯塔德省的圣安德烈斯考古公园，按标牌到它自己的入口。"
+    },
+    "highlight": {
+      "en": "Observe how the platform raises the structures above the surrounding ground and use designated paths for photos.",
+      "es": "Observa cómo la plataforma eleva las estructuras y usa los senderos señalizados para las fotos.",
+      "zh": "观察台基如何把建筑抬高，从规定步道上取景。"
+    },
+    "nextStop": {
+      "en": "Combine it with Joya de Cerén while allowing time for both entrances and visits.",
+      "es": "Combínalo con Joya de Cerén dejando tiempo para los dos ingresos y recorridos.",
+      "zh": "可和霍亚德塞伦安排同一天，给两个入口各留游览时间。"
+    },
+    "manager": "Ministerio de Cultura de El Salvador",
+    "map": "https://maps.app.goo.gl/6MMTuVrmgPWfQYLA7",
+    "photo": "/nearby/parque-arqueologico-san-andres.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/Sitio-Arqueologico-San-Andres-3.jpg",
+    "hours": {
+      "en": "El Salvador Travel lists 09:00–16:00. Check the park’s schedule when planning a Monday visit.",
+      "es": "El Salvador Travel indica de 09:00 a 16:00. Para ir un lunes consulta el horario del parque.",
+      "zh": "萨尔瓦多旅游局公布的时段为 09:00–16:00。周一出行请看园方当日开放安排。"
+    }
+  },
+  {
+    "slug": "parque-arqueologico-cihuatan",
+    "group": "daytrip",
+    "kind": "outdoor",
+    "localName": "Parque Arqueológico Cihuatán",
+    "name": {
+      "en": "Cihuatán Archaeological Park",
+      "es": "Parque Arqueológico Cihuatán",
+      "zh": "锡瓦坦考古公园"
+    },
+    "area": "Aguilares, San Salvador",
+    "source": "https://elsalvador.travel/esp/parque-arqueologico-cihuatan/",
+    "description": {
+      "en": "Cihuatán’s ceremonial structures and ball courts sit on open ground near Aguilares.",
+      "es": "Las estructuras ceremoniales y los juegos de pelota se extienden en terreno abierto cerca de Aguilares.",
+      "zh": "锡瓦坦的仪式建筑和球场分布在阿吉拉雷斯附近的开阔地。"
+    },
+    "arrival": {
+      "en": "Head north toward Aguilares and set the archaeological park as the final destination.",
+      "es": "Dirígete hacia Aguilares y marca el parque arqueológico como destino final.",
+      "zh": "从首都向北到阿吉拉雷斯方向，把考古公园设为最终目的地。"
+    },
+    "highlight": {
+      "en": "Use the site plan to locate the ball courts, then compare their lower profiles with the raised ceremonial structures.",
+      "es": "Usa el plano para ubicar los juegos de pelota y compara su perfil bajo con las estructuras elevadas.",
+      "zh": "先在导览图上找到球场，再比较低矮球场与抬高的仪式建筑。"
+    },
+    "nextStop": {
+      "en": "Back in the city, MUNA adds context for an archaeology-focused trip.",
+      "es": "De regreso a la ciudad, el MUNA añade contexto a una salida arqueológica.",
+      "zh": "返回市区后，可在人类学博物馆继续了解相关考古背景。"
+    },
+    "manager": "Ministerio de Cultura de El Salvador",
+    "map": "https://maps.app.goo.gl/7PdXdYcp89p119u69",
+    "photo": "/nearby/parque-arqueologico-cihuatan.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/DestinationCihuatan.jpg",
+    "hours": {
+      "en": "El Salvador Travel lists 09:00–16:00. Start early for a longer walk through the exposed site.",
+      "es": "El Salvador Travel indica de 09:00 a 16:00. Empieza temprano para recorrer el sitio al aire libre.",
+      "zh": "萨尔瓦多旅游局公布的时段为 09:00–16:00。遗址多为露天区域，适合早些开始走。"
+    }
+  },
+  {
+    "slug": "parque-de-aventuras-surf-city-walter-thilo-deininger",
+    "group": "daytrip",
+    "kind": "park",
+    "localName": "Parque Walter Thilo Deininger",
+    "name": {
+      "en": "Walter Thilo Deininger Adventure Park",
+      "es": "Parque Walter Thilo Deininger",
+      "zh": "瓦尔特·蒂洛·代宁格探险公园"
+    },
+    "area": "Km 55 Carretera del Litoral, La Libertad",
+    "source": "https://elsalvador.travel/esp/parque-de-aventuras-surf-city-walter-thilo-deininger/",
+    "description": {
+      "en": "This coastal forest park offers a guided outdoor outing near San Diego.",
+      "es": "El parque de bosque costero ofrece una salida al aire libre cerca de San Diego.",
+      "zh": "圣迭戈附近这座海岸森林公园适合安排有向导的户外活动。"
+    },
+    "arrival": {
+      "en": "Use the park entrance at kilometer 55 on Carretera del Litoral and start at the visitor desk.",
+      "es": "Entra por el kilómetro 55 de la Carretera del Litoral y empieza en la recepción.",
+      "zh": "在滨海公路 55 公里处入园，先到接待处。"
+    },
+    "highlight": {
+      "en": "Choose an available guided route at reception and look for changes in the vegetation along the walk.",
+      "es": "Elige en recepción un recorrido guiado disponible y observa los cambios de vegetación durante la caminata.",
+      "zh": "在接待处选择当天可走的向导路线，沿路观察植被变化。"
+    },
+    "nextStop": {
+      "en": "Leave time afterward for a separate beach stop on the La Libertad coast.",
+      "es": "Deja tiempo después para otra parada en una playa de La Libertad.",
+      "zh": "行程结束后可以另留时间到拉利伯塔德海边。"
+    },
+    "manager": "Instituto Salvadoreño de Turismo (ISTU)",
+    "hours": {
+      "en": "Wednesday through Sunday, 08:00–16:00.",
+      "es": "De miércoles a domingo, de 08:00 a 16:00.",
+      "zh": "周三至周日 08:00–16:00。"
+    },
+    "fees": {
+      "en": "US$5 for Salvadorans and US$10 for international visitors. Parking is separate.",
+      "es": "US$5 nacionales y US$10 extranjeros. El parqueo se paga aparte.",
+      "zh": "萨尔瓦多游客 5 美元，外国游客 10 美元。停车另收费。"
+    },
+    "map": "https://maps.app.goo.gl/EgK7vCAmnQ3ZFBgT8",
+    "photo": "/nearby/parque-de-aventuras-surf-city-walter-thilo-deininger.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/WTD-10032022-ISTU-3.jpg"
+  },
+  {
+    "slug": "playa-el-tunco",
+    "group": "daytrip",
+    "kind": "outdoor",
+    "localName": "Playa El Tunco",
+    "name": {
+      "en": "El Tunco Beach",
+      "es": "Playa El Tunco",
+      "zh": "埃尔通科海滩"
+    },
+    "area": "Tamanique, La Libertad",
+    "source": "https://elsalvador.travel/esp/download/playa-el-tunco/",
+    "description": {
+      "en": "Surf breaks and the offshore rock silhouette define this beach village on the Pacific.",
+      "es": "El oleaje para surf y la silueta de la roca definen esta playa del Pacífico.",
+      "zh": "冲浪浪点与海中巨石的轮廓，是这处太平洋海滨小镇的标志。"
+    },
+    "arrival": {
+      "en": "Follow Carretera del Litoral to the El Tunco village access and continue toward the beach on foot.",
+      "es": "Sigue por la Carretera del Litoral hasta el acceso al Tunco y continúa a pie hacia la playa.",
+      "zh": "沿滨海公路到埃尔通科村口，再步行到海滩。"
+    },
+    "highlight": {
+      "en": "Watch the surfers from shore and use the rock silhouette for sunset photos from a dry spot.",
+      "es": "Observa a los surfistas desde la orilla y encuadra la roca al atardecer desde un lugar seco.",
+      "zh": "在岸上看冲浪，从干燥的岸边取海中巨石的日落剪影。"
+    },
+    "nextStop": {
+      "en": "El Zonte is a separate coastal stop farther along the highway.",
+      "es": "El Zonte es otra parada costera más adelante por la carretera.",
+      "zh": "想看另一处海湾，可沿公路继续去埃尔松特。"
+    },
+    "hours": {
+      "en": "Visit the shore in daylight and use the beach conditions to plan your stop.",
+      "es": "Visita la orilla de día y organiza la parada según las condiciones de la playa.",
+      "zh": "白天适合到岸边游览，按当日海况安排行程。"
+    },
+    "fees": {
+      "en": "Public beach access is free. Lessons and rentals are priced separately.",
+      "es": "El acceso público a la playa es gratis. Clases y alquileres se pagan aparte.",
+      "zh": "公共海滩免费进入，课程和租赁另计。"
+    },
+    "photo": "/nearby/playa-el-tunco.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/07/el_tunco.jpg"
+  },
+  {
+    "slug": "playa-el-zonte",
+    "group": "daytrip",
+    "kind": "outdoor",
+    "localName": "Playa El Zonte",
+    "name": {
+      "en": "El Zonte Beach",
+      "es": "Playa El Zonte",
+      "zh": "埃尔松特海滩"
+    },
+    "area": "Chiltiupán, La Libertad",
+    "source": "https://elsalvador.travel/esp/download/playa-el-zonte/",
+    "description": {
+      "en": "Dark sand and rolling Pacific surf give El Zonte its coastal scenery.",
+      "es": "La arena oscura y el oleaje del Pacífico marcan el paisaje de El Zonte.",
+      "zh": "深色沙滩和太平洋的浪线构成埃尔松特的海岸景色。"
+    },
+    "arrival": {
+      "en": "Follow Carretera del Litoral to El Zonte in Chiltiupán and find the public beach access on foot.",
+      "es": "Sigue la Carretera del Litoral hacia El Zonte, en Chiltiupán, y busca a pie el acceso público a la playa.",
+      "zh": "沿滨海公路到奇尔蒂乌潘的埃尔松特，再步行找公共海滩入口。"
+    },
+    "highlight": {
+      "en": "Watch the wave sets from dry ground and take a wide photo along the shoreline.",
+      "es": "Observa las series de olas desde suelo seco y toma una vista amplia de la orilla.",
+      "zh": "从干燥地面观察一组组涌浪，再顺海岸线拍广角。"
+    },
+    "nextStop": {
+      "en": "El Tunco makes a distinct second stop if you want another surf beach.",
+      "es": "El Tunco ofrece otra parada si quieres conocer una segunda playa de surf.",
+      "zh": "还想看另一处冲浪海滩，可以续游埃尔通科。"
+    },
+    "hours": {
+      "en": "Visit the shore in daylight and use the beach conditions to plan your stop.",
+      "es": "Visita la orilla de día y organiza la parada según las condiciones de la playa.",
+      "zh": "白天适合到岸边游览，按当日海况安排行程。"
+    },
+    "fees": {
+      "en": "Public beach access is free. Lessons and rentals are priced separately.",
+      "es": "El acceso público a la playa es gratis. Clases y alquileres se pagan aparte.",
+      "zh": "公共海滩免费进入，课程和租赁另计。"
+    },
+    "photo": "/nearby/playa-el-zonte.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/07/el_zonte.jpg"
+  },
+  {
+    "slug": "volcan-de-san-vicente-chinchontepec",
+    "group": "daytrip",
+    "kind": "outdoor",
+    "localName": "Volcán de San Vicente (Chinchontepec)",
+    "name": {
+      "en": "San Vicente Volcano",
+      "es": "Volcán de San Vicente (Chinchontepec)",
+      "zh": "圣维森特火山"
+    },
+    "area": "San Vicente, El Salvador",
+    "source": "https://elsalvador.travel/esp/volcan-de-san-vicente-chinchontepec/",
+    "description": {
+      "en": "The twin summits are a distant landmark from Devil’s Gate and a separate mountain outing.",
+      "es": "Las dos cumbres se distinguen a lo lejos desde la Puerta del Diablo y forman otra salida de montaña.",
+      "zh": "双峰是从魔鬼之门望出去的远景，也可另作一次火山行程。"
+    },
+    "arrival": {
+      "en": "For a climb, agree on a trailhead with a local guide. The map marks the volcano rather than a visitor gate.",
+      "es": "Para subir, acuerda el inicio de la ruta con un guía local. El mapa señala el volcán.",
+      "zh": "计划登山时先和当地向导约好起点。地图链接定位的是火山本体。"
+    },
+    "highlight": {
+      "en": "For a low-effort visit, photograph the paired peaks from a public viewpoint instead of committing to a summit hike.",
+      "es": "Para una visita corta, fotografía las dos cumbres desde un mirador público.",
+      "zh": "轻松观景可以选择公共观景点拍双峰，把登顶另排为专门行程。"
+    },
+    "nextStop": {
+      "en": "On a shorter day, stop at Devil’s Gate to look toward both the volcano and Ilopango.",
+      "es": "En un día corto, usa la Puerta del Diablo para mirar hacia el volcán y el lago de Ilopango.",
+      "zh": "时间较短可回到魔鬼之门，把圣维森特火山和伊洛潘戈湖放在同一段观景行程里。"
+    },
+    "hours": {
+      "en": "Arrange a daylight start with a guide for a hike.",
+      "es": "Acuerda con un guía una salida de día para la caminata.",
+      "zh": "登山可与向导约好白天出发。"
+    },
+    "fees": {
+      "en": "Ask your local guide for the route-specific price before arranging a climb.",
+      "es": "Pide a tu guía local el precio de la ruta antes de organizar el ascenso.",
+      "zh": "安排登山前，可先向当地向导询问具体线路的费用。"
+    },
+    "map": "https://maps.app.goo.gl/7KVVd8NBe1QcheLQ9",
+    "photo": "/nearby/volcan-de-san-vicente-chinchontepec.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/Volcan-Chinchontepeq-scaled-1.jpg"
+  }
+]
