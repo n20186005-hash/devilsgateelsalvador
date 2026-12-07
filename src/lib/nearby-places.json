@@ -1465,7 +1465,32 @@
       "es": "Reserva por separado la consulta de archivos y deja tiempo para recorrer con calma las exposiciones públicas.",
       "zh": "查阅档案须单独预约，公共展览可另留时间慢慢看。"
     },
-    "practicalSource": "https://museo.com.sv/wp-content/uploads/2025/05/Boletin-Informativo-MUPI-60-abril-y-mayo-2025-Museo-de-la-Palabra-y-la-Imagen.pdf"
+    "practicalSource": "https://www.elsalvador.com/entretenimiento/arte-y-cultura/museos-el-salvador-san-marte-mupi/1239749/2025/",
+    "fees": {
+      "es": "La guía de El Diario de Hoy indica US$1 para salvadoreños.",
+      "en": "El Diario de Hoy’s visitor guide lists US$1 for Salvadorans.",
+      "zh": "《今日日报》的游客指南列出萨尔瓦多游客票价为 1 美元。"
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Dónde me deja el transporte para el museo?",
+          "answer": "Usa como destino 27.ª Avenida Norte n.º 1140, Urbanización La Esperanza. Si llegas de lunes a viernes, programa la visita para un bloque distinto del cierre de mediodía."
+        }
+      ],
+      "en": [
+        {
+          "question": "Where should I be dropped off for MUPI?",
+          "answer": "Set your destination to 27th Avenue North no. 1140, Urbanización La Esperanza. On weekdays, plan your visit outside the midday closure."
+        }
+      ],
+      "zh": [
+        {
+          "question": "乘车去 MUPI 在哪里下车？",
+          "answer": "定位北第二十七大道 1140 号拉埃斯佩兰萨住宅区。工作日去时，把午间闭馆时段避开。"
+        }
+      ]
+    }
   },
   {
     "slug": "plaza-salvador-del-mundo",

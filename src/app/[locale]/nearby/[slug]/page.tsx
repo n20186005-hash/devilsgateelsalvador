@@ -58,6 +58,8 @@ export default async function NearbyPlacePage({ params }: Props) {
     ...fallbackRelated,
   ])].slice(0, 5);
   const management = place.management?.[locale];
+  const observation = place.observation?.[locale] ?? place.background[locale];
+  const visitDetail = place.visitDetail?.[locale];
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'TouristAttraction',
@@ -71,8 +73,8 @@ export default async function NearbyPlacePage({ params }: Props) {
     hasMap: map,
   };
   const faq = [
-    [t.when, hours],
-    [t.cost, fees],
+    ...(place.hours || place.kind === 'square' || place.kind === 'town' ? [[t.when, hours]] : []),
+    ...(place.fees || place.kind === 'square' || place.kind === 'town' ? [[t.cost, fees]] : []),
     [t.where, place.entrance[locale]],
     [t.what, place.highlight[locale]],
     [t.next, place.nextStop[locale]],
@@ -104,16 +106,19 @@ export default async function NearbyPlacePage({ params }: Props) {
         <article className="section-padding">
           <div className="max-w-4xl mx-auto space-y-10">
             <div className="space-y-6">
+              <Section title={t.explore}><p>{description}</p></Section>
+              <Section title={t.tips}>
+                <p>{place.visitTip[locale]}</p>
+                {visitDetail && <p>{visitDetail}</p>}
+              </Section>
+              <Section title={t.highlights}><p>{place.highlight[locale]}</p></Section>
               <div className="rounded-2xl border border-[var(--border-color)] px-5 py-6 sm:px-8" style={{ background: 'var(--bg-tertiary)' }}>
                 <Section title={`${t.about}${locale === 'zh' ? '' : ' '}${name}`}>
                   <p>{management ?? t.operatorDetails}</p>
-                  <p>{place.background[locale] === description && place.observation ? place.observation[locale] : place.background[locale]}</p>
+                  {place.background[locale] !== observation && place.background[locale] !== description && <p>{place.background[locale]}</p>}
                   <p><a className="underline" href={place.managementSource ?? place.source}>{t.operator}</a></p>
                 </Section>
               </div>
-              <Section title={t.explore}><p>{description}</p></Section>
-              <Section title={t.tips}><p>{place.visitTip[locale]}</p></Section>
-              <Section title={t.highlights}><p>{place.highlight[locale]}</p></Section>
             </div>
             <Section title={t.basics}>
               <dl className="divide-y divide-[var(--border-color)] rounded-xl border border-[var(--border-color)] px-5">
@@ -137,19 +142,26 @@ export default async function NearbyPlacePage({ params }: Props) {
             </Section>
             <Section title={t.hours}>
               <p>{hours}</p>
-              {place.practicalSource && <p><a href={place.practicalSource} className="underline">{t.source}</a></p>}
+              <p><a href={place.practicalSource ?? place.source} className="underline">{t.source}</a></p>
             </Section>
             <Section title={t.admission}>
               <p>{fees}</p>
-              {place.practicalSource && <p><a href={place.practicalSource} className="underline">{t.source}</a></p>}
+              <p><a href={place.practicalSource ?? place.source} className="underline">{t.source}</a></p>
             </Section>
             <Section title={t.transport}><p>{place.arrival[locale]}</p><p><a href={map} className="underline">{mapLabel}</a></p></Section>
-            {place.observation && place.background[locale] !== description && (
-              <Section title={t.background}>
-                <p>{place.observation[locale]}</p>
-                {place.historySource && <p><a href={place.historySource} className="underline">{t.source}</a></p>}
-              </Section>
-            )}
+            <Section title={t.background}>
+              <p>{observation}</p>
+              {place.historySource && <p><a href={place.historySource} className="underline">{t.source}</a></p>}
+            </Section>
+            <Section title={t.route}>
+              <ol className="list-decimal pl-6 space-y-2">
+                <li>{place.arrival[locale]}</li>
+                <li>{place.walk?.[locale] ?? place.highlight[locale]}</li>
+                <li>{place.nextStop[locale]}</li>
+              </ol>
+            </Section>
+            <Section title={t.notices}><p>{place.visitFaq[locale].answer}</p></Section>
+            <Section title={t.photo}><p>{place.photoTip[locale]}</p></Section>
             {photos.length > 0 && (
               <Section title={t.gallery}>
                 <div className={photos.length > 1 ? 'grid gap-5 sm:grid-cols-2' : undefined}>
@@ -166,15 +178,6 @@ export default async function NearbyPlacePage({ params }: Props) {
                 </div>
               </Section>
             )}
-            <Section title={t.route}>
-              <ol className="list-decimal pl-6 space-y-2">
-                <li>{place.arrival[locale]}</li>
-                <li>{place.walk?.[locale] ?? place.highlight[locale]}</li>
-                <li>{place.nextStop[locale]}</li>
-              </ol>
-            </Section>
-            <Section title={t.notices}><p>{place.visitFaq[locale].answer}</p></Section>
-            <Section title={t.photo}><p>{place.photoTip[locale]}</p></Section>
             <Section title={t.lodging}><p>{t.stay[place.group]}</p></Section>
             <div id="visitor-reviews" className="scroll-mt-24">
               <Section title={t.reviews}><p><a href={map} className="underline">{t.readReviews}</a></p></Section>

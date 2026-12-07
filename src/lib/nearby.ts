@@ -30,6 +30,7 @@ export type Place = {
   entrance: Localized;
   minutes: string;
   visitTip: Localized;
+  visitDetail?: Localized;
   practicalSource?: string;
   management?: Localized;
   managementSource?: string;
