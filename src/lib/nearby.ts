@@ -15,6 +15,10 @@ export type Place = {
   source: string;
   photo?: string;
   photoSource?: string;
+  gallery?: { src: string; source: string; caption: Localized }[];
+  observation?: Localized;
+  walk?: Localized;
+  historySource?: string;
   description: Localized;
   arrival: Localized;
   highlight: Localized;

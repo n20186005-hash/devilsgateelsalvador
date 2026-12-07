@@ -93,6 +93,16 @@
         "question": "第一站适合停在哪里？",
         "answer": "沿主路找到观景台，在护栏内拍摄远山。"
       }
+    },
+    "observation": {
+      "es": "La carretera recorre una ladera alta: al mirar hacia Ilopango, distingue los cerros próximos de la cuenca al fondo. Con el mirador cerrado, haz la pausa en Balboa.",
+      "en": "The road follows a high hillside. Toward Ilopango, pick out the near ridges against the basin beyond. While the lookout is closed, take your break at Balboa.",
+      "zh": "公路沿高处山坡延伸，朝伊洛潘戈方向可分辨近处山脊与远处湖盆。观景台关闭期间，可改在巴尔博亚公园停留。"
+    },
+    "walk": {
+      "es": "Haz el recorrido por la RN6 en vehículo y realiza las paradas solo en accesos habilitados.",
+      "en": "Follow RN6 by vehicle and stop only at designated access points.",
+      "zh": "沿 RN6 乘车前往，只在设有入口或停车区的地方停留。"
     }
   },
   {
@@ -179,7 +189,18 @@
         "question": "进馆后先看哪里？",
         "answer": "从圣哈辛托的展馆入口进入，先看庭院里的大型展品。"
       }
-    }
+    },
+    "observation": {
+      "es": "El antiguo cuartel El Zapote conserva la escala de una instalación militar. Compara en los patios el espacio que ocupan los vehículos con el carácter más íntimo de las salas.",
+      "en": "The former El Zapote barracks retain the scale of a military complex. Compare the space occupied by vehicles in the courtyards with the smaller exhibition rooms.",
+      "zh": "旧埃尔萨波特军营保留了军事建筑群的空间尺度。可以比较庭院里大型车辆占据的空间，与室内展厅的尺度差异。"
+    },
+    "walk": {
+      "es": "Dedica el primer tramo a los patios del cuartel y deja las salas interiores para la vuelta.",
+      "en": "Start in the barracks courtyards and save the indoor galleries for the return leg.",
+      "zh": "先走军营的庭院，在折返时留时间参观室内展厅。"
+    },
+    "mapQuery": "Museo de Historia Militar Ex Cuartel El Zapote, 10 Avenida Sur, San Jacinto, San Salvador, El Salvador"
   },
   {
     "slug": "museo-jorge-magico-gonzalez",
@@ -259,7 +280,18 @@
         "question": "进馆后先看哪里？",
         "answer": "导航到冈萨雷斯国家体育场，按现场指示找博物馆入口。"
       }
-    }
+    },
+    "observation": {
+      "es": "El museo vincula la historia del estadio con la trayectoria de Jorge González. Dedica tiempo a las piezas de su carrera internacional antes de volver a mirar el recinto deportivo.",
+      "en": "The museum ties the stadium’s story to Jorge González’s career. Spend time with the displays about his international career before taking another look at the venue.",
+      "zh": "博物馆把体育场的历史和豪尔赫·冈萨雷斯的职业生涯串在一起。先看他在海外踢球的展陈，再回头观察体育场。"
+    },
+    "walk": {
+      "es": "Organiza la visita en un solo bloque dentro del estadio y sal por el acceso que te indique el personal.",
+      "en": "Allow one continuous visit inside the stadium and leave through the exit staff indicate.",
+      "zh": "把体育场内的参观安排成一段连续行程，按工作人员指引离场。"
+    },
+    "mapQuery": "Museo Jorge El Mágico González, Estadio Nacional Jorge El Mágico González, San Salvador, El Salvador"
   },
   {
     "slug": "jardin-centroamerica",
@@ -334,6 +366,16 @@
         "question": "到公园后先做什么？",
         "answer": "从有标识的入口进入，沿花圃之间的小路走。"
       }
+    },
+    "observation": {
+      "es": "Las banderas y el mausoleo de Francisco Morazán dan al jardín una lectura regional. Desde el borde puedes componer una vista que reúna el espacio verde y las fachadas vecinas.",
+      "en": "Flags and the Francisco Morazán mausoleum give the garden a Central American context. From the edge, frame the green space together with the surrounding façades.",
+      "zh": "旗帜和弗朗西斯科·莫拉桑陵墓让花园有了中美洲区域纪念的主题。站在边缘，可把绿地与相邻建筑立面收入同一画面。"
+    },
+    "walk": {
+      "es": "Une el jardín y los exteriores del Palacio Nacional y la BINAES en un recorrido a pie.",
+      "en": "Link the garden, the National Palace exterior, and the BINAES exterior on foot.",
+      "zh": "步行串联花园、国家宫外观和国家图书馆外观。"
     }
   },
   {
@@ -414,6 +456,16 @@
         "question": "到公园后先做什么？",
         "answer": "从公园入口进入，排队前先看各项设施的年龄或身高要求。"
       }
+    },
+    "observation": {
+      "es": "En este jardín urbano, el arbolado divide las áreas de juegos y las zonas de descanso. Identifica un punto de reunión antes de que el grupo se reparta entre atracciones.",
+      "en": "Trees divide the rides from the resting areas in this city garden. Pick a meeting point before your group splits up for different rides.",
+      "zh": "城市游乐园内，树木把游乐区与休息区分隔开。同行者分开去玩不同设施前，可先约好集合点。"
+    },
+    "walk": {
+      "es": "Haz una vuelta corta de reconocimiento antes de elegir qué juegos visitar.",
+      "en": "Make a short orientation loop before choosing which rides to visit.",
+      "zh": "先在园内走一小圈认路，再决定玩哪些设施。"
     }
   },
   {
@@ -495,6 +547,16 @@
         "question": "到公园后先做什么？",
         "answer": "入园先找到博物馆位置，再沿绿地步道散步。"
       }
+    },
+    "observation": {
+      "es": "Los senderos del jardín permiten observar cómo cambia la sombra entre claros y tramos arbolados. Reserva un bloque aparte para el museo de historia natural.",
+      "en": "On the garden paths, notice how the shade changes between clearings and wooded stretches. Set aside separate time for the natural history museum.",
+      "zh": "沿花园步道观察林间空地与树荫路段的明暗变化。自然历史博物馆适合另留一段参观时间。"
+    },
+    "walk": {
+      "es": "Recorre primero los jardines y deja el museo para un segundo tramo según su horario.",
+      "en": "Walk the gardens first, then visit the museum during its own opening hours.",
+      "zh": "先走花园，再按博物馆的开放时段安排第二段。"
     }
   },
   {
@@ -576,7 +638,18 @@
         "question": "到了以后先看哪里？",
         "answer": "到旧总统府建筑群找展厅，从入口公告上列出的展览看起。"
       }
-    }
+    },
+    "observation": {
+      "es": "El edificio cambió de residencia presidencial a espacio de exposición. Mira la escala de los vanos y las salas para entender cómo la muestra ocupa una arquitectura doméstica institucional.",
+      "en": "The building changed from presidential residence to exhibition venue. Look at the openings and room proportions to see how the displays occupy a former official home.",
+      "zh": "这里由总统官邸的一部分转为展览空间。留意门窗开口和房间比例，观察展览如何利用旧官邸原有的格局。"
+    },
+    "walk": {
+      "es": "Lee el programa de la exposición al entrar y visita las salas en el orden indicado.",
+      "en": "Read the exhibition program at the entrance and follow the gallery order indicated.",
+      "zh": "进门先看展览安排，按场馆指示依次参观。"
+    },
+    "mapQuery": "Sala de Exposiciones San Jacinto, ex Casa Presidencial, San Jacinto, San Salvador, El Salvador"
   },
   {
     "slug": "museo-y-tienda-fernando-llort",
@@ -657,7 +730,18 @@
         "question": "进馆后先看哪里？",
         "answer": "用博物馆全名导航，入内先看展出的作品。"
       }
-    }
+    },
+    "observation": {
+      "es": "En las piezas de Llort, animales y casas se construyen con contornos sencillos y campos de color. Compara cómo un motivo cambia al pasar de una pintura a un objeto de uso cotidiano.",
+      "en": "Llort builds animals and houses from simple outlines and blocks of color. Compare how a motif changes when it moves from a painting to an everyday object.",
+      "zh": "略尔特用简洁轮廓与色块表现动物和房屋。可以比较同一图案出现在绘画与日常器物上时如何变化。"
+    },
+    "walk": {
+      "es": "Comienza por la sala expositiva y reserva la tienda para el final.",
+      "en": "Begin with the exhibition and save the shop for the end.",
+      "zh": "从展区看起，把商店留到最后。"
+    },
+    "mapQuery": "El Árbol de Dios Fernando Llort, Pasaje Los Pinos 222, Colonia Escalón, San Salvador, El Salvador"
   },
   {
     "slug": "paseo-el-carmen",
@@ -732,6 +816,22 @@
         "question": "步行游览从哪里出发？",
         "answer": "导航到卡门步行街，用卡门教堂辨认方向。"
       }
+    },
+    "observation": {
+      "es": "La calle conserva la escala de las antiguas casas de Santa Tecla. Mira a lo largo de la acera para distinguir los ritmos de puertas y aleros antes de detenerte en un café.",
+      "en": "The street retains the scale of Santa Tecla’s older houses. Look along the sidewalk for the rhythm of doors and eaves before stopping at a café.",
+      "zh": "街道保留了圣特克拉旧民居的尺度。去咖啡馆前，可沿人行道观察门洞与屋檐的排列。"
+    },
+    "walk": {
+      "es": "Toma la iglesia El Carmen como referencia y recorre la calle en ambos sentidos por las aceras.",
+      "en": "Use El Carmen church as a landmark and walk the street in both directions on the sidewalks.",
+      "zh": "以卡门教堂为地标，沿两侧人行道往返走一遍。"
+    },
+    "managementSource": "https://webquery.ujmd.edu.sv/siab/bvirtual/BIBLIOTECA%20VIRTUAL/TESIS/05/INI/0001647-ADTESME.pdf#page=74",
+    "management": {
+      "es": "El mantenimiento del paseo figura entre las funciones municipales de Santa Tecla. Los cafés y salas tienen horarios propios.",
+      "en": "The municipality’s responsibilities in Santa Tecla include maintenance of the promenade. Cafés and venues set their own hours.",
+      "zh": "步行街的维护属于圣特克拉的市政职责。沿街咖啡馆和文化场馆各有开放时间。"
     }
   },
   {
@@ -813,6 +913,16 @@
         "question": "到公园后先做什么？",
         "answer": "沿泛美公路找到园区入口，入园后先看哪些泳池开放。"
       }
+    },
+    "observation": {
+      "es": "El agua de manantial organiza el parque. Desde el área seca, observa cómo los bordes construidos separan las piscinas del terreno arbolado.",
+      "en": "Spring water shapes the park’s layout. From dry ground, notice how the pool edges separate the swimming areas from the wooded terrain.",
+      "zh": "泉水决定了园区的布局。站在干燥处观察人工池缘如何把泳池和周围林地分开。"
+    },
+    "walk": {
+      "es": "Desde la entrada, localiza primero las zonas habilitadas y vuelve por el mismo camino seco.",
+      "en": "From the entrance, locate the open areas and return along the same dry path.",
+      "zh": "从入口先找到开放区域，沿原来的干燥步道返回。"
     }
   },
   {
@@ -900,6 +1010,16 @@
         "question": "到公园后先做什么？",
         "answer": "从拉利伯塔德港的游乐园入口进入，先看当天运行的设施。"
       }
+    },
+    "observation": {
+      "es": "La rueda panorámica funciona como referencia visual desde el malecón. Haz una primera pasada con luz y vuelve al borde costero si quieres observar cómo cambian los reflejos al encenderse las atracciones.",
+      "en": "The observation wheel is a landmark from the waterfront. Walk through in daylight, then return to the shore if you want to see how the reflections change when the rides light up.",
+      "zh": "摩天轮是滨海步道上的地标。可以白天先走一圈，想看游乐设施亮灯后的倒影，再回到海边。"
+    },
+    "walk": {
+      "es": "Recorre el borde marítimo antes de entrar a las atracciones para ubicar el muelle y la salida.",
+      "en": "Walk the waterfront before entering the rides area to locate the pier and exit.",
+      "zh": "进游乐区前先沿海边走一段，认清码头和出口的位置。"
     }
   },
   {
@@ -982,6 +1102,16 @@
         "question": "第一站适合停在哪里？",
         "answer": "在滨海步道找旅游码头，从有标识的行人入口进入。"
       }
+    },
+    "observation": {
+      "es": "El tablero del muelle prolonga el paseo urbano mar adentro. A medio recorrido, mira atrás para distinguir la línea del puerto y el volumen del parque de diversiones.",
+      "en": "The pier extends the town’s waterfront walk out to sea. Halfway along, turn back to pick out the port’s shoreline and the amusement park.",
+      "zh": "栈桥把港区的滨海步道延伸到海上。走到中途可回头看港口岸线与游乐园的轮廓。"
+    },
+    "walk": {
+      "es": "Camina hasta el extremo accesible del muelle y vuelve al malecón por el mismo tablero.",
+      "en": "Walk to the accessible end of the pier and return to the waterfront along the same deck.",
+      "zh": "沿栈桥走到开放路段的尽头，再沿原路回滨海步道。"
     }
   },
   {
@@ -1058,6 +1188,16 @@
         "question": "第一站适合停在哪里？",
         "answer": "在滨海步道旁找到拉帕斯海滩，选干燥的岸段观浪。"
       }
+    },
+    "observation": {
+      "es": "El punto de interés es la rompiente. Desde un tramo seco puedes seguir el orden de las olas y el recorrido de los surfistas hacia la orilla.",
+      "en": "The break is the main point of interest. From a dry stretch, watch how the waves peel and how surfers ride toward shore.",
+      "zh": "破浪区是这里的主要看点。站在干燥的岸段，可观察海浪依次破碎，以及冲浪者如何沿浪返回岸边。"
+    },
+    "walk": {
+      "es": "Sigue el tramo seco junto al puerto y regresa por el malecón cuando la orilla quede estrecha.",
+      "en": "Follow the dry stretch by the port, then return along the boardwalk if the shore narrows.",
+      "zh": "沿港口旁的干燥岸段走，岸边变窄时从滨海步道折返。"
     }
   },
   {
@@ -1139,7 +1279,18 @@
         "question": "到公园后先做什么？",
         "answer": "沿太阳海岸大道找到公园，在入口问清想去的园区入口。"
       }
-    }
+    },
+    "observation": {
+      "es": "La franja costera separa el oleaje abierto del paisaje del estero de Jaltepeque. Elige el acceso del sector que planeas recorrer antes de bajar del vehículo.",
+      "en": "The coastal strip separates the open surf from the Jaltepeque estuary landscape. Choose the entrance for the side you intend to visit before getting out.",
+      "zh": "狭长海岸带一侧面向开阔海浪，另一侧连接哈尔特佩克河口景观。下车前先确认要去的区段入口。"
+    },
+    "walk": {
+      "es": "Deja tiempo adicional si quieres combinar el sector de playa con el del estero.",
+      "en": "Allow extra time if you want to combine the beach and estuary sides.",
+      "zh": "若想同时去海滩和河口两侧，预留额外时间。"
+    },
+    "mapQuery": "Parque Recreativo Costa del Sol, Cantón San Antonio de Los Blancos, San Luis La Herradura, La Paz, El Salvador"
   },
   {
     "slug": "parque-recreativo-ichanmichen",
@@ -1230,6 +1381,16 @@
         "question": "到公园后先做什么？",
         "answer": "从公园入口进入，去泳池前先与同行者约好集合点。"
       }
+    },
+    "observation": {
+      "es": "Las piscinas y las zonas de descanso ofrecen recorridos distintos dentro del mismo parque. Ubica primero un espacio de sombra y luego decide cuánto tiempo dedicar al agua.",
+      "en": "Pools and resting areas offer different ways to use the same park. Find a shady spot first, then decide how much time to spend in the water.",
+      "zh": "同一园区中，泳池与休息区适合不同的停留方式。先找阴凉处，再按同行者的安排决定戏水时间。"
+    },
+    "walk": {
+      "es": "Ubica las piscinas y el área de descanso antes de establecer un punto de encuentro.",
+      "en": "Locate the pools and rest area before setting a meeting point.",
+      "zh": "先认清泳池和休息区，再和同行者约集合点。"
     }
   },
   {
@@ -1305,7 +1466,18 @@
         "question": "步行游览从哪里出发？",
         "answer": "走机场公路转入镇区，先选好饼店再停车。"
       }
-    }
+    },
+    "observation": {
+      "es": "La pupusa de arroz es una referencia gastronómica local. Si pruebas también una de maíz, compara la textura de ambas masas antes de añadir el curtido.",
+      "en": "The rice-flour pupusa is a local specialty. If you also order a corn-flour pupusa, compare their textures before adding curtido.",
+      "zh": "米粉饼是当地特色。如果也点一份玉米饼，可以在加腌菜前比较两种饼皮的口感。"
+    },
+    "walk": {
+      "es": "Elige un pupusódromo como destino del traslado y camina entre puestos dentro del recinto.",
+      "en": "Choose a pupusa market as your drop-off point and walk between stalls inside the venue.",
+      "zh": "先选好一处米粉饼摊市作为下车点，再在场内步行看各家摊位。"
+    },
+    "mapQuery": "Pupusódromo de Olocuilta, Olocuilta, La Paz, El Salvador"
   },
   {
     "slug": "suchitoto",
@@ -1382,7 +1554,18 @@
         "question": "步行游览从哪里出发？",
         "answer": "从中央广场出发，步行看老街后再下到湖边。"
       }
-    }
+    },
+    "observation": {
+      "es": "La plaza y Santa Lucía organizan el casco histórico. Al dejar la plaza, observa cómo el empedrado y la continuidad de las fachadas enmarcan la calle.",
+      "en": "The square and Santa Lucía church anchor the historic center. Leaving the square, notice how cobblestones and continuous façades frame the street.",
+      "zh": "广场与圣卢西亚教堂构成历史街区的核心。离开广场时，可观察石板路和连续的建筑立面如何形成街景。"
+    },
+    "walk": {
+      "es": "Empieza en la plaza, continúa por las calles empedradas y vuelve al centro antes de bajar al embarcadero.",
+      "en": "Start at the square, follow the cobbled streets, and return to the center before heading down to the landing.",
+      "zh": "从广场出发走石板街，先回到镇中心，再另行前往码头。"
+    },
+    "mapQuery": "Parque Central de Suchitoto, Suchitoto, Cuscatlán, El Salvador"
   },
   {
     "slug": "cascadas-los-tercios",
@@ -1458,6 +1641,22 @@
         "question": "第一站适合停在哪里？",
         "answer": "从苏奇托托前往瀑布入口，再沿开放步道前进。"
       }
+    },
+    "observation": {
+      "es": "Las columnas de roca son el detalle que permanece visible en época seca. Desde el lateral, compara la sección angular de las columnas con su altura en el paredón.",
+      "en": "The rock columns remain visible in the dry season. From the side, compare their angular cross-sections with their height along the cliff.",
+      "zh": "旱季依然能看清岩柱。从侧面观察，可以比较柱体有棱角的截面与它们在岩壁上形成的高度。"
+    },
+    "walk": {
+      "es": "Pregunta en el acceso por el tramo habilitado y regresa antes de entrar a roca mojada.",
+      "en": "Ask at the entrance which section is open and turn back before stepping onto wet rock.",
+      "zh": "在入口问清开放路段，走到湿滑岩面前折返。"
+    },
+    "managementSource": "https://gacetasuchitoto.com/2022/04/07/madeleine-y-oscar-emprendiendo-desde-cascada-los-tercios-suchitoto/",
+    "management": {
+      "es": "El acceso turístico fue desarrollado por la familia Shanay. Consulta en la entrada por los tramos abiertos.",
+      "en": "The Shanay family developed the visitor access. Ask at the entrance about sections open for visits.",
+      "zh": "游客入口由沙奈家族开发。到入口后可问清当前开放的路段。"
     }
   },
   {
@@ -1534,7 +1733,24 @@
         "question": "第一站适合停在哪里？",
         "answer": "从老城下行到圣胡安港的登船处。"
       }
-    }
+    },
+    "observation": {
+      "es": "El embalse transformó el paisaje que se ve desde Suchitoto. Compara la vista abierta desde Puerto San Juan con los perfiles de las laderas al salir en lancha.",
+      "en": "The reservoir reshaped the landscape seen from Suchitoto. Compare the open view from Puerto San Juan with the hillside profiles as a boat leaves the landing.",
+      "zh": "水库改变了从苏奇托托看到的地貌。可以比较圣胡安港的开阔视野与乘船离岸后看到的山坡轮廓。"
+    },
+    "walk": {
+      "es": "Recorre el borde de Puerto San Juan y acuerda el regreso antes de embarcar.",
+      "en": "Walk the Puerto San Juan waterfront and agree on the return before boarding.",
+      "zh": "先沿圣胡安港的岸边走一段，登船前约好返回安排。"
+    },
+    "managementSource": "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2014/12/AB486.PDF#page=2",
+    "management": {
+      "es": "El uso de Puerto San Juan se rige por la ordenanza municipal, que prevé un administrador designado por el concejo. Los recorridos en lancha se acuerdan con cada operador.",
+      "en": "Puerto San Juan is governed by a municipal ordinance that provides for a council-appointed administrator. Individual boat operators arrange their own trips.",
+      "zh": "圣胡安港按市政条例管理，由市议会指定管理人员。乘船行程由各船家安排。"
+    },
+    "mapQuery": "Puerto San Juan, Lago Suchitlán, Suchitoto, Cuscatlán, El Salvador"
   },
   {
     "slug": "museo-alejandro-cotto",
@@ -1610,6 +1826,22 @@
         "question": "进馆后先看哪里？",
         "answer": "在苏奇托托按馆名导航，从对外开放的故居房间开始参观。"
       }
+    },
+    "observation": {
+      "es": "La casa conserva una escala doméstica que ayuda a leer los recuerdos del cineasta en su contexto. Detente en el paso del interior al jardín para observar cómo se abre la vista.",
+      "en": "The house’s domestic scale puts the filmmaker’s mementos in context. Pause between the interior and the garden to see how the view opens out.",
+      "zh": "故居保留了日常居住空间的尺度，让电影人留下的物件有了生活语境。从室内走向花园时，可留意视野如何打开。"
+    },
+    "walk": {
+      "es": "Recorre los espacios abiertos de la casa y deja el jardín para el final de la visita.",
+      "en": "Visit the rooms open to visitors and save the garden for the end.",
+      "zh": "先看故居内开放的房间，把花园留到参观最后。"
+    },
+    "managementSource": "https://pago.ccsa.edu.sv/imagen-2",
+    "management": {
+      "es": "El Centro Cultural Salvadoreño Americano administra y custodia la Casa de los Recuerdos de Alejandro Cotto.",
+      "en": "The Centro Cultural Salvadoreño Americano administers and safeguards Alejandro Cotto’s Casa de los Recuerdos.",
+      "zh": "萨尔瓦多美洲文化中心负责管理和保管亚历杭德罗·科托纪念故居及其藏品。"
     }
   },
   {
@@ -1700,6 +1932,16 @@
         "question": "到公园后先做什么？",
         "answer": "从镇区前往公园入口，先问清开放的步行环线。"
       }
+    },
+    "observation": {
+      "es": "El bosque y la memoria comunitaria se leen juntos. Pide al guía que señale un tramo de regeneración y explica en qué punto comenzarás el regreso.",
+      "en": "Forest regeneration and community memory are intertwined here. Ask the guide to point out a recovering stretch and agree on where you will turn back.",
+      "zh": "森林恢复与社区记忆在这里交织。可请向导指认一段植被恢复的路段，并约好从哪里折返。"
+    },
+    "walk": {
+      "es": "Elige el circuito con el guía local según la duración y las condiciones del sendero.",
+      "en": "Choose your loop with a local guide based on available time and trail conditions.",
+      "zh": "按预留时间和步道状况，和当地向导一起选路线。"
     }
   },
   {
@@ -1772,6 +2014,16 @@
         "question": "第一站适合停在哪里？",
         "answer": "从科胡特佩克上山，先找到圣所所在的位置。"
       }
+    },
+    "observation": {
+      "es": "El uso devocional del cerro da sentido al recorrido. Deja el área del santuario para el momento más tranquilo y reserva la fotografía panorámica para el espacio abierto.",
+      "en": "The hill’s devotional role gives the visit its rhythm. Save the sanctuary for a quiet moment and take panoramic photos from the open area.",
+      "zh": "山上的宗教活动是理解这处景点的线索。宜在较安静时参观圣所，把全景拍摄留到开阔处。"
+    },
+    "walk": {
+      "es": "Si llegas en vehículo, separa la subida por carretera del paseo entre el santuario y los claros del cerro.",
+      "en": "If arriving by vehicle, treat the drive up and the walk between the sanctuary and open areas as separate legs.",
+      "zh": "开车上山时，把公路上山段和圣所至开阔处的步行段分开安排。"
     }
   },
   {
@@ -1864,6 +2116,16 @@
         "question": "到公园后先做什么？",
         "answer": "到圣维森特的园区入口后，先认清儿童池和成人池的位置。"
       }
+    },
+    "observation": {
+      "es": "Los manantiales afloran en terreno volcánico. Fíjate en la transición entre agua, borde de piscina y sombra de los amates, especialmente al cambiar de zona.",
+      "en": "The springs rise through volcanic ground. Look at how the water, pool edges, and shade from the amate trees meet as you move between areas.",
+      "zh": "泉水从火山地貌中涌出。从一处泳池走向另一处时，可观察水面、池缘和大榕树荫如何衔接。"
+    },
+    "walk": {
+      "es": "Revisa las piscinas abiertas y comienza cerca del espacio donde dejarás tus cosas.",
+      "en": "Check which pools are open and start near the spot where you will leave your belongings.",
+      "zh": "先看哪些泳池开放，从离存放随身物品的位置近的泳池开始。"
     }
   },
   {
@@ -1940,7 +2202,18 @@
         "question": "步行游览从哪里出发？",
         "answer": "从中央公园的钟塔旁出发，再往埃尔皮拉尔教堂走。"
       }
-    }
+    },
+    "observation": {
+      "es": "La Torre Vicentina ofrece una referencia vertical en el parque central. Cambia de lado en la plaza antes de seguir a El Pilar para comparar dos perfiles del casco.",
+      "en": "The Vicentina Tower is a vertical landmark in the central park. Cross the square before continuing to El Pilar to compare two outlines of the old town.",
+      "zh": "维森特钟塔是中央公园的垂直地标。去皮拉尔教堂前先走到广场另一侧，从两个方向看老城轮廓。"
+    },
+    "walk": {
+      "es": "Empieza junto a la torre, cruza el parque central y continúa a pie hacia Nuestra Señora del Pilar.",
+      "en": "Start at the tower, cross the central park, and continue on foot to Nuestra Señora del Pilar.",
+      "zh": "从钟塔起步，穿过中央公园，再步行前往皮拉尔圣母教堂。"
+    },
+    "mapQuery": "Torre Vicentina, Parque Antonio José Cañas, San Vicente, El Salvador"
   },
   {
     "slug": "parque-recreativo-laguna-de-apastepeque",
@@ -2032,6 +2305,16 @@
         "question": "到公园后先做什么？",
         "answer": "用休闲公园的全名导航，抵达湖泊的游客入口。"
       }
+    },
+    "observation": {
+      "es": "La forma cerrada de la orilla ayuda a entender el origen volcánico de la laguna. Desde el malecón, deja un tramo de borde en el encuadre para que se vea esa forma.",
+      "en": "The enclosed shoreline helps explain the lagoon’s volcanic origin. From the waterfront path, keep some of the shore in frame to show that shape.",
+      "zh": "围合的岸线有助于理解火山湖的成因。从滨水步道拍摄时，把一段岸线留在画面里，湖盆形状会更清楚。"
+    },
+    "walk": {
+      "es": "Empieza junto al malecón y reserva un segundo tramo para los servicios abiertos del parque.",
+      "en": "Start along the waterfront and set aside a second leg for the park facilities that are open.",
+      "zh": "先走滨水步道，再安排时间去园内当天开放的设施。"
     }
   },
   {
@@ -2114,6 +2397,16 @@
         "question": "到了以后先看哪里？",
         "answer": "到圣塞瓦斯蒂安旅游中心后，先问清织布工坊的位置再步行过去。"
       }
+    },
+    "observation": {
+      "es": "En esta localidad el telar es parte de la cultura cotidiana. Antes de salir de la terminal, pregunta qué talleres reciben visitantes y qué piezas permiten ver el tejido de cerca.",
+      "en": "Loom weaving is part of local life. Before leaving the terminal, ask which workshops welcome visitors and which pieces show the weave clearly.",
+      "zh": "织布是当地日常文化的一部分。离开旅游中心前，可问哪些工坊接待访客，以及哪些织品适合近看纹理。"
+    },
+    "walk": {
+      "es": "Pregunta por los talleres en la terminal antes de salir a pie por el casco urbano.",
+      "en": "Ask about workshops at the terminal before setting out on foot through the town center.",
+      "zh": "在旅游中心问清工坊信息，再步行进入镇中心。"
     }
   },
   {
@@ -2206,6 +2499,16 @@
         "question": "到公园后先做什么？",
         "answer": "开到塞罗韦尔德公园入口，从有标识的短环线走起。"
       }
+    },
+    "observation": {
+      "es": "El bosque nuboso y las aberturas de los miradores ofrecen dos escalas. Compara la vegetación cercana con el perfil de Izalco cuando se despejen las nubes.",
+      "en": "The cloud forest and the lookouts offer two scales. Compare the vegetation close by with the silhouette of Izalco when the cloud lifts.",
+      "zh": "云雾林与观景台提供远近两种视角。云层散开时，比较近处植被与伊萨尔科火山的剪影。"
+    },
+    "walk": {
+      "es": "Sigue primero el recorrido señalizado del parque y separa cualquier ascenso a otro volcán.",
+      "en": "Follow the park’s marked route first and plan any climb of another volcano separately.",
+      "zh": "先走本公园标记的路线，前往其他火山的登山行程另作安排。"
     }
   },
   {
@@ -2281,6 +2584,16 @@
         "question": "第一站适合停在哪里？",
         "answer": "到登山集合点后，按向导的出发时间和路线指引上山。"
       }
+    },
+    "observation": {
+      "es": "El ascenso cambia del bosque a un tramo expuesto. Al llegar al mirador autorizado, observa la pared del cráter y el nivel del agua desde la zona marcada.",
+      "en": "The ascent leaves the forest for an exposed stretch. At the designated viewpoint, observe the crater wall and lake level from the marked area.",
+      "zh": "上山途中会从林地进入开阔路段。抵达指定观景台后，在标记区域内观察火山口内壁与湖面位置。"
+    },
+    "walk": {
+      "es": "Preséntate en el punto de salida autorizado y sigue las indicaciones del personal en los cruces del sendero.",
+      "en": "Start at the authorized departure point and follow staff directions at trail junctions.",
+      "zh": "从指定集合点出发，在步道岔口按工作人员指引前进。"
     }
   },
   {
@@ -2356,7 +2669,23 @@
         "question": "第一站适合停在哪里？",
         "answer": "从埃尔孔戈下坡前，先选定要去的观景台或湖滨入口。"
       }
-    }
+    },
+    "observation": {
+      "es": "La vista alta permite leer el contorno de la caldera y distinguir los sectores donde la ribera es más abrupta. Decide después qué acceso a la orilla te conviene.",
+      "en": "A high lookout reveals the caldera’s outline and the steeper sections of shoreline. Choose your shore access after looking over the lake.",
+      "zh": "高处能看出破火山口的轮廓，以及哪些岸段更陡。先看清整体地势，再选下到湖边的入口。"
+    },
+    "walk": {
+      "es": "Usa un mirador como primera parada y navega después al acceso de ribera que hayas elegido.",
+      "en": "Make a lookout your first stop, then navigate to your chosen shoreline access point.",
+      "zh": "第一站选观景台，再导航去选好的湖岸入口。"
+    },
+    "management": {
+      "es": "El Ministerio de Medio Ambiente y Recursos Naturales vigila la calidad del agua del lago. El acceso a la ribera se organiza según el punto de entrada elegido.",
+      "en": "The Ministry of Environment and Natural Resources monitors lake water quality. Shore access depends on the entry point you choose.",
+      "zh": "萨尔瓦多环境与自然资源部负责监测湖水水质。湖岸的进出安排视所选入口而定。"
+    },
+    "managementSource": "https://www.ambiente.gob.sv/refuerzan-vigilancia-en-el-lago-de-coatepeque-para-proteger-la-calidad-del-agua-ante-aumento-de-visitantes/"
   },
   {
     "slug": "parque-arqueologico-el-tazumal",
@@ -2443,6 +2772,16 @@
         "question": "到了以后先看哪里？",
         "answer": "从查尔丘阿帕的塔苏马尔售票入口入内，沿遗迹四周步道参观。"
       }
+    },
+    "observation": {
+      "es": "Los niveles superpuestos del edificio principal muestran ampliaciones sucesivas. Al rodear la estructura por los caminos abiertos, compara la masa de la base con el perfil superior.",
+      "en": "The main structure’s overlapping levels show successive expansions. Walk the open paths around it and compare the mass of its base with the upper profile.",
+      "zh": "主建筑叠置的台层体现了多次扩建。沿开放步道绕行，比较底部台基的体量与上部轮廓。"
+    },
+    "walk": {
+      "es": "Recorre el perímetro permitido antes de pasar a la colección del museo.",
+      "en": "Walk the permitted perimeter before moving on to the museum collection.",
+      "zh": "先沿开放范围绕看遗址，再去博物馆看藏品。"
     }
   },
   {
@@ -2530,6 +2869,16 @@
         "question": "到了以后先看哪里？",
         "answer": "到卡萨布兰卡售票处入园，先看遗址整体介绍。"
       }
+    },
+    "observation": {
+      "es": "La ventana arqueológica y los montículos cuentan partes distintas de la historia. Observa primero los estratos de la excavación y luego vuelve a situarlos en el terreno del parque.",
+      "en": "The excavation window and the mounds tell different parts of the story. Look at the layers in the excavation first, then relate them to the park’s terrain.",
+      "zh": "考古剖面与土丘讲述了遗址历史的不同侧面。先辨认发掘面上的地层，再回到地面观察它们与园区地形的关系。"
+    },
+    "walk": {
+      "es": "Une en la misma visita el museo, la ventana arqueológica y los montículos abiertos al recorrido.",
+      "en": "Combine the museum, excavation window, and mounds open to visitors in one visit.",
+      "zh": "把博物馆、考古剖面和开放参观的土丘排在同一段行程。"
     }
   },
   {
@@ -2620,6 +2969,16 @@
         "question": "到公园后先做什么？",
         "answer": "从伊萨尔科的阿特科索尔入口入园，先找当天开放的泳池。"
       }
+    },
+    "observation": {
+      "es": "El recorrido alterna áreas de baño con espacios bajo los árboles. Haz primero una vuelta por los caminos secos para elegir el acceso al agua que mejor se adapte a tu grupo.",
+      "en": "The layout alternates swimming areas with spaces under trees. Walk the dry paths first to choose the pool access that suits your group.",
+      "zh": "园内的戏水区和树荫空间相间。先沿干燥步道走一圈，再选适合同行者的入池位置。"
+    },
+    "walk": {
+      "es": "Localiza un área seca de encuentro y enlaza desde allí las piscinas que estén abiertas.",
+      "en": "Find a dry meeting spot and use it as your base for the pools that are open.",
+      "zh": "先在干燥地段选集合点，再从那里去当天开放的泳池。"
     }
   },
   {
@@ -2696,7 +3055,18 @@
         "question": "步行游览从哪里出发？",
         "answer": "从自由公园出发，步行往返于几座主要建筑的正门。"
       }
-    }
+    },
+    "observation": {
+      "es": "En el Parque Libertad, la catedral y el teatro muestran lenguajes arquitectónicos distintos. Cambia de esquina para comparar qué edificio domina cada vista de la plaza.",
+      "en": "At Parque Libertad, the cathedral and theater speak different architectural languages. Change corners to compare which building dominates each view of the square.",
+      "zh": "自由公园两侧的大教堂与剧院呈现不同的建筑风格。换个街角站位，比较每个视角下哪座建筑最突出。"
+    },
+    "walk": {
+      "es": "Haz un circuito alrededor del Parque Libertad y deja para después cada interior que esté abierto.",
+      "en": "Walk a loop around Parque Libertad and save time afterward for any interiors that are open.",
+      "zh": "先绕自由公园走一圈，再按开放情况走进各建筑参观。"
+    },
+    "mapQuery": "Parque Libertad, Centro Histórico de Santa Ana, Santa Ana, El Salvador"
   },
   {
     "slug": "parque-recreativo-sihuatehuacan",
@@ -2788,6 +3158,16 @@
         "question": "到公园后先做什么？",
         "answer": "找到公园入口后先看园区导览，再往泳池走。"
       }
+    },
+    "observation": {
+      "es": "El recinto permite pasar de las piscinas a zonas de descanso en un recorrido corto. Reconoce primero el camino seco que conecta ambas antes de repartir el tiempo de visita.",
+      "en": "A short walk links the pools and rest areas. Locate the dry route between them before dividing your visit time.",
+      "zh": "泳池与休息区相距不远。先找出两处之间的干燥步道，再安排戏水和休息的时间。"
+    },
+    "walk": {
+      "es": "Recorre el borde seco entre la zona de piscinas y las áreas donde puedas descansar.",
+      "en": "Walk the dry route between the pools and the areas where you can rest.",
+      "zh": "沿干燥通道往返泳池区与休息区。"
     }
   },
   {
@@ -2827,9 +3207,9 @@
       "zh": "想再去一处景点，可接着去洛斯普拉内斯德伦德罗斯观景台。"
     },
     "background": {
-      "es": "La fachada blanca de la iglesia colonial marca el centro de Panchimalco.",
-      "en": "The white façade of this colonial church marks the center of Panchimalco.",
-      "zh": "白色立面的殖民时期教堂是潘奇马尔科镇中心的地标。"
+      "es": "El templo colonial fue declarado Monumento Nacional en 1975. Si el interior está abierto, mira cómo el arco de piedra enmarca el retablo tallado del altar.",
+      "en": "The colonial church was declared a National Monument in 1975. If the interior is open, notice how the stone arch frames the carved altarpiece.",
+      "zh": "这座殖民时期教堂在 1975 年被列为国家纪念建筑。若室内开放，可看祭坛上的雕刻屏饰如何被石拱框住。"
     },
     "photoTip": {
       "es": "Mira la fachada desde la plaza y entra solo cuando el templo esté abierto a las visitas.",
@@ -2868,7 +3248,35 @@
         "question": "在哪里能看到教堂正面？",
         "answer": "从洛斯普拉内斯德伦德罗斯下到潘奇马尔科镇中心，从教堂前院看起。"
       }
-    }
+    },
+    "observation": {
+      "es": "La fachada clara sobresale sobre el caserío de Panchimalco. Desde la plaza, alinea la entrada con el eje central y luego acércate para mirar el relieve de sus elementos decorativos.",
+      "en": "The pale façade stands out above Panchimalco’s houses. From the square, line up with the central entrance, then move closer to study the relief of the decorative elements.",
+      "zh": "浅色立面在潘奇马尔科的房屋间显得醒目。先从广场正对中央入口，再走近观察装饰构件的起伏。"
+    },
+    "walk": {
+      "es": "Empieza por la plaza y continúa hacia Calle Antigua para visitar las dos casas culturales.",
+      "en": "Start at the square and continue along Calle Antigua to the two cultural venues.",
+      "zh": "从教堂前的广场出发，沿安蒂瓜街继续去两处文化场馆。"
+    },
+    "managementSource": "https://www.cultura.gob.sv/parroquia-de-panchimalco-cumplira-47-anos-de-ser-monumento-nacional/",
+    "management": {
+      "es": "La parroquia Santa Cruz de Roma atiende este templo de culto activo. Su protección como Monumento Nacional consta en el registro del Ministerio de Cultura.",
+      "en": "Santa Cruz de Roma parish is responsible for this active church. The Ministry of Culture records its designation as a National Monument.",
+      "zh": "圣十字堂区负责这座仍在使用的教堂。其国家纪念建筑身份由萨尔瓦多文化部登记。"
+    },
+    "historySource": "https://www.cultura.gob.sv/parroquia-de-panchimalco-cumplira-47-anos-de-ser-monumento-nacional/",
+    "gallery": [
+      {
+        "src": "/nearby/iglesia-santa-cruz-de-roma-altar.webp",
+        "source": "https://www.airial.travel/attractions/el-salvador/panchimalco/church-of-santa-cruz-de-roma-panchimalco-fh3S0fRE",
+        "caption": {
+          "es": "Arco de piedra y retablo del altar de Santa Cruz de Roma",
+          "en": "Stone arch and altarpiece at Santa Cruz de Roma",
+          "zh": "圣十字教堂的石拱与祭坛雕刻屏饰"
+        }
+      }
+    ]
   },
   {
     "slug": "casa-taller-encuentros",
@@ -2954,7 +3362,18 @@
       "en": "The studio was founded by painter Miguel Ángel Ramírez.",
       "zh": "工坊由画家米格尔·安赫尔·拉米雷斯创办。"
     },
-    "managementSource": "https://hotelamatechan.com/casa-taller-encuentro/"
+    "managementSource": "https://hotelamatechan.com/casa-taller-encuentro/",
+    "observation": {
+      "es": "La casa conserva un carácter de taller y espacio de encuentro de barrio. La primera lectura empieza en la fachada y continúa con las obras que el anfitrión pueda mostrar ese día.",
+      "en": "The house retains the character of a working studio and neighborhood meeting place. Start with the façade, then see which works the host can show that day.",
+      "zh": "这座房子兼有工作室与街坊交流场所的特点。可以从街边立面看起，再根据当天安排参观作品。"
+    },
+    "walk": {
+      "es": "Si tienes cita, organiza primero el taller y cruza después hacia la Casa de la Cultura.",
+      "en": "If you have an appointment, visit the studio first and then cross to the House of Culture.",
+      "zh": "如已预约，先看艺术工坊，再过街去文化之家。"
+    },
+    "mapQuery": "Casa Taller Encuentros, Calle Antigua, Barrio San Esteban, Panchimalco, San Salvador, El Salvador"
   },
   {
     "slug": "casa-cultura-panchimalco",
@@ -3042,7 +3461,18 @@
       "mercado-municipal-panchimalco",
       "parque-acuatico-jorge-mejia-vides",
       "panchimalco"
-    ]
+    ],
+    "observation": {
+      "es": "En la pinacoteca Sergio Clará, compara la pintura con las fotos de la fiesta y los trajes. Ese contraste muestra cómo se documenta una tradición desde distintas disciplinas.",
+      "en": "At the Sergio Clará gallery, compare paintings with festival photographs and dress. The contrast shows how different media document a living tradition.",
+      "zh": "在塞尔希奥·克拉拉画廊，可以对照绘画、节庆照片和传统服饰，看看不同媒介如何记录同一种地方传统。"
+    },
+    "walk": {
+      "es": "Recorre las salas abiertas antes de cruzar hacia el taller, donde conviene coordinar la visita.",
+      "en": "Visit the rooms that are open before crossing to the studio, where arranging a visit is advisable.",
+      "zh": "先看文化之家开放的展室，再过街去最好提前约好的工坊。"
+    },
+    "mapQuery": "Casa de la Cultura y Convivencia de Panchimalco, Calle Antigua, Barrio San Esteban, Panchimalco, El Salvador"
   },
   {
     "slug": "parque-acuatico-jorge-mejia-vides",
@@ -3121,7 +3551,23 @@
       "casa-cultura-panchimalco",
       "parque-natural-balboa"
     ],
-    "mapQuery": "JR59+H6X Panchimalco, El Salvador"
+    "mapQuery": "JR59+H6X Panchimalco, El Salvador",
+    "observation": {
+      "es": "El agua de manantial y los relieves tallados son dos referencias del parque. Haz una vuelta por el borde seco para decidir si dedicarás la visita al baño o al descanso.",
+      "en": "The spring water and carved stonework are two of the park’s features. Walk around the dry edge before deciding whether to spend your visit swimming or resting.",
+      "zh": "泉水与石刻是园内两项值得留意的细节。先沿干燥池缘走一圈，再决定主要戏水还是休息。"
+    },
+    "walk": {
+      "es": "Haz una vuelta por los caminos secos del recinto antes de dedicar el resto de la visita a las piscinas.",
+      "en": "Walk the dry paths around the grounds before spending the rest of the visit at the pools.",
+      "zh": "先沿园区干燥步道走一圈，再把余下时间留给泳池。"
+    },
+    "managementSource": "https://repositorio.ues.edu.sv/server/api/core/bitstreams/3c3230c9-6bde-49cf-aae7-5a0d3a87f27c/content#page=140",
+    "management": {
+      "es": "La ficha de la Universidad de El Salvador clasifica el recinto como privado. La información de acceso y piscinas se consulta en la entrada.",
+      "en": "The University of El Salvador inventory lists the venue as private. Ask at the entrance about admission and pool access.",
+      "zh": "萨尔瓦多大学的旅游资源调查将这里列为私人场所。入场与泳池开放安排可在入口询问。"
+    }
   },
   {
     "slug": "mercado-municipal-panchimalco",
@@ -3203,6 +3649,22 @@
       "casa-taller-encuentros",
       "parque-acuatico-jorge-mejia-vides",
       "panchimalco"
-    ]
+    ],
+    "observation": {
+      "es": "El mercado reúne comercio cubierto en el casco urbano. Fíjate en cómo el movimiento entre los puestos se prolonga hacia las calles, dejando los pasillos libres para los compradores.",
+      "en": "The market gathers covered trade in the town center. Watch how movement between stalls extends into nearby streets, and leave the aisles clear for shoppers.",
+      "zh": "市立市场集中承接镇中心的室内商贸。可观察摊位之间的人流怎样延续到周边街巷，并给购物者留出通道。"
+    },
+    "walk": {
+      "es": "Haz una vuelta corta por los puestos y retoma las calles del casco hacia Santa Cruz de Roma.",
+      "en": "Make a short loop past the stalls, then return to the town streets toward Santa Cruz de Roma.",
+      "zh": "短走一圈看摊位，再回到老城街上，往圣十字教堂方向走。"
+    },
+    "managementSource": "https://www.diariooficial.gob.sv/seleccion/28057#page=68",
+    "management": {
+      "es": "El funcionamiento del mercado se regula mediante la ordenanza municipal de Panchimalco. La venta corresponde a cada puesto.",
+      "en": "The market operates under Panchimalco’s municipal ordinance. Individual vendors handle their own sales.",
+      "zh": "市场运营受潘奇马尔科市立市场条例规范，各摊位自行经营。"
+    }
   }
 ]
