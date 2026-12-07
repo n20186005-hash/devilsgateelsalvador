@@ -1,4 +1,17 @@
 {
+  "accessibility": {
+    "language": "切换语言",
+    "theme": "切换主题",
+    "heroPhoto": "萨尔瓦多潘奇马尔科魔鬼之门实景",
+    "mapTitle": "Google 地图：萨尔瓦多潘奇马尔科魔鬼之门",
+    "location": "位置导航",
+    "closePhoto": "关闭照片浏览器",
+    "previousPhoto": "上一张照片",
+    "nextPhoto": "下一张照片",
+    "photoEntity": "萨尔瓦多潘奇马尔科魔鬼之门",
+    "photoNumber": "{place}，照片 {number}",
+    "toggleCookie": "切换{label}"
+  },
   "meta": {
     "title": "Devil's Gate（Puerta del Diablo）· 潘奇马尔科, 萨尔瓦多 - 旅游指南",
     "description": "探索萨尔瓦多潘奇马尔科（Panchimalco）的 Devil's Gate（魔鬼门 / Puerta del Diablo）旅游指南。查看位置地图、开放时间、周边地标（圣维森特火山、伊洛潘戈湖）与旅行贴士。"

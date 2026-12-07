@@ -1,4 +1,17 @@
 {
+  "accessibility": {
+    "language": "Switch language",
+    "theme": "Toggle theme",
+    "heroPhoto": "Devil’s Gate in Panchimalco, El Salvador",
+    "mapTitle": "Google Maps: Devil’s Gate, Panchimalco, El Salvador",
+    "location": "Location breadcrumb",
+    "closePhoto": "Close photo viewer",
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "photoEntity": "Devil’s Gate, Panchimalco, El Salvador",
+    "photoNumber": "{place}, photo {number}",
+    "toggleCookie": "Toggle {label}"
+  },
   "meta": {
     "title": "Devil's Gate (Puerta del Diablo) · Panchimalco, El Salvador - Visitor Guide",
     "description": "Discover Devil's Gate (Puerta del Diablo), the iconic landmark and park in Panchimalco, San Salvador Department, El Salvador. View location map, opening details, nearby landmarks (San Vicente Volcano, Lake Ilopango) and travel tips."

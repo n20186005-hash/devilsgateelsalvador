@@ -2,6 +2,7 @@ import { useTranslations } from 'next-intl';
 
 export default function Hero() {
   const t = useTranslations('hero');
+  const a11y = useTranslations('accessibility');
   const mapsUrl = "https://maps.app.goo.gl/piTumZua8o8Wvam17";
 
   return (
@@ -10,7 +11,7 @@ export default function Hero() {
       <div className="absolute inset-0">
         <img
           src="/gallery/devils-gate-view-1.jpg"
-          alt="Devil's Gate (Puerta del Diablo) - Main view in Panchimalco, El Salvador"
+          alt={a11y('heroPhoto')}
           loading="eager"
           className="w-full h-full object-cover"
         />

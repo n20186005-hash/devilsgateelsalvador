@@ -13,7 +13,7 @@ export function generateStaticParams() {
 const localeMap: Record<string, string> = {
   'zh': 'zh_CN',
   'en': 'en_US',
-  'es': 'es_MX',
+  'es': 'es_SV',
 };
 
 const langMap: Record<string, string> = {
