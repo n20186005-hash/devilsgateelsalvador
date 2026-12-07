@@ -73,7 +73,14 @@
       "en": "Walk the church block first and keep the steepest side streets for the return if your group wants a longer circuit.",
       "es": "Rodea primero la iglesia y reserva las calles más empinadas para el regreso si el grupo quiere alargar el paseo.",
       "zh": "先绕教堂街区走一圈。同行人还想多走时，再从坡度较大的支路折返。"
-    }
+    },
+    "relatedSlugs": [
+      "mercado-municipal-panchimalco",
+      "casa-cultura-panchimalco",
+      "parque-acuatico-jorge-mejia-vides",
+      "iglesia-santa-cruz-de-roma",
+      "casa-taller-encuentros"
+    ]
   },
   {
     "slug": "parque-natural-balboa",
@@ -159,7 +166,14 @@
       "en": "For a family visit, choose the maze or playground before the picnic stop so you do not have to cross the park twice.",
       "es": "Si vas en familia, elige el laberinto o la zona de juegos antes de comer para evitar cruzar el parque dos veces.",
       "zh": "带孩子可先在迷宫和游乐场里选一站，再去野餐，省去两次穿越公园。"
-    }
+    },
+    "relatedSlugs": [
+      "parque-acuatico-jorge-mejia-vides",
+      "panchimalco",
+      "mirador-los-planes-de-renderos",
+      "casa-cultura-panchimalco",
+      "iglesia-santa-cruz-de-roma"
+    ]
   },
   {
     "slug": "catedral-metropolitana",

@@ -9,8 +9,9 @@ export type Place = {
   localName: string;
   name: Localized;
   area: string;
+  mapQuery?: string;
   group: 'panchimalco' | 'historic' | 'metro' | 'daytrip';
-  kind: 'park' | 'square' | 'church' | 'museum' | 'outdoor' | 'town' | 'culture';
+  kind: 'park' | 'square' | 'church' | 'museum' | 'outdoor' | 'town' | 'culture' | 'market';
   source: string;
   photo?: string;
   photoSource?: string;
@@ -34,7 +35,8 @@ export type Place = {
 export const places: Place[] = [...placesData, ...expansion] as Place[];
 
 export function mapUrl(place: Place) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.localName + ', ' + place.area + ', El Salvador')}`;
+  const query = place.mapQuery ?? `${place.localName}, ${place.area}, El Salvador`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 }
 
 export function nearbyMetadata(locale: SiteLocale, path: string, title: string, description: string, photo?: string): Metadata {

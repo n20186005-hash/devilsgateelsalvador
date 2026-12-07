@@ -1,9 +1,21 @@
 import { useTranslations, useMessages, useLocale } from 'next-intl';
+import { places } from '@/lib/nearby';
+import { labels } from '@/lib/nearby-labels';
+import type { SiteLocale } from '@/lib/site';
 
+const routeSlugs = [
+  'parque-natural-balboa',
+  'iglesia-santa-cruz-de-roma',
+  'mercado-municipal-panchimalco',
+  'casa-cultura-panchimalco',
+  'casa-taller-encuentros',
+  'parque-acuatico-jorge-mejia-vides',
+];
+const localStops = routeSlugs.flatMap(slug => places.filter(place => place.slug === slug));
 const landmarkSlugs = ['volcan-de-san-vicente-chinchontepec', 'lago-de-ilopango'];
 
 export default function NearbySection() {
-  const locale = useLocale();
+  const locale = useLocale() as SiteLocale;
   const t = useTranslations('nearby');
   const messages = useMessages() as any;
   const items = (messages?.nearby?.items || []) as Array<{
@@ -57,6 +69,20 @@ export default function NearbySection() {
               </p>
             </div>
           ))}
+        </div>
+        <div className="mt-8">
+          <h3 className="font-display text-lg font-semibold" style={{ color: 'var(--text-primary)' }}>
+            {labels[locale].localRoute}
+          </h3>
+          <ul className="mt-3 grid grid-cols-1 gap-x-6 gap-y-2 sm:grid-cols-2">
+            {localStops.map(place => (
+              <li key={place.slug}>
+                <a className="underline underline-offset-4" href={`/${locale}/nearby/${place.slug}`}>
+                  {place.name[locale]}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
         <a href={`/${locale}/nearby`} className="inline-block mt-6 font-semibold underline underline-offset-4" style={{ color: 'var(--accent)' }}>
           {t('directory')}

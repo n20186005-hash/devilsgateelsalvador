@@ -56,10 +56,13 @@
       "zh": "先看山景，再找一家店吃萨尔瓦多夹馅玉米饼。"
     },
     "relatedSlugs": [
+      "parque-natural-balboa",
       "panchimalco",
+      "casa-cultura-panchimalco",
+      "mercado-municipal-panchimalco",
+      "parque-acuatico-jorge-mejia-vides",
       "iglesia-santa-cruz-de-roma",
-      "casa-taller-encuentros",
-      "parque-natural-balboa"
+      "casa-taller-encuentros"
     ],
     "management": {
       "es": "La Alcaldía de San Salvador Sur está a cargo de la remodelación del mirador.",
@@ -2844,9 +2847,12 @@
       "zh": "先在广场看正面，教堂对外开放时再入内。"
     },
     "relatedSlugs": [
-      "mirador-los-planes-de-renderos",
-      "panchimalco",
+      "casa-cultura-panchimalco",
+      "mercado-municipal-panchimalco",
       "casa-taller-encuentros",
+      "parque-acuatico-jorge-mejia-vides",
+      "panchimalco",
+      "mirador-los-planes-de-renderos",
       "parque-natural-balboa"
     ],
     "visitFaq": {
@@ -2921,9 +2927,12 @@
       "zh": "先看房屋正面，再询问当天可参观的作品和空间。"
     },
     "relatedSlugs": [
-      "mirador-los-planes-de-renderos",
-      "panchimalco",
+      "casa-cultura-panchimalco",
       "iglesia-santa-cruz-de-roma",
+      "mercado-municipal-panchimalco",
+      "panchimalco",
+      "parque-acuatico-jorge-mejia-vides",
+      "mirador-los-planes-de-renderos",
       "parque-natural-balboa"
     ],
     "visitFaq": {
@@ -2946,5 +2955,254 @@
       "zh": "工坊由画家米格尔·安赫尔·拉米雷斯创办。"
     },
     "managementSource": "https://hotelamatechan.com/casa-taller-encuentro/"
+  },
+  {
+    "slug": "casa-cultura-panchimalco",
+    "localName": "Casa de la Cultura y Convivencia de Panchimalco",
+    "name": {
+      "es": "Casa de la Cultura y Convivencia de Panchimalco",
+      "en": "Panchimalco House of Culture",
+      "zh": "潘奇马尔科文化之家"
+    },
+    "kind": "culture",
+    "minutes": "30–45",
+    "source": "https://siempretur.com/directorio/casa-de-la-cultura-y-convivencia-de-panchimalco",
+    "photoSource": "https://siempretur.com/media/com_jbusinessdirectory/pictures/companies/180/casa.png",
+    "description": {
+      "es": "Una parada para conocer la pintura, la indumentaria y las fiestas de Panchimalco.",
+      "en": "An indoor stop for Panchimalco’s painting, traditional dress, and festivals.",
+      "zh": "在这里可以了解潘奇马尔科的绘画、传统服饰和节庆。"
+    },
+    "arrival": {
+      "es": "Desde Santa Cruz de Roma, camina hacia la Calle Antigua en el barrio San Esteban. La casa está frente a Casa Taller Encuentros.",
+      "en": "From Santa Cruz de Roma, walk toward Calle Antigua in Barrio San Esteban. The venue is across from Casa Taller Encuentros.",
+      "zh": "从圣十字教堂走到圣埃斯特万街区的安蒂瓜街，场馆就在相遇之家艺术工坊对面。"
+    },
+    "entrance": {
+      "es": "Calle Antigua, barrio San Esteban, frente a Casa Taller Encuentros.",
+      "en": "Calle Antigua, Barrio San Esteban, across from Casa Taller Encuentros.",
+      "zh": "圣埃斯特万街区安蒂瓜街，相遇之家艺术工坊对面。"
+    },
+    "highlight": {
+      "es": "Empieza por la pinacoteca Sergio Clará y busca las prendas tradicionales y las fotografías de la Feria de las Flores y las Palmas.",
+      "en": "Start at the Sergio Clará gallery, then look for traditional dress and photographs of the Flowers and Palms fair.",
+      "zh": "先看塞尔希奥·克拉拉画廊，再找传统服饰与鲜花棕榈节的照片。"
+    },
+    "background": {
+      "es": "Las exposiciones reúnen pintura, memoria local y oficios. La programación cultural ha incluido música, danza y telar de cintura.",
+      "en": "The displays bring together painting, local history, and crafts. Cultural programming has included music, dance, and backstrap weaving.",
+      "zh": "展览涵盖绘画、地方历史与手工艺。文化活动曾包括音乐、舞蹈和腰机织布。"
+    },
+    "visitTip": {
+      "es": "Si vas por un taller, consulta el programa de la casa antes de organizar tu recorrido.",
+      "en": "If you are going for a workshop, check the venue’s schedule before planning your walk.",
+      "zh": "如果专程参加工坊活动，先查看场馆安排再规划步行路线。"
+    },
+    "photoTip": {
+      "es": "Desde la acera toma la fachada y un tramo de Calle Antigua para mostrar su relación con el barrio.",
+      "en": "From the sidewalk, frame the façade and a stretch of Calle Antigua to show its place in the neighborhood.",
+      "zh": "站在人行道上，把建筑正面和一段安蒂瓜街一起拍进去。"
+    },
+    "nextStop": {
+      "es": "Cruza hacia Casa Taller Encuentros si has coordinado una visita, o vuelve a la plaza de Santa Cruz.",
+      "en": "Cross to Casa Taller Encuentros if you have arranged a visit, or return to the Santa Cruz square.",
+      "zh": "如已约好参观，过街去相遇之家艺术工坊，也可返回圣十字教堂前的广场。"
+    },
+    "fees": {
+      "es": "La ficha turística indica entrada gratuita. Consulta las condiciones de cada taller.",
+      "en": "The visitor listing gives free entry. Check the conditions for individual workshops.",
+      "zh": "旅游目录注明免费入馆，工坊活动按各活动安排。"
+    },
+    "management": {
+      "es": "Casa de la Cultura de Panchimalco, incluida en la programación del Ministerio de Cultura.",
+      "en": "Panchimalco House of Culture, listed in the Ministry of Culture’s programming.",
+      "zh": "潘奇马尔科文化之家列入萨尔瓦多文化部的活动安排。"
+    },
+    "managementSource": "https://www.cultura.gob.sv/casas-de-la-cultura-impartiran-talleres-artisticos-y-culturales-a-nivel-nacional/",
+    "visitFaq": {
+      "es": {
+        "question": "¿Es el mismo recinto que Casa Taller Encuentros?",
+        "answer": "Son dos recintos enfrentados sobre Calle Antigua. En la Casa de la Cultura busca la pinacoteca Sergio Clará."
+      },
+      "en": {
+        "question": "Is it the same venue as Casa Taller Encuentros?",
+        "answer": "They occupy separate venues across Calle Antigua. Look for the Sergio Clará gallery at the House of Culture."
+      },
+      "zh": {
+        "question": "这里和相遇之家艺术工坊是同一处吗？",
+        "answer": "两处场馆在安蒂瓜街上隔街相望。参观塞尔希奥·克拉拉画廊请进文化之家。"
+      }
+    },
+    "photo": "/nearby/casa-cultura-panchimalco.webp",
+    "area": "Panchimalco, San Salvador",
+    "group": "panchimalco",
+    "relatedSlugs": [
+      "casa-taller-encuentros",
+      "iglesia-santa-cruz-de-roma",
+      "mercado-municipal-panchimalco",
+      "parque-acuatico-jorge-mejia-vides",
+      "panchimalco"
+    ]
+  },
+  {
+    "slug": "parque-acuatico-jorge-mejia-vides",
+    "localName": "Parque Acuático J. Mejía Vides",
+    "name": {
+      "es": "Parque Acuático J. Mejía Vides",
+      "en": "J. Mejía Vides Water Park",
+      "zh": "梅希亚·维德斯水上公园"
+    },
+    "kind": "park",
+    "minutes": "60–120",
+    "source": "https://siempretur.com/directorio/parque-acuatico-j-mejia-vides",
+    "practicalSource": "https://repositorio.ues.edu.sv/server/api/core/bitstreams/3c3230c9-6bde-49cf-aae7-5a0d3a87f27c/content#page=140",
+    "photoSource": "https://siempretur.com/media/com_jbusinessdirectory/pictures/companies/186/as.png",
+    "description": {
+      "es": "Piscinas de manantial y un espacio verde para una pausa en el casco urbano de Panchimalco.",
+      "en": "Spring-fed pools and green space for a break in the town of Panchimalco.",
+      "zh": "潘奇马尔科镇区的泉水泳池和绿地，适合在老城行程中安排一段休息时间。"
+    },
+    "arrival": {
+      "es": "En el casco urbano busca el código JR59+H6X en Panchimalco o el nombre completo del parque.",
+      "en": "In town, search for plus code JR59+H6X in Panchimalco or the park’s full name.",
+      "zh": "到镇区后，可用潘奇马尔科的 Plus Code JR59+H6X 或公园全名导航。"
+    },
+    "entrance": {
+      "es": "JR59+H6X, casco urbano de Panchimalco.",
+      "en": "JR59+H6X, Panchimalco town center.",
+      "zh": "潘奇马尔科镇区，JR59+H6X。"
+    },
+    "highlight": {
+      "es": "Recorre primero el recinto para elegir un punto de descanso cerca de las piscinas antes de instalarte.",
+      "en": "Walk through the grounds first and pick a resting spot near the pools before settling in.",
+      "zh": "先在园区走一圈，选一处池边休息点再安顿。"
+    },
+    "background": {
+      "es": "La ficha local describe piscinas alimentadas por manantiales y relieves tallados en piedra dentro del recinto.",
+      "en": "The local directory describes spring-fed pools and carved stone details on the grounds.",
+      "zh": "当地旅游目录介绍了泉水泳池，以及园内的石雕细节。"
+    },
+    "visitTip": {
+      "es": "Lleva una muda y consulta al llegar qué piscinas están en servicio ese día.",
+      "en": "Bring a change of clothes and ask which pools are in use when you arrive.",
+      "zh": "带一套替换衣物，到场先问当天开放哪些泳池。"
+    },
+    "photoTip": {
+      "es": "Desde el borde seco, encuadra el agua y la vegetación del recinto.",
+      "en": "From a dry poolside spot, frame the water and the greenery around it.",
+      "zh": "在干燥的池边取景，把池水和周围的绿植一起拍进去。"
+    },
+    "nextStop": {
+      "es": "Vuelve al casco de Panchimalco para el mercado o la iglesia de Santa Cruz de Roma.",
+      "en": "Return to the center of Panchimalco for the market or Santa Cruz de Roma church.",
+      "zh": "可回镇中心走访市场或圣十字教堂。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Conviene llevar ropa de baño?",
+        "answer": "Sí, si quieres usar las piscinas abiertas. Lleva también toalla y una bolsa para la ropa mojada."
+      },
+      "en": {
+        "question": "Should I bring swimwear?",
+        "answer": "Yes, if you plan to use the open pools. Pack a towel and a bag for wet clothes."
+      },
+      "zh": {
+        "question": "需要带泳衣吗？",
+        "answer": "如果计划下水，请带泳衣、毛巾及收纳湿衣物的袋子。"
+      }
+    },
+    "photo": "/nearby/parque-acuatico-jorge-mejia-vides.webp",
+    "area": "Panchimalco, San Salvador",
+    "group": "panchimalco",
+    "relatedSlugs": [
+      "mercado-municipal-panchimalco",
+      "iglesia-santa-cruz-de-roma",
+      "panchimalco",
+      "casa-cultura-panchimalco",
+      "parque-natural-balboa"
+    ],
+    "mapQuery": "JR59+H6X Panchimalco, El Salvador"
+  },
+  {
+    "slug": "mercado-municipal-panchimalco",
+    "localName": "Mercado Municipal de Panchimalco",
+    "name": {
+      "es": "Mercado Municipal de Panchimalco",
+      "en": "Panchimalco Municipal Market",
+      "zh": "潘奇马尔科市立市场"
+    },
+    "kind": "market",
+    "minutes": "15–30",
+    "source": "https://biblioteca.utec.edu.sv/siab/virtual/tesis/83525.pdf#page=252",
+    "photoSource": "https://biblioteca.utec.edu.sv/siab/virtual/tesis/83525.pdf#page=252",
+    "description": {
+      "es": "Mercado de abastos en el centro de Panchimalco, adecuado para una parada breve entre las visitas del casco urbano.",
+      "en": "A local market in central Panchimalco for a short stop between visits around town.",
+      "zh": "潘奇马尔科镇中心的日常市场，适合在走访老城景点时停留片刻。"
+    },
+    "entrance": {
+      "es": "Mercado Municipal, casco urbano de Panchimalco.",
+      "en": "Mercado Municipal, central Panchimalco.",
+      "zh": "潘奇马尔科镇中心市立市场。"
+    },
+    "arrival": {
+      "es": "Busca el mercado municipal dentro del casco urbano y enlaza la visita a pie con las calles de la iglesia de Santa Cruz.",
+      "en": "Find the municipal market in the town center and combine it on foot with the streets around Santa Cruz church.",
+      "zh": "导航到镇中心的市立市场，可与圣十字教堂周边街道串成一段步行路线。"
+    },
+    "highlight": {
+      "es": "Haz una vuelta por los puestos abiertos y mira qué productos trae el comercio local ese día.",
+      "en": "Walk past the open stalls and see what the local vendors have brought that day.",
+      "zh": "绕开放的摊位走一圈，看看当天本地摊商卖些什么。"
+    },
+    "background": {
+      "es": "El diagnóstico urbano de la UTEC documenta el mercado del casco y el comercio que se extiende hacia las calles cercanas. La foto del interior es de archivo.",
+      "en": "UTEC’s urban study documents the town market and the trading activity on nearby streets. The interior photograph is archival.",
+      "zh": "萨尔瓦多科技大学的城镇研究记录了这座市场及周边街巷的商贸活动。页面内景照为档案照片。"
+    },
+    "visitTip": {
+      "es": "Para una compra breve, lleva billetes pequeños y conserva libres los pasillos.",
+      "en": "For a quick purchase, carry small bills and keep the aisles clear.",
+      "zh": "想随手买些东西，可以带小额纸钞，停留时给通道留出空间。"
+    },
+    "photoTip": {
+      "es": "Si quieres una foto de los puestos, pide permiso al comerciante antes de encuadrarlos.",
+      "en": "Ask vendors before taking a photo of their stalls.",
+      "zh": "想拍摊位时，先问摊主是否方便。"
+    },
+    "nextStop": {
+      "es": "Sigue hacia Santa Cruz de Roma o hacia las dos casas culturales de Calle Antigua.",
+      "en": "Continue to Santa Cruz de Roma or the two cultural venues on Calle Antigua.",
+      "zh": "接着可去圣十字教堂，或走访安蒂瓜街上的两处文化场馆。"
+    },
+    "fees": {
+      "es": "Paga directamente por las compras que hagas en los puestos.",
+      "en": "Pay individual stallholders for anything you buy.",
+      "zh": "购买商品时直接向各摊主付费。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Encaja como parada rápida?",
+        "answer": "Sí. Reserva un cuarto de hora si solo quieres hacer una vuelta y seguir hacia la iglesia."
+      },
+      "en": {
+        "question": "Does it work as a quick stop?",
+        "answer": "Yes. Set aside about 15 minutes for a quick walk-through before continuing to the church."
+      },
+      "zh": {
+        "question": "适合短暂停留吗？",
+        "answer": "适合。只想绕一圈再去教堂，可以预留约 15 分钟。"
+      }
+    },
+    "photo": "/nearby/mercado-municipal-panchimalco.webp",
+    "area": "Panchimalco, San Salvador",
+    "group": "panchimalco",
+    "relatedSlugs": [
+      "iglesia-santa-cruz-de-roma",
+      "casa-cultura-panchimalco",
+      "casa-taller-encuentros",
+      "parque-acuatico-jorge-mejia-vides",
+      "panchimalco"
+    ]
   }
 ]
