@@ -1,5 +1,6 @@
 import { SITE, SITE_LOCALES, type SiteLocale } from './site';
 import placesData from './nearby-places.json';
+import expansion from './nearby-expansion.json';
 import type { Metadata } from 'next';
 
 type Localized = Record<SiteLocale, string>;
@@ -8,11 +9,16 @@ export type Place = {
   localName: string;
   name: Localized;
   area: string;
+  mapQuery?: string;
   group: 'panchimalco' | 'historic' | 'metro' | 'daytrip';
-  kind: 'park' | 'square' | 'church' | 'museum' | 'outdoor' | 'town' | 'culture';
+  kind: 'park' | 'square' | 'church' | 'museum' | 'outdoor' | 'town' | 'culture' | 'market';
   source: string;
   photo?: string;
   photoSource?: string;
+  gallery?: { src: string; source: string; caption: Localized }[];
+  observation?: Localized;
+  walk?: Localized;
+  historySource?: string;
   description: Localized;
   arrival: Localized;
   highlight: Localized;
@@ -24,21 +30,25 @@ export type Place = {
   entrance: Localized;
   minutes: string;
   visitTip: Localized;
+  visitDetail?: Localized;
   practicalSource?: string;
-  management: Localized;
-  managementSource: string;
+  management?: Localized;
+  managementSource?: string;
+  relatedSlugs?: string[];
+  extraFaq?: Record<SiteLocale, { question: string; answer: string }[]>;
   visitFaq: Record<SiteLocale, { question: string; answer: string }>;
 };
-export const places: Place[] = placesData as Place[];
+export const places: Place[] = [...placesData, ...expansion] as Place[];
 
 export function mapUrl(place: Place) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.localName + ', ' + place.area + ', El Salvador')}`;
+  const query = place.mapQuery ?? `${place.localName}, ${place.area}, El Salvador`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 }
 
 export function nearbyMetadata(locale: SiteLocale, path: string, title: string, description: string, photo?: string): Metadata {
   const url = `${SITE.url}/${locale}${path}`;
   return {
-    title: `${title} | Devil’s Gate`,
+    title: `${title} | ${{ en: 'Devil’s Gate', es: 'Puerta del Diablo', zh: '魔鬼之门' }[locale]}`,
     description,
     alternates: {
       canonical: url,

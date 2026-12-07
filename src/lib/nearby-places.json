@@ -73,6 +73,47 @@
       "en": "Walk the church block first and keep the steepest side streets for the return if your group wants a longer circuit.",
       "es": "Rodea primero la iglesia y reserva las calles más empinadas para el regreso si el grupo quiere alargar el paseo.",
       "zh": "先绕教堂街区走一圈。同行人还想多走时，再从坡度较大的支路折返。"
+    },
+    "relatedSlugs": [
+      "casa-del-escritor-salarrue",
+      "santuario-de-fatima-planes-de-renderos",
+      "mercado-municipal-panchimalco",
+      "casa-cultura-panchimalco",
+      "parque-acuatico-jorge-mejia-vides",
+      "iglesia-santa-cruz-de-roma",
+      "casa-taller-encuentros"
+    ],
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Qué circuito corto puedo hacer en el casco?",
+          "answer": "Empieza en Santa Cruz de Roma, pasa por el mercado y continúa a Calle Antigua, donde las dos casas culturales se encuentran frente a frente."
+        },
+        {
+          "question": "¿Dónde separo el trayecto en vehículo del paseo a pie?",
+          "answer": "Usa un vehículo entre Los Planes y el casco de Panchimalco. Dentro del casco, deja el traslado junto a la plaza y enlaza desde allí las paradas a pie."
+        }
+      ],
+      "en": [
+        {
+          "question": "What short loop can I walk in the town center?",
+          "answer": "Start at Santa Cruz de Roma, pass the market, then continue to Calle Antigua, where the two cultural houses face each other."
+        },
+        {
+          "question": "Where should I switch from driving to walking?",
+          "answer": "Use a vehicle between Los Planes and central Panchimalco. In town, get out near the square and link the stops on foot."
+        }
+      ],
+      "zh": [
+        {
+          "question": "镇中心怎么走一段短路线？",
+          "answer": "从圣十字教堂起步，经市立市场走到安蒂瓜街，两处文化场馆就在马路两侧。"
+        },
+        {
+          "question": "哪一段乘车，哪一段步行？",
+          "answer": "洛斯普拉内斯与潘奇马尔科镇区之间可乘车。到了镇上，在广场附近下车，再步行串联各景点。"
+        }
+      ]
     }
   },
   {
@@ -159,6 +200,47 @@
       "en": "For a family visit, choose the maze or playground before the picnic stop so you do not have to cross the park twice.",
       "es": "Si vas en familia, elige el laberinto o la zona de juegos antes de comer para evitar cruzar el parque dos veces.",
       "zh": "带孩子可先在迷宫和游乐场里选一站，再去野餐，省去两次穿越公园。"
+    },
+    "relatedSlugs": [
+      "casa-del-escritor-salarrue",
+      "santuario-de-fatima-planes-de-renderos",
+      "parque-acuatico-jorge-mejia-vides",
+      "panchimalco",
+      "mirador-los-planes-de-renderos",
+      "casa-cultura-panchimalco",
+      "iglesia-santa-cruz-de-roma"
+    ],
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Se puede dejar el coche y continuar a pie?",
+          "answer": "Usa el estacionamiento de Balboa para recorrer el parque. Para las paradas de calle Balboa, comprueba las condiciones de la vía antes de salir a pie."
+        },
+        {
+          "question": "¿Qué conviene visitar antes del parque?",
+          "answer": "En calle Balboa, la Casa del Escritor y el santuario de Fátima quedan frente a frente. Haz ambas paradas juntas y continúa después al acceso de Balboa."
+        }
+      ],
+      "en": [
+        {
+          "question": "Can I park and continue on foot?",
+          "answer": "Use Balboa’s parking for the park visit. Check the roadside walking conditions before continuing to the Calle Balboa stops."
+        },
+        {
+          "question": "What fits before the park?",
+          "answer": "The Writer’s House and Fátima Sanctuary face each other on Calle Balboa. Pair the two stops, then continue to the park entrance."
+        }
+      ],
+      "zh": [
+        {
+          "question": "可以停车后再步行吗？",
+          "answer": "参观园区可使用巴尔博亚停车场。继续步行去公路沿线景点前，先看路边通行条件。"
+        },
+        {
+          "question": "去公园前适合加哪两站？",
+          "answer": "萨拉鲁埃故居与法蒂玛圣所在巴尔博亚公路两侧，可把这两站排在一起，再去公园入口。"
+        }
+      ]
     }
   },
   {
@@ -1383,7 +1465,32 @@
       "es": "Reserva por separado la consulta de archivos y deja tiempo para recorrer con calma las exposiciones públicas.",
       "zh": "查阅档案须单独预约，公共展览可另留时间慢慢看。"
     },
-    "practicalSource": "https://museo.com.sv/wp-content/uploads/2025/05/Boletin-Informativo-MUPI-60-abril-y-mayo-2025-Museo-de-la-Palabra-y-la-Imagen.pdf"
+    "practicalSource": "https://www.elsalvador.com/entretenimiento/arte-y-cultura/museos-el-salvador-san-marte-mupi/1239749/2025/",
+    "fees": {
+      "es": "La guía de El Diario de Hoy indica US$1 para salvadoreños.",
+      "en": "El Diario de Hoy’s visitor guide lists US$1 for Salvadorans.",
+      "zh": "《今日日报》的游客指南列出萨尔瓦多游客票价为 1 美元。"
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Dónde me deja el transporte para el museo?",
+          "answer": "Usa como destino 27.ª Avenida Norte n.º 1140, Urbanización La Esperanza. Si llegas de lunes a viernes, programa la visita para un bloque distinto del cierre de mediodía."
+        }
+      ],
+      "en": [
+        {
+          "question": "Where should I be dropped off for MUPI?",
+          "answer": "Set your destination to 27th Avenue North no. 1140, Urbanización La Esperanza. On weekdays, plan your visit outside the midday closure."
+        }
+      ],
+      "zh": [
+        {
+          "question": "乘车去 MUPI 在哪里下车？",
+          "answer": "定位北第二十七大道 1140 号拉埃斯佩兰萨住宅区。工作日去时，把午间闭馆时段避开。"
+        }
+      ]
+    }
   },
   {
     "slug": "plaza-salvador-del-mundo",

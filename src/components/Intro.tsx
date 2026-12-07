@@ -2,6 +2,7 @@ import { useTranslations, useMessages } from 'next-intl';
 
 export default function Intro() {
   const t = useTranslations('intro');
+  const a11y = useTranslations('accessibility');
   const tOff = useTranslations('officialManagement');
   const messages = useMessages() as any;
   const items: string[] = messages?.intro?.visitGuide?.items || [];
@@ -26,7 +27,7 @@ export default function Intro() {
 
         {/* 地理面包屑与归属层级 */}
         {geoPath.length > 0 && (
-          <nav aria-label="Location breadcrumb" className="mb-6">
+          <nav aria-label={a11y('location')} className="mb-6">
             <ol className="flex flex-wrap items-center gap-2 text-sm">
               {geoPath.map((item, i) => (
                 <li key={i} className="flex items-center gap-2">

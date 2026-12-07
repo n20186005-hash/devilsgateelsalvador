@@ -1,5 +1,6 @@
 import createMiddleware from 'next-intl/middleware';
 import { routing } from './i18n/routing';
+import { SITE } from './lib/site';
 import { NextRequest, NextResponse } from 'next/server';
 
 const intlMiddleware = createMiddleware(routing);
@@ -10,7 +11,7 @@ export default function middleware(request: NextRequest) {
 
   // 规范化到 www + https，避免非 www / http 重复收录（仅对生产域名生效，不干预本地开发）
   const isApex = host === 'devilsgateelsalvador.com';
-  const needsHttps = proto === 'http';
+  const needsHttps = host === SITE.domain && proto === 'http';
   if (isApex || needsHttps) {
     const targetHost = isApex ? `www.${host}` : host;
     const url = new URL(request.url);

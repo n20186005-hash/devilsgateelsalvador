@@ -1,4 +1,17 @@
 {
+  "accessibility": {
+    "language": "Cambiar idioma",
+    "theme": "Cambiar tema",
+    "heroPhoto": "Puerta del Diablo en Panchimalco, El Salvador",
+    "mapTitle": "Google Maps: Puerta del Diablo, Panchimalco, El Salvador",
+    "location": "Ruta de ubicación",
+    "closePhoto": "Cerrar visor de fotos",
+    "previousPhoto": "Foto anterior",
+    "nextPhoto": "Foto siguiente",
+    "photoEntity": "Puerta del Diablo, Panchimalco, El Salvador",
+    "photoNumber": "{place}, foto {number}",
+    "toggleCookie": "Cambiar {label}"
+  },
   "meta": {
     "title": "Puerta del Diablo (El Salvador): Horarios, Precios y Cómo Llegar",
     "description": "Visita la Puerta del Diablo en Panchimalco. Consulta horarios, precios de entrada, miradores, estacionamiento y cómo llegar desde San Salvador."

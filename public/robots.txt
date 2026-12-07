@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://devilsgateelsalvador.com/sitemap.xml
+Sitemap: https://www.devilsgateelsalvador.com/sitemap.xml

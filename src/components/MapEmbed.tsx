@@ -2,6 +2,7 @@ import { useTranslations } from 'next-intl';
 
 export default function MapEmbed() {
   const t = useTranslations('mapSection');
+  const a11y = useTranslations('accessibility');
   const mapsUrl = "https://maps.app.goo.gl/piTumZua8o8Wvam17";
 
   return (
@@ -33,7 +34,7 @@ export default function MapEmbed() {
             allowFullScreen
             loading="lazy"
             referrerPolicy="strict-origin-when-cross-origin"
-            title="Google Maps - Devil's Gate (Puerta del Diablo) in Panchimalco, El Salvador"
+            title={a11y('mapTitle')}
           />
         </div>
 
