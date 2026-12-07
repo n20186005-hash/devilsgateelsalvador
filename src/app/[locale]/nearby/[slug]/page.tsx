@@ -45,7 +45,14 @@ export default async function NearbyPlacePage({ params }: Props) {
   const fees = place.fees?.[locale] ?? (place.kind === 'square' ? t.squareFees : place.kind === 'town' ? t.townFees : t.eventLink);
   const duration = `${place.minutes}${locale === 'zh' ? '' : ' '}${t.minuteUnit}`;
   const nearby = `/${locale}/nearby`;
-  const related = places.filter(item => item.group === place.group && item.slug !== slug).slice(0, 5);
+  const groupPlaces = places.filter(item => item.group === place.group);
+  const position = groupPlaces.indexOf(place);
+  const fallbackRelated = [...groupPlaces.slice(position + 1), ...groupPlaces.slice(0, position)];
+  const related = [...new Set([
+    ...(place.relatedSlugs ?? []).flatMap(id => places.filter(item => item.slug === id)),
+    ...fallbackRelated,
+  ])].slice(0, 5);
+  const management = place.management?.[locale];
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'TouristAttraction',
@@ -83,20 +90,20 @@ export default async function NearbyPlacePage({ params }: Props) {
             <p className="mt-4">{hours}</p>
             <div className="flex flex-wrap gap-x-5 gap-y-2 mt-4">
               <a href={map} className="underline">{t.map}</a>
-              <a href="#visitor-reviews" className="underline">{t.reviews}</a>
+              <a href={map} className="underline">{t.reviews}</a>
             </div>
           </div>
         </div>
         <article className="section-padding">
           <div className="max-w-4xl mx-auto space-y-10">
             <div className="space-y-6">
+              <Section title={`${t.about}${locale === 'zh' ? '' : ' '}${name}`}>
+                <p>{management ?? place.background[locale]}</p>
+                {place.managementSource && <p><a className="underline" href={place.managementSource}>{t.operator}</a></p>}
+              </Section>
               <Section title={t.explore}><p>{description}</p></Section>
               <Section title={t.tips}><p>{place.visitTip[locale]}</p></Section>
               <Section title={t.highlights}><p>{place.highlight[locale]}</p></Section>
-              <Section title={`${t.about}${locale === 'zh' ? '' : ' '}${name}`}>
-                <p>{place.management[locale]}</p>
-                <p><a className="underline" href={place.managementSource}>{t.operator}</a></p>
-              </Section>
             </div>
             <Section title={t.basics}>
               <dl className="divide-y divide-[var(--border-color)] rounded-xl border border-[var(--border-color)] px-5">
@@ -104,6 +111,7 @@ export default async function NearbyPlacePage({ params }: Props) {
                   [t.localName, place.localName],
                   [t.type, t[place.kind]],
                   [t.location, place.entrance[locale]],
+                  ...(management ? [[t.operator, management]] : []),
                   [t.duration, duration],
                   [t.hours, hours],
                   [t.admission, fees],
@@ -115,7 +123,10 @@ export default async function NearbyPlacePage({ params }: Props) {
               </dl>
               <p><a href={place.source} className="underline">{t.source}</a></p>
             </Section>
-            <Section title={t.hours}><p>{hours}</p></Section>
+            <Section title={t.hours}>
+              <p>{hours}</p>
+              {place.practicalSource && <p><a href={place.practicalSource} className="underline">{t.source}</a></p>}
+            </Section>
             <Section title={t.admission}>
               <p>{fees}</p>
               {place.practicalSource && <p><a href={place.practicalSource} className="underline">{t.source}</a></p>}
@@ -127,7 +138,7 @@ export default async function NearbyPlacePage({ params }: Props) {
                 <figure className="mt-5">
                   {/* Site photos are served directly by the existing Cloudflare assets binding. */}
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={place.photo} alt={name} width="1200" height="750" className="w-full max-h-[30rem] rounded-xl object-contain" />
+                  <img loading="lazy" decoding="async" src={place.photo} alt={name} width="1200" height="750" className="w-full max-h-[30rem] rounded-xl object-contain" />
                   <figcaption className="text-sm mt-2">
                     {name} · {place.area}
                     {place.photoSource && <> · <a className="underline" href={place.photoSource}>{t.photoSource}</a></>}

@@ -1,0 +1,2950 @@
+[
+  {
+    "slug": "mirador-los-planes-de-renderos",
+    "localName": "Mirador de Los Planes de Renderos",
+    "name": {
+      "es": "Mirador de Los Planes de Renderos",
+      "en": "Los Planes de Renderos Lookout",
+      "zh": "洛斯普拉内斯德伦德罗斯观景台"
+    },
+    "area": "Los Planes de Renderos",
+    "group": "panchimalco",
+    "kind": "outdoor",
+    "minutes": "30–45",
+    "source": "https://elsalvador.travel/esp/planes-de-renderos/",
+    "practicalSource": "https://www.laprensagrafica.com/elsalvador/asi-luce-el-mirador-de-los-planes-de-renderos--tras-cese-de-trabajos-de-readecuacion-fotos-20260123-0121.html",
+    "photo": "/nearby/mirador-los-planes-de-renderos.webp",
+    "photoSource": "https://cdn-pro.eldiariodehoy.com/wp-content/uploads/2026/01/EDC-mirador-de-los-planes-de-renderos-1.jpg",
+    "description": {
+      "es": "Mira cómo el relieve de San Salvador desciende hacia el lago de Ilopango.",
+      "en": "See how the hills of San Salvador descend toward Lake Ilopango.",
+      "zh": "在平台上看圣萨尔瓦多山地向伊洛潘戈湖延伸。"
+    },
+    "arrival": {
+      "es": "Busca el mirador sobre la carretera principal y encuadra el horizonte desde la baranda.",
+      "en": "Find the lookout on the main road and frame the horizon from behind the railing.",
+      "zh": "沿主路找到观景台，在护栏内拍摄远山。"
+    },
+    "highlight": {
+      "es": "Deja la parada de pupusas para después de la panorámica.",
+      "en": "Save the pupusa stop until after you take in the view.",
+      "zh": "先看山景，再找一家店吃萨尔瓦多夹馅玉米饼。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Panchimalco si quieres añadir otra parada.",
+      "en": "Continue to Panchimalco if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去潘奇马尔科古镇。"
+    },
+    "background": {
+      "es": "El mirador de carretera es una parada distinta de las peñas de la Puerta del Diablo. Si la obra sigue cerrada, sigue hasta Balboa o para a comer sin entrar al recinto.",
+      "en": "The roadside lookout is a separate stop from the rock formations at Devil’s Gate. If construction still blocks access, continue to Balboa or stop for lunch without entering the site.",
+      "zh": "这座路边观景台和魔鬼之门的岩峰是两个地点。如果观景台仍因工程关闭，可继续去巴尔博亚公园，或先找一家店用餐。"
+    },
+    "photoTip": {
+      "es": "Deja la parada de pupusas para después de la panorámica.",
+      "en": "Save the pupusa stop until after you take in the view.",
+      "zh": "先看山景，再找一家店吃萨尔瓦多夹馅玉米饼。"
+    },
+    "entrance": {
+      "es": "Mirador de Los Planes de Renderos, Los Planes de Renderos",
+      "en": "Mirador de Los Planes de Renderos, Los Planes de Renderos",
+      "zh": "Mirador de Los Planes de Renderos, Los Planes de Renderos"
+    },
+    "visitTip": {
+      "es": "Deja la parada de pupusas para después de la panorámica.",
+      "en": "Save the pupusa stop until after you take in the view.",
+      "zh": "先看山景，再找一家店吃萨尔瓦多夹馅玉米饼。"
+    },
+    "relatedSlugs": [
+      "panchimalco",
+      "iglesia-santa-cruz-de-roma",
+      "casa-taller-encuentros",
+      "parque-natural-balboa"
+    ],
+    "management": {
+      "es": "La Alcaldía de San Salvador Sur está a cargo de la remodelación del mirador.",
+      "en": "The San Salvador Sur municipal government is responsible for renovating the lookout.",
+      "zh": "观景台翻新由南圣萨尔瓦多市政府负责。"
+    },
+    "managementSource": "https://www.laprensagrafica.com/elsalvador/asi-luce-el-mirador-de-los-planes-de-renderos--tras-cese-de-trabajos-de-readecuacion-fotos-20260123-0121.html",
+    "hours": {
+      "es": "Consulta la reapertura del mirador en las novedades locales antes de subir.",
+      "en": "Check the lookout’s reopening status before driving up.",
+      "zh": "上山前先看观景台的重新开放消息。"
+    },
+    "fees": {
+      "es": "El acceso depende de la reapertura del mirador.",
+      "en": "Access depends on the lookout reopening.",
+      "zh": "观景台开放后方可进入。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Dónde conviene hacer la primera parada?",
+        "answer": "Busca el mirador sobre la carretera principal y encuadra el horizonte desde la baranda."
+      },
+      "en": {
+        "question": "Where should I make the first stop?",
+        "answer": "Find the lookout on the main road and frame the horizon from behind the railing."
+      },
+      "zh": {
+        "question": "第一站适合停在哪里？",
+        "answer": "沿主路找到观景台，在护栏内拍摄远山。"
+      }
+    }
+  },
+  {
+    "slug": "museo-de-historia-militar",
+    "localName": "Museo de Historia Militar de El Salvador",
+    "name": {
+      "es": "Museo de Historia Militar de El Salvador",
+      "en": "Military History Museum of El Salvador",
+      "zh": "萨尔瓦多军事历史博物馆"
+    },
+    "area": "San Jacinto, San Salvador",
+    "group": "metro",
+    "kind": "museum",
+    "minutes": "45–75",
+    "source": "https://elsalvador.travel/esp/museo-de-historia-militar-referente-social-y-cultural-en-san-salvador/",
+    "practicalSource": "https://elsalvador.travel/esp/museo-de-historia-militar-referente-social-y-cultural-en-san-salvador/",
+    "photo": "/nearby/museo-de-historia-militar.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/museo-militar-01.jpg",
+    "description": {
+      "es": "Los patios del antiguo cuartel reúnen vehículos y piezas de historia militar.",
+      "en": "Vehicles and military artifacts fill the courtyards of the former barracks.",
+      "zh": "旧军营的院落展示军用车辆和军事史文物。"
+    },
+    "arrival": {
+      "es": "Entra por el recinto de San Jacinto y empieza por las piezas grandes del patio.",
+      "en": "Enter at the San Jacinto complex and start with the larger objects in the courtyard.",
+      "zh": "从圣哈辛托的展馆入口进入，先看庭院里的大型展品。"
+    },
+    "highlight": {
+      "es": "Lee las cartelas de las salas para situar cada pieza en su época.",
+      "en": "Read the gallery labels to place each object in its period.",
+      "zh": "进展厅后先读展牌，按年代了解展品。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Sala de Exposiciones San Jacinto si quieres añadir otra parada.",
+      "en": "Continue to San Jacinto Exhibition Hall if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去圣哈辛托展览馆。"
+    },
+    "background": {
+      "es": "Los patios del antiguo cuartel reúnen vehículos y piezas de historia militar.",
+      "en": "Vehicles and military artifacts fill the courtyards of the former barracks.",
+      "zh": "旧军营的院落展示军用车辆和军事史文物。"
+    },
+    "photoTip": {
+      "es": "Lee las cartelas de las salas para situar cada pieza en su época.",
+      "en": "Read the gallery labels to place each object in its period.",
+      "zh": "进展厅后先读展牌，按年代了解展品。"
+    },
+    "entrance": {
+      "es": "10.ª Avenida Sur y Calle Alberto Sánchez, San Jacinto",
+      "en": "10.ª Avenida Sur y Calle Alberto Sánchez, San Jacinto",
+      "zh": "10.ª Avenida Sur y Calle Alberto Sánchez, San Jacinto"
+    },
+    "visitTip": {
+      "es": "Lee las cartelas de las salas para situar cada pieza en su época.",
+      "en": "Read the gallery labels to place each object in its period.",
+      "zh": "进展厅后先读展牌，按年代了解展品。"
+    },
+    "relatedSlugs": [
+      "sala-de-exposiciones-san-jacinto",
+      "parque-saburo-hirao"
+    ],
+    "management": {
+      "es": "Fuerza Armada de El Salvador.",
+      "en": "Armed Forces of El Salvador.",
+      "zh": "萨尔瓦多武装部队。"
+    },
+    "managementSource": "https://elsalvador.travel/esp/museo-de-historia-militar-referente-social-y-cultural-en-san-salvador/",
+    "fees": {
+      "es": "Entrada gratuita.",
+      "en": "Free admission.",
+      "zh": "免费入馆。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Por dónde conviene empezar la visita?",
+        "answer": "Entra por el recinto de San Jacinto y empieza por las piezas grandes del patio."
+      },
+      "en": {
+        "question": "Where should I start my visit?",
+        "answer": "Enter at the San Jacinto complex and start with the larger objects in the courtyard."
+      },
+      "zh": {
+        "question": "进馆后先看哪里？",
+        "answer": "从圣哈辛托的展馆入口进入，先看庭院里的大型展品。"
+      }
+    }
+  },
+  {
+    "slug": "museo-jorge-magico-gonzalez",
+    "localName": "Museo Jorge “El Mágico” González",
+    "name": {
+      "es": "Museo Jorge “El Mágico” González",
+      "en": "Jorge “El Mágico” González Museum",
+      "zh": "豪尔赫·冈萨雷斯足球博物馆"
+    },
+    "area": "San Salvador",
+    "group": "metro",
+    "kind": "museum",
+    "minutes": "45–60",
+    "source": "https://elsalvador.travel/esp/explora-la-magia-del-futbol-en-el-museo-jorge-el-magico-gonzalez/",
+    "practicalSource": "https://elsalvador.travel/esp/explora-la-magia-del-futbol-en-el-museo-jorge-el-magico-gonzalez/",
+    "photo": "/nearby/museo-jorge-magico-gonzalez.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/magico-01-scaled.jpg",
+    "description": {
+      "es": "El museo cuenta la trayectoria de una figura del fútbol salvadoreño dentro del estadio que lleva su nombre.",
+      "en": "The museum follows a Salvadoran football icon inside the stadium that bears his name.",
+      "zh": "博物馆设在以冈萨雷斯命名的体育场，讲述这位萨尔瓦多球星的生涯。"
+    },
+    "arrival": {
+      "es": "Busca el acceso al museo en el Estadio Nacional Jorge “El Mágico” González.",
+      "en": "Look for the museum entrance at Estadio Nacional Jorge “El Mágico” González.",
+      "zh": "导航到冈萨雷斯国家体育场，按现场指示找博物馆入口。"
+    },
+    "highlight": {
+      "es": "Deja tiempo para leer cómo se conectan las etapas de su carrera en El Salvador y España.",
+      "en": "Allow time to follow the links between his career in El Salvador and Spain.",
+      "zh": "留时间阅读他在萨尔瓦多与西班牙踢球的经历。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Parque Cuscatlán si quieres añadir otra parada.",
+      "en": "Continue to Cuscatlán Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去库斯卡特兰公园。"
+    },
+    "background": {
+      "es": "El museo cuenta la trayectoria de una figura del fútbol salvadoreño dentro del estadio que lleva su nombre.",
+      "en": "The museum follows a Salvadoran football icon inside the stadium that bears his name.",
+      "zh": "博物馆设在以冈萨雷斯命名的体育场，讲述这位萨尔瓦多球星的生涯。"
+    },
+    "photoTip": {
+      "es": "Deja tiempo para leer cómo se conectan las etapas de su carrera en El Salvador y España.",
+      "en": "Allow time to follow the links between his career in El Salvador and Spain.",
+      "zh": "留时间阅读他在萨尔瓦多与西班牙踢球的经历。"
+    },
+    "entrance": {
+      "es": "Museo Jorge “El Mágico” González, San Salvador",
+      "en": "Museo Jorge “El Mágico” González, San Salvador",
+      "zh": "Museo Jorge “El Mágico” González, San Salvador"
+    },
+    "visitTip": {
+      "es": "Deja tiempo para leer cómo se conectan las etapas de su carrera en El Salvador y España.",
+      "en": "Allow time to follow the links between his career in El Salvador and Spain.",
+      "zh": "留时间阅读他在萨尔瓦多与西班牙踢球的经历。"
+    },
+    "relatedSlugs": [
+      "parque-cuscatlan"
+    ],
+    "management": {
+      "es": "Instituto Nacional de los Deportes de El Salvador (INDES).",
+      "en": "National Sports Institute of El Salvador (INDES).",
+      "zh": "萨尔瓦多国家体育研究所（INDES）。"
+    },
+    "managementSource": "https://indes.gob.sv/",
+    "visitFaq": {
+      "es": {
+        "question": "¿Por dónde conviene empezar la visita?",
+        "answer": "Busca el acceso al museo en el Estadio Nacional Jorge “El Mágico” González."
+      },
+      "en": {
+        "question": "Where should I start my visit?",
+        "answer": "Look for the museum entrance at Estadio Nacional Jorge “El Mágico” González."
+      },
+      "zh": {
+        "question": "进馆后先看哪里？",
+        "answer": "导航到冈萨雷斯国家体育场，按现场指示找博物馆入口。"
+      }
+    }
+  },
+  {
+    "slug": "jardin-centroamerica",
+    "localName": "Jardín Centroamérica",
+    "name": {
+      "es": "Jardín Centroamérica",
+      "en": "Centroamérica Garden",
+      "zh": "中美洲花园"
+    },
+    "area": "Centro Histórico, San Salvador",
+    "group": "historic",
+    "kind": "park",
+    "minutes": "20–30",
+    "source": "https://elsalvador.travel/esp/jardin-centroamerica-un-refugio-moderno-en-el-corazon-de-san-salvador/",
+    "practicalSource": "https://www.canal12.com.sv/noticia/abre-al-publico-el-jardin-centroamerica-con-el-nuevo-mausoleo-de-francisco-morazan/",
+    "photo": "/nearby/jardin-centroamerica.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/jardin-ca-01.jpg",
+    "description": {
+      "es": "El jardín ofrece una pausa verde durante el paseo por el centro histórico.",
+      "en": "This garden offers a green break on a walk through the historic center.",
+      "zh": "走累了，可以在历史中心的这座花园歇一歇。"
+    },
+    "arrival": {
+      "es": "Entra por el acceso señalizado y sigue los senderos entre las áreas plantadas.",
+      "en": "Use the marked entrance and follow the paths between the planted areas.",
+      "zh": "从有标识的入口进入，沿花圃之间的小路走。"
+    },
+    "highlight": {
+      "es": "Fotografía la relación entre los jardines y las fachadas urbanas.",
+      "en": "Frame the garden with the surrounding city buildings.",
+      "zh": "让园内绿植和周边城市立面一起入镜。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Biblioteca Nacional de El Salvador (BINAES) si quieres añadir otra parada.",
+      "en": "Continue to National Library of El Salvador if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去萨尔瓦多国家图书馆。"
+    },
+    "background": {
+      "es": "El jardín está junto a la Biblioteca Nacional y el Palacio Nacional. Las banderas de Centroamérica y el Caribe y el mausoleo de Francisco Morazán sirven de referencia.",
+      "en": "The garden sits next to the National Library and the National Palace. Look for the Central American and Caribbean flags and the Francisco Morazán mausoleum.",
+      "zh": "花园在国家图书馆与国家宫旁。中美洲和加勒比地区的旗帜以及弗朗西斯科·莫拉桑陵墓都可以用来辨认位置。"
+    },
+    "photoTip": {
+      "es": "Fotografía la relación entre los jardines y las fachadas urbanas.",
+      "en": "Frame the garden with the surrounding city buildings.",
+      "zh": "让园内绿植和周边城市立面一起入镜。"
+    },
+    "entrance": {
+      "es": "Jardín Centroamérica, Centro Histórico, San Salvador",
+      "en": "Jardín Centroamérica, Centro Histórico, San Salvador",
+      "zh": "Jardín Centroamérica, Centro Histórico, San Salvador"
+    },
+    "visitTip": {
+      "es": "Fotografía la relación entre los jardines y las fachadas urbanas.",
+      "en": "Frame the garden with the surrounding city buildings.",
+      "zh": "让园内绿植和周边城市立面一起入镜。"
+    },
+    "relatedSlugs": [
+      "binaes-biblioteca-nacional-de-el-salvador",
+      "palacio-nacional"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Qué hago al llegar al parque?",
+        "answer": "Entra por el acceso señalizado y sigue los senderos entre las áreas plantadas."
+      },
+      "en": {
+        "question": "What should I do when I get to the park?",
+        "answer": "Use the marked entrance and follow the paths between the planted areas."
+      },
+      "zh": {
+        "question": "到公园后先做什么？",
+        "answer": "从有标识的入口进入，沿花圃之间的小路走。"
+      }
+    }
+  },
+  {
+    "slug": "parque-de-diversiones-jardin-infantil",
+    "localName": "Parque de Diversiones Jardín Infantil",
+    "name": {
+      "es": "Parque de Diversiones Jardín Infantil",
+      "en": "Jardín Infantil Amusement Park",
+      "zh": "儿童花园游乐园"
+    },
+    "area": "San Salvador",
+    "group": "metro",
+    "kind": "park",
+    "minutes": "60–90",
+    "source": "https://elsalvador.travel/esp/sitio_turistico/parque-de-diversiones-jardin-infantil/",
+    "practicalSource": "https://elsalvador.travel/esp/sitio_turistico/parque-de-diversiones-jardin-infantil/",
+    "photo": "/nearby/parque-de-diversiones-jardin-infantil.webp",
+    "photoSource": "https://pbs.twimg.com/media/FsrmwO9WIAAFjvK.jpg",
+    "description": {
+      "es": "Las atracciones familiares permiten alternar juegos y descansos cerca del centro.",
+      "en": "Family rides make it easy to alternate play and breaks near the city center.",
+      "zh": "这座市区游乐园适合亲子游，玩过几项设施后可以在园内休息。"
+    },
+    "arrival": {
+      "es": "Empieza en la entrada del parque y revisa las restricciones de cada juego antes de hacer cola.",
+      "en": "Start at the park entrance and check each ride’s restrictions before queuing.",
+      "zh": "从公园入口进入，排队前先看各项设施的年龄或身高要求。"
+    },
+    "highlight": {
+      "es": "Elige juntos el primer juego y deja los demás para después de un descanso.",
+      "en": "Choose the first ride together and save the others for after a break.",
+      "zh": "先和孩子选一项最想玩的，剩下的休息后再去。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Parque San José si quieres añadir otra parada.",
+      "en": "Continue to San José Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去圣何塞公园。"
+    },
+    "background": {
+      "es": "Las atracciones familiares permiten alternar juegos y descansos cerca del centro.",
+      "en": "Family rides make it easy to alternate play and breaks near the city center.",
+      "zh": "这座市区游乐园适合亲子游，玩过几项设施后可以在园内休息。"
+    },
+    "photoTip": {
+      "es": "Elige juntos el primer juego y deja los demás para después de un descanso.",
+      "en": "Choose the first ride together and save the others for after a break.",
+      "zh": "先和孩子选一项最想玩的，剩下的休息后再去。"
+    },
+    "entrance": {
+      "es": "Parque de Diversiones Jardín Infantil, San Salvador",
+      "en": "Parque de Diversiones Jardín Infantil, San Salvador",
+      "zh": "Parque de Diversiones Jardín Infantil, San Salvador"
+    },
+    "visitTip": {
+      "es": "Elige juntos el primer juego y deja los demás para después de un descanso.",
+      "en": "Choose the first ride together and save the others for after a break.",
+      "zh": "先和孩子选一项最想玩的，剩下的休息后再去。"
+    },
+    "relatedSlugs": [
+      "parque-san-jose"
+    ],
+    "management": {
+      "es": "Instituto Salvadoreño de Turismo (ISTU).",
+      "en": "Salvadoran Tourism Institute (ISTU).",
+      "zh": "萨尔瓦多旅游研究所（ISTU）。"
+    },
+    "managementSource": "https://istu.gob.sv/",
+    "visitFaq": {
+      "es": {
+        "question": "¿Qué hago al llegar al parque?",
+        "answer": "Empieza en la entrada del parque y revisa las restricciones de cada juego antes de hacer cola."
+      },
+      "en": {
+        "question": "What should I do when I get to the park?",
+        "answer": "Start at the park entrance and check each ride’s restrictions before queuing."
+      },
+      "zh": {
+        "question": "到公园后先做什么？",
+        "answer": "从公园入口进入，排队前先看各项设施的年龄或身高要求。"
+      }
+    }
+  },
+  {
+    "slug": "parque-saburo-hirao",
+    "localName": "Parque Saburo Hirao",
+    "name": {
+      "es": "Parque Saburo Hirao",
+      "en": "Saburo Hirao Park",
+      "zh": "平尾三郎公园"
+    },
+    "area": "San Jacinto, San Salvador",
+    "group": "metro",
+    "kind": "park",
+    "minutes": "45–75",
+    "source": "https://elsalvador.travel/esp/sitio_turistico/parque-saburo-hirao/",
+    "practicalSource": "https://elsalvador.travel/esp/sitio_turistico/parque-saburo-hirao/",
+    "photo": "/nearby/parque-saburo-hirao.webp",
+    "photoSource": "https://www.cultura.gob.sv/wp-content/uploads/2021/02/El-Parque-Saburo-Hirao-un-lugar-para-aprender-y-divertirse.jpg",
+    "description": {
+      "es": "Los jardines de San Jacinto permiten combinar paseo y una visita al museo de historia natural.",
+      "en": "The gardens in San Jacinto pair a walk with a natural history museum visit.",
+      "zh": "圣哈辛托的这座公园适合散步，也能顺访园内的自然历史博物馆。"
+    },
+    "arrival": {
+      "es": "Entra al parque y ubica el museo antes de seguir por los caminos verdes.",
+      "en": "Enter the park and locate the museum before following the garden paths.",
+      "zh": "入园先找到博物馆位置，再沿绿地步道散步。"
+    },
+    "highlight": {
+      "es": "Reserva tiempo aparte para las salas del MUHNES.",
+      "en": "Set aside separate time for the MUHNES galleries.",
+      "zh": "想参观自然历史博物馆，可以另留一段时间看展。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Museo de Historia Militar de El Salvador si quieres añadir otra parada.",
+      "en": "Continue to Military History Museum of El Salvador if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去萨尔瓦多军事历史博物馆。"
+    },
+    "background": {
+      "es": "Los jardines de San Jacinto permiten combinar paseo y una visita al museo de historia natural.",
+      "en": "The gardens in San Jacinto pair a walk with a natural history museum visit.",
+      "zh": "圣哈辛托的这座公园适合散步，也能顺访园内的自然历史博物馆。"
+    },
+    "photoTip": {
+      "es": "Reserva tiempo aparte para las salas del MUHNES.",
+      "en": "Set aside separate time for the MUHNES galleries.",
+      "zh": "想参观自然历史博物馆，可以另留一段时间看展。"
+    },
+    "entrance": {
+      "es": "Parque Saburo Hirao, San Jacinto, San Salvador",
+      "en": "Parque Saburo Hirao, San Jacinto, San Salvador",
+      "zh": "Parque Saburo Hirao, San Jacinto, San Salvador"
+    },
+    "visitTip": {
+      "es": "Reserva tiempo aparte para las salas del MUHNES.",
+      "en": "Set aside separate time for the MUHNES galleries.",
+      "zh": "想参观自然历史博物馆，可以另留一段时间看展。"
+    },
+    "relatedSlugs": [
+      "museo-de-historia-militar",
+      "sala-de-exposiciones-san-jacinto"
+    ],
+    "management": {
+      "es": "Instituto Salvadoreño de Turismo (ISTU).",
+      "en": "Salvadoran Tourism Institute (ISTU).",
+      "zh": "萨尔瓦多旅游研究所（ISTU）。"
+    },
+    "managementSource": "https://istu.gob.sv/",
+    "visitFaq": {
+      "es": {
+        "question": "¿Qué hago al llegar al parque?",
+        "answer": "Entra al parque y ubica el museo antes de seguir por los caminos verdes."
+      },
+      "en": {
+        "question": "What should I do when I get to the park?",
+        "answer": "Enter the park and locate the museum before following the garden paths."
+      },
+      "zh": {
+        "question": "到公园后先做什么？",
+        "answer": "入园先找到博物馆位置，再沿绿地步道散步。"
+      }
+    }
+  },
+  {
+    "slug": "sala-de-exposiciones-san-jacinto",
+    "localName": "Sala de Exposiciones San Jacinto",
+    "name": {
+      "es": "Sala de Exposiciones San Jacinto",
+      "en": "San Jacinto Exhibition Hall",
+      "zh": "圣哈辛托展览馆"
+    },
+    "area": "San Jacinto, San Salvador",
+    "group": "metro",
+    "kind": "culture",
+    "minutes": "40–60",
+    "source": "https://elsalvador.travel/esp/sitio_turistico/sala-de-exposiciones-san-jacinto/",
+    "practicalSource": "https://elsalvador.travel/esp/sitio_turistico/sala-de-exposiciones-san-jacinto/",
+    "photo": "/nearby/sala-de-exposiciones-san-jacinto.webp",
+    "photoSource": "https://www.cultura.gob.sv/wp-content/uploads/2021/11/N5A0542-1024x683.jpg",
+    "description": {
+      "es": "La sala de exposiciones ocupa parte del conjunto de la antigua Casa Presidencial.",
+      "en": "This exhibition hall occupies part of the former presidential residence complex.",
+      "zh": "展览馆位于旧总统府建筑群内。"
+    },
+    "arrival": {
+      "es": "Busca la sala de exposiciones en la antigua Casa Presidencial y empieza por la muestra anunciada en el acceso.",
+      "en": "Find the exhibition hall in the former presidential residence and start with the show listed at the entrance.",
+      "zh": "到旧总统府建筑群找展厅，从入口公告上列出的展览看起。"
+    },
+    "highlight": {
+      "es": "Alterna la lectura de las piezas con una mirada a la arquitectura del inmueble.",
+      "en": "Alternate between reading the displays and looking at the architecture.",
+      "zh": "看展时也留意建筑本身的门窗和空间布局。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Museo de Historia Militar de El Salvador si quieres añadir otra parada.",
+      "en": "Continue to Military History Museum of El Salvador if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去萨尔瓦多军事历史博物馆。"
+    },
+    "background": {
+      "es": "La sala de exposiciones ocupa parte del conjunto de la antigua Casa Presidencial.",
+      "en": "This exhibition hall occupies part of the former presidential residence complex.",
+      "zh": "展览馆位于旧总统府建筑群内。"
+    },
+    "photoTip": {
+      "es": "Alterna la lectura de las piezas con una mirada a la arquitectura del inmueble.",
+      "en": "Alternate between reading the displays and looking at the architecture.",
+      "zh": "看展时也留意建筑本身的门窗和空间布局。"
+    },
+    "entrance": {
+      "es": "Sala de Exposiciones San Jacinto, San Jacinto, San Salvador",
+      "en": "Sala de Exposiciones San Jacinto, San Jacinto, San Salvador",
+      "zh": "Sala de Exposiciones San Jacinto, San Jacinto, San Salvador"
+    },
+    "visitTip": {
+      "es": "Alterna la lectura de las piezas con una mirada a la arquitectura del inmueble.",
+      "en": "Alternate between reading the displays and looking at the architecture.",
+      "zh": "看展时也留意建筑本身的门窗和空间布局。"
+    },
+    "relatedSlugs": [
+      "museo-de-historia-militar",
+      "parque-saburo-hirao"
+    ],
+    "management": {
+      "es": "Ministerio de Cultura de El Salvador.",
+      "en": "Ministry of Culture of El Salvador.",
+      "zh": "萨尔瓦多文化部。"
+    },
+    "managementSource": "https://www.cultura.gob.sv/sala-de-exposiciones-san-jacinto/",
+    "visitFaq": {
+      "es": {
+        "question": "¿Por dónde conviene empezar la visita?",
+        "answer": "Busca la sala de exposiciones en la antigua Casa Presidencial y empieza por la muestra anunciada en el acceso."
+      },
+      "en": {
+        "question": "Where should I start my visit?",
+        "answer": "Find the exhibition hall in the former presidential residence and start with the show listed at the entrance."
+      },
+      "zh": {
+        "question": "到了以后先看哪里？",
+        "answer": "到旧总统府建筑群找展厅，从入口公告上列出的展览看起。"
+      }
+    }
+  },
+  {
+    "slug": "museo-y-tienda-fernando-llort",
+    "localName": "El Árbol de Dios Fernando Llort",
+    "name": {
+      "es": "Museo y Tienda Fernando Llort",
+      "en": "Fernando Llort Museum and Shop",
+      "zh": "费尔南多·略尔特博物馆与商店"
+    },
+    "area": "San Salvador",
+    "group": "metro",
+    "kind": "museum",
+    "minutes": "30–50",
+    "source": "https://elsalvador.travel/esp/sitio_turistico/museo-y-tienda-fernando-llort/",
+    "practicalSource": "https://www.fernando-llort.com/el-arbol-de-dios",
+    "photo": "/nearby/museo-y-tienda-fernando-llort.webp",
+    "photoSource": "https://images.squarespace-cdn.com/content/v1/523ed51ce4b0534df7de9f47/1717951069600-ERSVK8DNLPHSU0RGPOZE/image-asset.jpeg",
+    "description": {
+      "es": "Las piezas muestran el lenguaje de figuras geométricas y colores vivos de Fernando Llort.",
+      "en": "The pieces showcase Fernando Llort’s vocabulary of geometric figures and bright colors.",
+      "zh": "馆内作品呈现费尔南多·略尔特鲜明的几何构图与色彩。"
+    },
+    "arrival": {
+      "es": "Busca el museo por su nombre completo y empieza por las obras expuestas.",
+      "en": "Search for the museum by its full name and begin with the exhibited pieces.",
+      "zh": "用博物馆全名导航，入内先看展出的作品。"
+    },
+    "highlight": {
+      "es": "Compara cómo se repiten los motivos al pasar de una pieza a otra.",
+      "en": "Compare recurring motifs from one piece to the next.",
+      "zh": "对比不同作品，找出反复出现的纹样。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Museo de Arte de El Salvador (MARTE) si quieres añadir otra parada.",
+      "en": "Continue to El Salvador Museum of Art if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去萨尔瓦多艺术博物馆。"
+    },
+    "background": {
+      "es": "Las piezas muestran el lenguaje de figuras geométricas y colores vivos de Fernando Llort.",
+      "en": "The pieces showcase Fernando Llort’s vocabulary of geometric figures and bright colors.",
+      "zh": "馆内作品呈现费尔南多·略尔特鲜明的几何构图与色彩。"
+    },
+    "photoTip": {
+      "es": "Compara cómo se repiten los motivos al pasar de una pieza a otra.",
+      "en": "Compare recurring motifs from one piece to the next.",
+      "zh": "对比不同作品，找出反复出现的纹样。"
+    },
+    "entrance": {
+      "es": "Pasaje Los Pinos #222, entre 77 y 79 Avenida Norte, Colonia Escalón, San Salvador",
+      "en": "Pasaje Los Pinos #222, entre 77 y 79 Avenida Norte, Colonia Escalón, San Salvador",
+      "zh": "Pasaje Los Pinos #222, entre 77 y 79 Avenida Norte, Colonia Escalón, San Salvador"
+    },
+    "visitTip": {
+      "es": "Compara cómo se repiten los motivos al pasar de una pieza a otra.",
+      "en": "Compare recurring motifs from one piece to the next.",
+      "zh": "对比不同作品，找出反复出现的纹样。"
+    },
+    "relatedSlugs": [
+      "marte",
+      "muna"
+    ],
+    "management": {
+      "es": "El Árbol de Dios presenta y comercializa la obra de Fernando Llort.",
+      "en": "El Árbol de Dios presents and sells Fernando Llort’s work.",
+      "zh": "El Árbol de Dios 展示并销售费尔南多·略尔特的作品。"
+    },
+    "managementSource": "https://www.fernando-llort.com/el-arbol-de-dios",
+    "visitFaq": {
+      "es": {
+        "question": "¿Por dónde conviene empezar la visita?",
+        "answer": "Busca el museo por su nombre completo y empieza por las obras expuestas."
+      },
+      "en": {
+        "question": "Where should I start my visit?",
+        "answer": "Search for the museum by its full name and begin with the exhibited pieces."
+      },
+      "zh": {
+        "question": "进馆后先看哪里？",
+        "answer": "用博物馆全名导航，入内先看展出的作品。"
+      }
+    }
+  },
+  {
+    "slug": "paseo-el-carmen",
+    "localName": "Paseo El Carmen",
+    "name": {
+      "es": "Paseo El Carmen",
+      "en": "Paseo El Carmen",
+      "zh": "卡门步行街"
+    },
+    "area": "Santa Tecla",
+    "group": "metro",
+    "kind": "town",
+    "minutes": "45–90",
+    "source": "https://elsalvador.travel/esp/santa-tecla/",
+    "practicalSource": "https://elsalvador.travel/esp/santa-tecla/",
+    "photo": "/nearby/paseo-el-carmen.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/Santa-Tecla-2-scaled.jpg",
+    "description": {
+      "es": "Las fachadas del casco de Santa Tecla acompañan este paseo entre cafés y espacios culturales.",
+      "en": "Old Santa Tecla façades line this walk past cafés and cultural venues.",
+      "zh": "沿这条街可以边看圣特克拉老城的建筑立面，边探访咖啡馆和文化场所。"
+    },
+    "arrival": {
+      "es": "Busca Paseo El Carmen por su nombre y toma la iglesia como referencia para orientarte.",
+      "en": "Search for Paseo El Carmen by name and use the church as a landmark.",
+      "zh": "导航到卡门步行街，用卡门教堂辨认方向。"
+    },
+    "highlight": {
+      "es": "Camina primero por las fachadas y deja la comida para el final del recorrido.",
+      "en": "Walk past the façades first and save the meal for the end of the stroll.",
+      "zh": "先步行看街景，再选一家店吃饭。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Jardín Botánico La Laguna si quieres añadir otra parada.",
+      "en": "Continue to La Laguna Botanical Garden if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去拉拉古纳植物园。"
+    },
+    "background": {
+      "es": "Las fachadas del casco de Santa Tecla acompañan este paseo entre cafés y espacios culturales.",
+      "en": "Old Santa Tecla façades line this walk past cafés and cultural venues.",
+      "zh": "沿这条街可以边看圣特克拉老城的建筑立面，边探访咖啡馆和文化场所。"
+    },
+    "photoTip": {
+      "es": "Camina primero por las fachadas y deja la comida para el final del recorrido.",
+      "en": "Walk past the façades first and save the meal for the end of the stroll.",
+      "zh": "先步行看街景，再选一家店吃饭。"
+    },
+    "entrance": {
+      "es": "Paseo El Carmen, Santa Tecla",
+      "en": "Paseo El Carmen, Santa Tecla",
+      "zh": "Paseo El Carmen, Santa Tecla"
+    },
+    "visitTip": {
+      "es": "Camina primero por las fachadas y deja la comida para el final del recorrido.",
+      "en": "Walk past the façades first and save the meal for the end of the stroll.",
+      "zh": "先步行看街景，再选一家店吃饭。"
+    },
+    "relatedSlugs": [
+      "jardin-botanico-la-laguna",
+      "los-chorros"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Dónde empiezo a caminar?",
+        "answer": "Busca Paseo El Carmen por su nombre y toma la iglesia como referencia para orientarte."
+      },
+      "en": {
+        "question": "Where should I start walking?",
+        "answer": "Search for Paseo El Carmen by name and use the church as a landmark."
+      },
+      "zh": {
+        "question": "步行游览从哪里出发？",
+        "answer": "导航到卡门步行街，用卡门教堂辨认方向。"
+      }
+    }
+  },
+  {
+    "slug": "los-chorros",
+    "localName": "Parque Recreativo Los Chorros",
+    "name": {
+      "es": "Parque Recreativo Los Chorros",
+      "en": "Los Chorros Recreational Park",
+      "zh": "洛斯乔罗斯休闲公园"
+    },
+    "area": "Colón, La Libertad",
+    "group": "daytrip",
+    "kind": "park",
+    "minutes": "90–150",
+    "source": "https://elsalvador.travel/esp/sitio_turistico/los-chorros/",
+    "practicalSource": "https://elsalvador.travel/esp/sitio_turistico/los-chorros/",
+    "photo": "/nearby/los-chorros.webp",
+    "photoSource": "https://elsalvadorinfo.net/wp-content/uploads/2025/04/Los-Chorros-Recreational-Park.jpg",
+    "description": {
+      "es": "El agua de manantial alimenta las piscinas del parque.",
+      "en": "Spring water feeds the park’s pools.",
+      "zh": "园内泳池由泉水补给。"
+    },
+    "arrival": {
+      "es": "Usa la entrada del parque en el corredor de la carretera Panamericana y localiza las piscinas abiertas.",
+      "en": "Use the park entrance along the Pan-American Highway corridor and locate the pools in use.",
+      "zh": "沿泛美公路找到园区入口，入园后先看哪些泳池开放。"
+    },
+    "highlight": {
+      "es": "Visita primero las zonas de baño y elige un punto de descanso cerca de tu grupo.",
+      "en": "See the swimming areas first and pick a resting spot near your group.",
+      "zh": "先看各处泳池，再找一个方便同行者集合的休息点。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Paseo El Carmen si quieres añadir otra parada.",
+      "en": "Continue to Paseo El Carmen if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去卡门步行街。"
+    },
+    "background": {
+      "es": "El agua de manantial alimenta las piscinas del parque.",
+      "en": "Spring water feeds the park’s pools.",
+      "zh": "园内泳池由泉水补给。"
+    },
+    "photoTip": {
+      "es": "Visita primero las zonas de baño y elige un punto de descanso cerca de tu grupo.",
+      "en": "See the swimming areas first and pick a resting spot near your group.",
+      "zh": "先看各处泳池，再找一个方便同行者集合的休息点。"
+    },
+    "entrance": {
+      "es": "Parque Recreativo Los Chorros, Colón, La Libertad",
+      "en": "Parque Recreativo Los Chorros, Colón, La Libertad",
+      "zh": "Parque Recreativo Los Chorros, Colón, La Libertad"
+    },
+    "visitTip": {
+      "es": "Visita primero las zonas de baño y elige un punto de descanso cerca de tu grupo.",
+      "en": "See the swimming areas first and pick a resting spot near your group.",
+      "zh": "先看各处泳池，再找一个方便同行者集合的休息点。"
+    },
+    "relatedSlugs": [
+      "paseo-el-carmen",
+      "jardin-botanico-la-laguna"
+    ],
+    "management": {
+      "es": "Instituto Salvadoreño de Turismo (ISTU).",
+      "en": "Salvadoran Tourism Institute (ISTU).",
+      "zh": "萨尔瓦多旅游研究所（ISTU）。"
+    },
+    "managementSource": "https://istu.gob.sv/",
+    "visitFaq": {
+      "es": {
+        "question": "¿Qué hago al llegar al parque?",
+        "answer": "Usa la entrada del parque en el corredor de la carretera Panamericana y localiza las piscinas abiertas."
+      },
+      "en": {
+        "question": "What should I do when I get to the park?",
+        "answer": "Use the park entrance along the Pan-American Highway corridor and locate the pools in use."
+      },
+      "zh": {
+        "question": "到公园后先做什么？",
+        "answer": "沿泛美公路找到园区入口，入园后先看哪些泳池开放。"
+      }
+    }
+  },
+  {
+    "slug": "sunset-park",
+    "localName": "Sunset Park",
+    "name": {
+      "es": "Sunset Park",
+      "en": "Sunset Park",
+      "zh": "日落游乐园"
+    },
+    "area": "Puerto de La Libertad",
+    "group": "daytrip",
+    "kind": "park",
+    "minutes": "60–90",
+    "source": "https://elsalvador.travel/esp/sunset-park/",
+    "practicalSource": "https://elsalvador.travel/esp/sunset-park/",
+    "photo": "/nearby/sunset-park.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/sunsetpark-04.jpg",
+    "description": {
+      "es": "La rueda panorámica y los juegos miran hacia el litoral del puerto.",
+      "en": "The observation wheel and rides look over the port’s coastline.",
+      "zh": "摩天轮和游乐设施面向港口海岸。"
+    },
+    "arrival": {
+      "es": "Entra por el parque de diversiones del Puerto de La Libertad y revisa qué juegos funcionan ese día.",
+      "en": "Enter at the port amusement park and check which rides are running that day.",
+      "zh": "从拉利伯塔德港的游乐园入口进入，先看当天运行的设施。"
+    },
+    "highlight": {
+      "es": "Da un paseo junto al mar y vuelve a las atracciones cuando baje el sol.",
+      "en": "Walk by the sea and return to the rides as the sun gets lower.",
+      "zh": "先在海边走一圈，太阳低一些再回游乐区。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Muelle Turístico del Puerto de La Libertad si quieres añadir otra parada.",
+      "en": "Continue to La Libertad Tourist Pier if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去拉利伯塔德旅游码头。"
+    },
+    "background": {
+      "es": "La rueda panorámica y los juegos miran hacia el litoral del puerto.",
+      "en": "The observation wheel and rides look over the port’s coastline.",
+      "zh": "摩天轮和游乐设施面向港口海岸。"
+    },
+    "photoTip": {
+      "es": "Da un paseo junto al mar y vuelve a las atracciones cuando baje el sol.",
+      "en": "Walk by the sea and return to the rides as the sun gets lower.",
+      "zh": "先在海边走一圈，太阳低一些再回游乐区。"
+    },
+    "entrance": {
+      "es": "Sunset Park, Puerto de La Libertad",
+      "en": "Sunset Park, Puerto de La Libertad",
+      "zh": "Sunset Park, Puerto de La Libertad"
+    },
+    "visitTip": {
+      "es": "Da un paseo junto al mar y vuelve a las atracciones cuando baje el sol.",
+      "en": "Walk by the sea and return to the rides as the sun gets lower.",
+      "zh": "先在海边走一圈，太阳低一些再回游乐区。"
+    },
+    "relatedSlugs": [
+      "muelle-turistico-del-puerto-la-libertad",
+      "playa-la-paz",
+      "playa-el-tunco"
+    ],
+    "management": {
+      "es": "Instituto Salvadoreño de Turismo (ISTU).",
+      "en": "Salvadoran Tourism Institute (ISTU).",
+      "zh": "萨尔瓦多旅游研究所（ISTU）。"
+    },
+    "managementSource": "https://istu.gob.sv/",
+    "hours": {
+      "es": "De jueves a domingo desde las 14:00, según El Salvador Travel.",
+      "en": "Thursday to Sunday from 2 pm, according to El Salvador Travel.",
+      "zh": "据萨尔瓦多旅游局介绍，周四至周日 14:00 起开放。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Qué hago al llegar al parque?",
+        "answer": "Entra por el parque de diversiones del Puerto de La Libertad y revisa qué juegos funcionan ese día."
+      },
+      "en": {
+        "question": "What should I do when I get to the park?",
+        "answer": "Enter at the port amusement park and check which rides are running that day."
+      },
+      "zh": {
+        "question": "到公园后先做什么？",
+        "answer": "从拉利伯塔德港的游乐园入口进入，先看当天运行的设施。"
+      }
+    }
+  },
+  {
+    "slug": "muelle-turistico-del-puerto-la-libertad",
+    "localName": "Muelle Turístico del Puerto de La Libertad",
+    "name": {
+      "es": "Muelle Turístico del Puerto de La Libertad",
+      "en": "La Libertad Tourist Pier",
+      "zh": "拉利伯塔德旅游码头"
+    },
+    "area": "Puerto de La Libertad",
+    "group": "daytrip",
+    "kind": "outdoor",
+    "minutes": "30–50",
+    "source": "https://elsalvador.travel/esp/sitio_turistico/muelle-turistico-del-puerto-la-libertad/",
+    "practicalSource": "https://elsalvador.travel/esp/sitio_turistico/muelle-turistico-del-puerto-la-libertad/",
+    "photo": "/nearby/muelle-turistico-del-puerto-la-libertad.webp",
+    "photoSource": "https://elsalvadorinenglish.com/wp-content/uploads/2024/11/muelle2-1024x682.jpg",
+    "description": {
+      "es": "El muelle extiende el paseo del puerto sobre el Pacífico.",
+      "en": "The pier takes the port walk out over the Pacific.",
+      "zh": "从旅游码头可以走到太平洋水面上方看海。"
+    },
+    "arrival": {
+      "es": "Busca el muelle turístico en el paseo marítimo y sigue el acceso peatonal señalizado.",
+      "en": "Find the tourist pier on the waterfront and follow the marked pedestrian entrance.",
+      "zh": "在滨海步道找旅游码头，从有标识的行人入口进入。"
+    },
+    "highlight": {
+      "es": "Mira hacia la costa desde el tramo abierto y vuelve por el mismo acceso.",
+      "en": "Look back toward the coast from the open section and return by the same entrance.",
+      "zh": "在开放路段回望海岸，再沿原入口返回。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Sunset Park si quieres añadir otra parada.",
+      "en": "Continue to Sunset Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去日落游乐园。"
+    },
+    "background": {
+      "es": "El muelle extiende el paseo del puerto sobre el Pacífico.",
+      "en": "The pier takes the port walk out over the Pacific.",
+      "zh": "从旅游码头可以走到太平洋水面上方看海。"
+    },
+    "photoTip": {
+      "es": "Mira hacia la costa desde el tramo abierto y vuelve por el mismo acceso.",
+      "en": "Look back toward the coast from the open section and return by the same entrance.",
+      "zh": "在开放路段回望海岸，再沿原入口返回。"
+    },
+    "entrance": {
+      "es": "Muelle Turístico del Puerto de La Libertad, Puerto de La Libertad",
+      "en": "Muelle Turístico del Puerto de La Libertad, Puerto de La Libertad",
+      "zh": "Muelle Turístico del Puerto de La Libertad, Puerto de La Libertad"
+    },
+    "visitTip": {
+      "es": "Mira hacia la costa desde el tramo abierto y vuelve por el mismo acceso.",
+      "en": "Look back toward the coast from the open section and return by the same entrance.",
+      "zh": "在开放路段回望海岸，再沿原入口返回。"
+    },
+    "relatedSlugs": [
+      "sunset-park",
+      "playa-la-paz",
+      "playa-el-tunco"
+    ],
+    "management": {
+      "es": "Instituto Salvadoreño de Turismo (ISTU).",
+      "en": "Salvadoran Tourism Institute (ISTU).",
+      "zh": "萨尔瓦多旅游研究所（ISTU）。"
+    },
+    "managementSource": "https://istu.gob.sv/",
+    "visitFaq": {
+      "es": {
+        "question": "¿Dónde conviene hacer la primera parada?",
+        "answer": "Busca el muelle turístico en el paseo marítimo y sigue el acceso peatonal señalizado."
+      },
+      "en": {
+        "question": "Where should I make the first stop?",
+        "answer": "Find the tourist pier on the waterfront and follow the marked pedestrian entrance."
+      },
+      "zh": {
+        "question": "第一站适合停在哪里？",
+        "answer": "在滨海步道找旅游码头，从有标识的行人入口进入。"
+      }
+    }
+  },
+  {
+    "slug": "playa-la-paz",
+    "localName": "Playa La Paz",
+    "name": {
+      "es": "Playa La Paz",
+      "en": "La Paz Beach",
+      "zh": "拉帕斯海滩"
+    },
+    "area": "Puerto de La Libertad",
+    "group": "daytrip",
+    "kind": "outdoor",
+    "minutes": "40–75",
+    "source": "https://elsalvador.travel/esp/playa-la-paz/",
+    "practicalSource": "https://elsalvador.travel/esp/playa-la-paz/",
+    "photo": "/nearby/playa-la-paz.webp",
+    "photoSource": "https://www.surfmarket.org/media/com_mtree/images/listings/o/1402.jpg",
+    "description": {
+      "es": "La rompiente junto al puerto atrae a quienes quieren observar el surf.",
+      "en": "The break by the port is a good place to watch surfers.",
+      "zh": "港口旁的浪点适合在岸上看冲浪。"
+    },
+    "arrival": {
+      "es": "Busca Playa La Paz junto al malecón y elige un tramo seco para mirar las olas.",
+      "en": "Find Playa La Paz beside the waterfront and pick a dry spot to watch the waves.",
+      "zh": "在滨海步道旁找到拉帕斯海滩，选干燥的岸段观浪。"
+    },
+    "highlight": {
+      "es": "Toma las fotos desde tierra y deja libre la salida de los surfistas.",
+      "en": "Take photos from shore and keep the surfers’ exit clear.",
+      "zh": "在岸上拍照，给上岸的冲浪者留出通道。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Sunset Park si quieres añadir otra parada.",
+      "en": "Continue to Sunset Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去日落游乐园。"
+    },
+    "background": {
+      "es": "La rompiente junto al puerto atrae a quienes quieren observar el surf.",
+      "en": "The break by the port is a good place to watch surfers.",
+      "zh": "港口旁的浪点适合在岸上看冲浪。"
+    },
+    "photoTip": {
+      "es": "Toma las fotos desde tierra y deja libre la salida de los surfistas.",
+      "en": "Take photos from shore and keep the surfers’ exit clear.",
+      "zh": "在岸上拍照，给上岸的冲浪者留出通道。"
+    },
+    "entrance": {
+      "es": "Playa La Paz, Puerto de La Libertad",
+      "en": "Playa La Paz, Puerto de La Libertad",
+      "zh": "Playa La Paz, Puerto de La Libertad"
+    },
+    "visitTip": {
+      "es": "Toma las fotos desde tierra y deja libre la salida de los surfistas.",
+      "en": "Take photos from shore and keep the surfers’ exit clear.",
+      "zh": "在岸上拍照，给上岸的冲浪者留出通道。"
+    },
+    "relatedSlugs": [
+      "sunset-park",
+      "muelle-turistico-del-puerto-la-libertad",
+      "playa-el-tunco"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Dónde conviene hacer la primera parada?",
+        "answer": "Busca Playa La Paz junto al malecón y elige un tramo seco para mirar las olas."
+      },
+      "en": {
+        "question": "Where should I make the first stop?",
+        "answer": "Find Playa La Paz beside the waterfront and pick a dry spot to watch the waves."
+      },
+      "zh": {
+        "question": "第一站适合停在哪里？",
+        "answer": "在滨海步道旁找到拉帕斯海滩，选干燥的岸段观浪。"
+      }
+    }
+  },
+  {
+    "slug": "parque-recreativo-costa-del-sol",
+    "localName": "Parque Recreativo Costa del Sol",
+    "name": {
+      "es": "Parque Recreativo Costa del Sol",
+      "en": "Costa del Sol Recreational Park",
+      "zh": "太阳海岸休闲公园"
+    },
+    "area": "San Luis La Herradura, La Paz",
+    "group": "daytrip",
+    "kind": "park",
+    "minutes": "120–180",
+    "source": "https://elsalvador.travel/esp/parque-recreativo-costa-del-sol/",
+    "practicalSource": "https://elsalvador.travel/esp/parque-recreativo-costa-del-sol/",
+    "photo": "/nearby/parque-recreativo-costa-del-sol.webp",
+    "photoSource": "https://diarioelsalvador.media/2025/12/WhatsApp-Image-2025-12-21-at-6.09.21-AM-1.jpeg",
+    "description": {
+      "es": "El complejo conecta el litoral de la Costa del Sol con el entorno del estero de Jaltepeque.",
+      "en": "The recreation complex links the Costa del Sol coast with the Jaltepeque estuary area.",
+      "zh": "园区连接太阳海岸的海滩和哈尔特佩克河口一带。"
+    },
+    "arrival": {
+      "es": "Busca el parque recreativo en el bulevar Costa del Sol y pregunta en el acceso por el sector que quieres visitar.",
+      "en": "Find the recreation park on Bulevar Costa del Sol and ask at the entrance for the section you want.",
+      "zh": "沿太阳海岸大道找到公园，在入口问清想去的园区入口。"
+    },
+    "highlight": {
+      "es": "Decide al llegar si vas a dedicar la visita a la playa o al paisaje del estero.",
+      "en": "Decide on arrival whether to focus on the beach or the estuary scenery.",
+      "zh": "到场先决定这次主要看海滩，还是去河口一侧看水景。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Olocuilta si quieres añadir otra parada.",
+      "en": "Continue to Olocuilta if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去奥洛奎尔塔。"
+    },
+    "background": {
+      "es": "El complejo conecta el litoral de la Costa del Sol con el entorno del estero de Jaltepeque.",
+      "en": "The recreation complex links the Costa del Sol coast with the Jaltepeque estuary area.",
+      "zh": "园区连接太阳海岸的海滩和哈尔特佩克河口一带。"
+    },
+    "photoTip": {
+      "es": "Decide al llegar si vas a dedicar la visita a la playa o al paisaje del estero.",
+      "en": "Decide on arrival whether to focus on the beach or the estuary scenery.",
+      "zh": "到场先决定这次主要看海滩，还是去河口一侧看水景。"
+    },
+    "entrance": {
+      "es": "Cantón San Antonio de Los Blancos, San Luis La Herradura",
+      "en": "Cantón San Antonio de Los Blancos, San Luis La Herradura",
+      "zh": "Cantón San Antonio de Los Blancos, San Luis La Herradura"
+    },
+    "visitTip": {
+      "es": "Decide al llegar si vas a dedicar la visita a la playa o al paisaje del estero.",
+      "en": "Decide on arrival whether to focus on the beach or the estuary scenery.",
+      "zh": "到场先决定这次主要看海滩，还是去河口一侧看水景。"
+    },
+    "relatedSlugs": [
+      "olocuilta",
+      "parque-recreativo-ichanmichen"
+    ],
+    "management": {
+      "es": "Instituto Salvadoreño de Turismo (ISTU).",
+      "en": "Salvadoran Tourism Institute (ISTU).",
+      "zh": "萨尔瓦多旅游研究所（ISTU）。"
+    },
+    "managementSource": "https://istu.gob.sv/",
+    "visitFaq": {
+      "es": {
+        "question": "¿Qué hago al llegar al parque?",
+        "answer": "Busca el parque recreativo en el bulevar Costa del Sol y pregunta en el acceso por el sector que quieres visitar."
+      },
+      "en": {
+        "question": "What should I do when I get to the park?",
+        "answer": "Find the recreation park on Bulevar Costa del Sol and ask at the entrance for the section you want."
+      },
+      "zh": {
+        "question": "到公园后先做什么？",
+        "answer": "沿太阳海岸大道找到公园，在入口问清想去的园区入口。"
+      }
+    }
+  },
+  {
+    "slug": "parque-recreativo-ichanmichen",
+    "localName": "Parque Recreativo Ichanmichen",
+    "name": {
+      "es": "Parque Recreativo Ichanmichen",
+      "en": "Ichanmichen Recreational Park",
+      "zh": "伊昌米琴休闲公园"
+    },
+    "area": "Zacatecoluca, La Paz",
+    "group": "daytrip",
+    "kind": "park",
+    "minutes": "90–150",
+    "source": "https://elsalvador.travel/esp/parque-recreativo-ichanmichen/",
+    "practicalSource": "https://elsalvador.travel/esp/parque-recreativo-ichanmichen/",
+    "photo": "/nearby/parque-recreativo-ichanmichen.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/Destination-Ichanmichen.jpg",
+    "description": {
+      "es": "Las piscinas y zonas de descanso hacen de Ichanmichen una parada familiar en Zacatecoluca.",
+      "en": "Pools and rest areas make Ichanmichen a family stop in Zacatecoluca.",
+      "zh": "伊昌米琴位于萨卡特科卢卡，园内有泳池和休息区，适合亲子出游。"
+    },
+    "arrival": {
+      "es": "Entra por el acceso del parque y acuerda un punto de encuentro antes de ir a las piscinas.",
+      "en": "Enter at the park gate and choose a meeting point before heading to the pools.",
+      "zh": "从公园入口进入，去泳池前先与同行者约好集合点。"
+    },
+    "highlight": {
+      "es": "Recorre primero el borde de las piscinas para elegir la zona de baño que convenga al grupo.",
+      "en": "Walk the poolside first to choose the swimming area that suits your group.",
+      "zh": "先沿泳池边走一遍，挑选适合同行者的戏水区。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Parque Recreativo Costa del Sol si quieres añadir otra parada.",
+      "en": "Continue to Costa del Sol Recreational Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去太阳海岸休闲公园。"
+    },
+    "background": {
+      "es": "Las piscinas y zonas de descanso hacen de Ichanmichen una parada familiar en Zacatecoluca.",
+      "en": "Pools and rest areas make Ichanmichen a family stop in Zacatecoluca.",
+      "zh": "伊昌米琴位于萨卡特科卢卡，园内有泳池和休息区，适合亲子出游。"
+    },
+    "photoTip": {
+      "es": "Recorre primero el borde de las piscinas para elegir la zona de baño que convenga al grupo.",
+      "en": "Walk the poolside first to choose the swimming area that suits your group.",
+      "zh": "先沿泳池边走一遍，挑选适合同行者的戏水区。"
+    },
+    "entrance": {
+      "es": "Parque Recreativo Ichanmichen, Zacatecoluca, La Paz",
+      "en": "Parque Recreativo Ichanmichen, Zacatecoluca, La Paz",
+      "zh": "Parque Recreativo Ichanmichen, Zacatecoluca, La Paz"
+    },
+    "visitTip": {
+      "es": "Recorre primero el borde de las piscinas para elegir la zona de baño que convenga al grupo.",
+      "en": "Walk the poolside first to choose the swimming area that suits your group.",
+      "zh": "先沿泳池边走一遍，挑选适合同行者的戏水区。"
+    },
+    "relatedSlugs": [
+      "parque-recreativo-costa-del-sol",
+      "olocuilta"
+    ],
+    "management": {
+      "es": "Instituto Salvadoreño de Turismo (ISTU).",
+      "en": "Salvadoran Tourism Institute (ISTU).",
+      "zh": "萨尔瓦多旅游研究所（ISTU）。"
+    },
+    "managementSource": "https://istu.gob.sv/",
+    "hours": {
+      "es": "Todos los días de 8:00 a 16:00.",
+      "en": "Daily, 8 am to 4 pm.",
+      "zh": "每日 08:00 至 16:00。"
+    },
+    "fees": {
+      "es": "US$1.50 para nacionales y US$3 para extranjeros.",
+      "en": "US$1.50 for Salvadorans and US$3 for international visitors.",
+      "zh": "萨尔瓦多游客 1.50 美元，外国游客 3 美元。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Qué hago al llegar al parque?",
+        "answer": "Entra por el acceso del parque y acuerda un punto de encuentro antes de ir a las piscinas."
+      },
+      "en": {
+        "question": "What should I do when I get to the park?",
+        "answer": "Enter at the park gate and choose a meeting point before heading to the pools."
+      },
+      "zh": {
+        "question": "到公园后先做什么？",
+        "answer": "从公园入口进入，去泳池前先与同行者约好集合点。"
+      }
+    }
+  },
+  {
+    "slug": "olocuilta",
+    "localName": "Olocuilta",
+    "name": {
+      "es": "Olocuilta",
+      "en": "Olocuilta",
+      "zh": "奥洛奎尔塔"
+    },
+    "area": "Olocuilta, La Paz",
+    "group": "daytrip",
+    "kind": "town",
+    "minutes": "40–60",
+    "source": "https://elsalvador.travel/esp/welcome-to-olocuilta/",
+    "practicalSource": "https://elsalvador.travel/esp/welcome-to-olocuilta/",
+    "photo": "/nearby/olocuilta.webp",
+    "photoSource": "https://live.staticflickr.com/65535/55534782519_02ae082604_b.jpg",
+    "description": {
+      "es": "Las pupusas de arroz son la parada gastronómica que distingue a Olocuilta.",
+      "en": "Rice-flour pupusas are the signature food stop in Olocuilta.",
+      "zh": "米粉做皮的萨尔瓦多夹馅饼是奥洛奎尔塔的特色。"
+    },
+    "arrival": {
+      "es": "Dirígete al pueblo desde la carretera al aeropuerto y elige la pupusería antes de aparcar.",
+      "en": "Head into town from the airport highway and pick a pupusería before parking.",
+      "zh": "走机场公路转入镇区，先选好饼店再停车。"
+    },
+    "highlight": {
+      "es": "Pide una pupusa de arroz y compara su masa con una de maíz.",
+      "en": "Order a rice pupusa and compare its dough with a corn one.",
+      "zh": "可以各点一份米粉饼和玉米饼，对比饼皮口感。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Parque Recreativo Costa del Sol si quieres añadir otra parada.",
+      "en": "Continue to Costa del Sol Recreational Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去太阳海岸休闲公园。"
+    },
+    "background": {
+      "es": "Las pupusas de arroz son la parada gastronómica que distingue a Olocuilta.",
+      "en": "Rice-flour pupusas are the signature food stop in Olocuilta.",
+      "zh": "米粉做皮的萨尔瓦多夹馅饼是奥洛奎尔塔的特色。"
+    },
+    "photoTip": {
+      "es": "Pide una pupusa de arroz y compara su masa con una de maíz.",
+      "en": "Order a rice pupusa and compare its dough with a corn one.",
+      "zh": "可以各点一份米粉饼和玉米饼，对比饼皮口感。"
+    },
+    "entrance": {
+      "es": "Olocuilta, Olocuilta, La Paz",
+      "en": "Olocuilta, Olocuilta, La Paz",
+      "zh": "Olocuilta, Olocuilta, La Paz"
+    },
+    "visitTip": {
+      "es": "Pide una pupusa de arroz y compara su masa con una de maíz.",
+      "en": "Order a rice pupusa and compare its dough with a corn one.",
+      "zh": "可以各点一份米粉饼和玉米饼，对比饼皮口感。"
+    },
+    "relatedSlugs": [
+      "parque-recreativo-costa-del-sol",
+      "parque-recreativo-ichanmichen"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Dónde empiezo a caminar?",
+        "answer": "Dirígete al pueblo desde la carretera al aeropuerto y elige la pupusería antes de aparcar."
+      },
+      "en": {
+        "question": "Where should I start walking?",
+        "answer": "Head into town from the airport highway and pick a pupusería before parking."
+      },
+      "zh": {
+        "question": "步行游览从哪里出发？",
+        "answer": "走机场公路转入镇区，先选好饼店再停车。"
+      }
+    }
+  },
+  {
+    "slug": "suchitoto",
+    "localName": "Centro histórico de Suchitoto",
+    "name": {
+      "es": "Centro histórico de Suchitoto",
+      "en": "Suchitoto Historic Center",
+      "zh": "苏奇托托历史中心"
+    },
+    "area": "Suchitoto, Cuscatlán",
+    "group": "daytrip",
+    "kind": "town",
+    "minutes": "75–120",
+    "source": "https://elsalvador.travel/esp/suchitoto/",
+    "practicalSource": "https://elsalvador.travel/esp/suchitoto/",
+    "photo": "/nearby/suchitoto.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/suchitoto.jpg",
+    "description": {
+      "es": "La plaza, las calles empedradas y la iglesia de Santa Lucía forman el núcleo del casco histórico.",
+      "en": "The square, cobbled streets and Santa Lucía church form the heart of the historic center.",
+      "zh": "广场、石板街和圣卢西亚教堂构成苏奇托托老城的核心。"
+    },
+    "arrival": {
+      "es": "Empieza en la plaza central y sigue las calles a pie antes de bajar al lago.",
+      "en": "Start at the central square and explore the streets on foot before heading down to the lake.",
+      "zh": "从中央广场出发，步行看老街后再下到湖边。"
+    },
+    "highlight": {
+      "es": "Encuadra la fachada de Santa Lucía desde la plaza y busca detalles de las puertas en las calles laterales.",
+      "en": "Frame Santa Lucía from the square and look for door details on the side streets.",
+      "zh": "从广场拍圣卢西亚教堂正面，再到支路看老屋门窗。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Museo Alejandro Cotto si quieres añadir otra parada.",
+      "en": "Continue to Alejandro Cotto Museum if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去亚历杭德罗·科托博物馆。"
+    },
+    "background": {
+      "es": "La plaza, las calles empedradas y la iglesia de Santa Lucía forman el núcleo del casco histórico.",
+      "en": "The square, cobbled streets and Santa Lucía church form the heart of the historic center.",
+      "zh": "广场、石板街和圣卢西亚教堂构成苏奇托托老城的核心。"
+    },
+    "photoTip": {
+      "es": "Encuadra la fachada de Santa Lucía desde la plaza y busca detalles de las puertas en las calles laterales.",
+      "en": "Frame Santa Lucía from the square and look for door details on the side streets.",
+      "zh": "从广场拍圣卢西亚教堂正面，再到支路看老屋门窗。"
+    },
+    "entrance": {
+      "es": "Centro histórico de Suchitoto, Suchitoto, Cuscatlán",
+      "en": "Centro histórico de Suchitoto, Suchitoto, Cuscatlán",
+      "zh": "Centro histórico de Suchitoto, Suchitoto, Cuscatlán"
+    },
+    "visitTip": {
+      "es": "Encuadra la fachada de Santa Lucía desde la plaza y busca detalles de las puertas en las calles laterales.",
+      "en": "Frame Santa Lucía from the square and look for door details on the side streets.",
+      "zh": "从广场拍圣卢西亚教堂正面，再到支路看老屋门窗。"
+    },
+    "relatedSlugs": [
+      "museo-alejandro-cotto",
+      "lago-suchitlan",
+      "cascadas-los-tercios",
+      "parque-ecologico-de-cinquera"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Dónde empiezo a caminar?",
+        "answer": "Empieza en la plaza central y sigue las calles a pie antes de bajar al lago."
+      },
+      "en": {
+        "question": "Where should I start walking?",
+        "answer": "Start at the central square and explore the streets on foot before heading down to the lake."
+      },
+      "zh": {
+        "question": "步行游览从哪里出发？",
+        "answer": "从中央广场出发，步行看老街后再下到湖边。"
+      }
+    }
+  },
+  {
+    "slug": "cascadas-los-tercios",
+    "localName": "Cascada Los Tercios",
+    "name": {
+      "es": "Cascada Los Tercios",
+      "en": "Los Tercios Waterfall",
+      "zh": "洛斯特尔西奥斯瀑布"
+    },
+    "area": "Suchitoto, Cuscatlán",
+    "group": "daytrip",
+    "kind": "outdoor",
+    "minutes": "45–75",
+    "source": "https://elsalvador.travel/esp/cascadas-los-tercios/",
+    "practicalSource": "https://elsalvador.travel/esp/cascadas-los-tercios/",
+    "photo": "/nearby/cascadas-los-tercios.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/TerciosThum.jpg",
+    "description": {
+      "es": "Las columnas de roca componen el relieve del salto incluso cuando baja el caudal.",
+      "en": "Rock columns define the waterfall face even when the flow is low.",
+      "zh": "水量较小时，瀑壁上成排的石柱依然清晰可见。"
+    },
+    "arrival": {
+      "es": "Sal de Suchitoto hacia el acceso de la cascada y continúa por el sendero habilitado.",
+      "en": "Leave Suchitoto for the waterfall entrance and follow the open trail.",
+      "zh": "从苏奇托托前往瀑布入口，再沿开放步道前进。"
+    },
+    "highlight": {
+      "es": "Busca una toma lateral de las columnas desde suelo firme y evita las piedras mojadas.",
+      "en": "Photograph the columns from the side on firm ground and avoid wet rocks.",
+      "zh": "在稳固地面侧拍石柱，绕开湿滑石块。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Centro histórico de Suchitoto si quieres añadir otra parada.",
+      "en": "Continue to Suchitoto Historic Center if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去苏奇托托历史中心。"
+    },
+    "background": {
+      "es": "Las columnas de roca componen el relieve del salto incluso cuando baja el caudal.",
+      "en": "Rock columns define the waterfall face even when the flow is low.",
+      "zh": "水量较小时，瀑壁上成排的石柱依然清晰可见。"
+    },
+    "photoTip": {
+      "es": "Busca una toma lateral de las columnas desde suelo firme y evita las piedras mojadas.",
+      "en": "Photograph the columns from the side on firm ground and avoid wet rocks.",
+      "zh": "在稳固地面侧拍石柱，绕开湿滑石块。"
+    },
+    "entrance": {
+      "es": "Cascada Los Tercios, Suchitoto, Cuscatlán",
+      "en": "Cascada Los Tercios, Suchitoto, Cuscatlán",
+      "zh": "Cascada Los Tercios, Suchitoto, Cuscatlán"
+    },
+    "visitTip": {
+      "es": "Busca una toma lateral de las columnas desde suelo firme y evita las piedras mojadas.",
+      "en": "Photograph the columns from the side on firm ground and avoid wet rocks.",
+      "zh": "在稳固地面侧拍石柱，绕开湿滑石块。"
+    },
+    "relatedSlugs": [
+      "suchitoto",
+      "museo-alejandro-cotto",
+      "lago-suchitlan"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Dónde conviene hacer la primera parada?",
+        "answer": "Sal de Suchitoto hacia el acceso de la cascada y continúa por el sendero habilitado."
+      },
+      "en": {
+        "question": "Where should I make the first stop?",
+        "answer": "Leave Suchitoto for the waterfall entrance and follow the open trail."
+      },
+      "zh": {
+        "question": "第一站适合停在哪里？",
+        "answer": "从苏奇托托前往瀑布入口，再沿开放步道前进。"
+      }
+    }
+  },
+  {
+    "slug": "lago-suchitlan",
+    "localName": "Lago Suchitlán, Puerto San Juan",
+    "name": {
+      "es": "Lago Suchitlán, Puerto San Juan",
+      "en": "Lake Suchitlán at Puerto San Juan",
+      "zh": "苏奇特兰湖圣胡安港"
+    },
+    "area": "Suchitoto, Cuscatlán",
+    "group": "daytrip",
+    "kind": "outdoor",
+    "minutes": "60–120",
+    "source": "https://elsalvador.travel/esp/lago-suchitlan/",
+    "practicalSource": "https://elsalvador.travel/esp/lago-suchitlan/",
+    "photo": "/nearby/lago-suchitlan.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/2021-visita-Nigel-biodiversidad-Lago-Suchitlan-2.jpg",
+    "description": {
+      "es": "Puerto San Juan da acceso al embalse y a paseos en lancha desde la orilla de Suchitoto.",
+      "en": "Puerto San Juan is the Suchitoto-side gateway to the reservoir and its boat trips.",
+      "zh": "圣胡安港位于苏奇托托一侧，可在这里到苏奇特兰水库岸边或乘船。"
+    },
+    "arrival": {
+      "es": "Baja desde el casco urbano al embarcadero de Puerto San Juan.",
+      "en": "Head down from the town center to the Puerto San Juan boat landing.",
+      "zh": "从老城下行到圣胡安港的登船处。"
+    },
+    "highlight": {
+      "es": "Mira primero la orilla y acuerda ruta y regreso con el operador antes de embarcar.",
+      "en": "Look around the shore first and agree on route and return with the operator before boarding.",
+      "zh": "先看岸边景色，登船前和船家说好路线与返回时间。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Centro histórico de Suchitoto si quieres añadir otra parada.",
+      "en": "Continue to Suchitoto Historic Center if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去苏奇托托历史中心。"
+    },
+    "background": {
+      "es": "El embalse nació con la construcción de la central Cerrón Grande en los años setenta. Desde el agua se aprecia la amplitud que queda oculta al mirar desde el casco urbano.",
+      "en": "The reservoir formed during construction of the Cerrón Grande hydroelectric plant in the 1970s. A trip on the water reveals its scale beyond the town’s vantage points.",
+      "zh": "这座水库形成于 20 世纪 70 年代的塞龙格兰德水电站工程。乘船后才能看清部分从老城区看不到的广阔水面。"
+    },
+    "photoTip": {
+      "es": "Mira primero la orilla y acuerda ruta y regreso con el operador antes de embarcar.",
+      "en": "Look around the shore first and agree on route and return with the operator before boarding.",
+      "zh": "先看岸边景色，登船前和船家说好路线与返回时间。"
+    },
+    "entrance": {
+      "es": "Puerto San Juan, Suchitoto",
+      "en": "Puerto San Juan, Suchitoto",
+      "zh": "Puerto San Juan, Suchitoto"
+    },
+    "visitTip": {
+      "es": "Mira primero la orilla y acuerda ruta y regreso con el operador antes de embarcar.",
+      "en": "Look around the shore first and agree on route and return with the operator before boarding.",
+      "zh": "先看岸边景色，登船前和船家说好路线与返回时间。"
+    },
+    "relatedSlugs": [
+      "suchitoto",
+      "museo-alejandro-cotto",
+      "cascadas-los-tercios"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Dónde conviene hacer la primera parada?",
+        "answer": "Baja desde el casco urbano al embarcadero de Puerto San Juan."
+      },
+      "en": {
+        "question": "Where should I make the first stop?",
+        "answer": "Head down from the town center to the Puerto San Juan boat landing."
+      },
+      "zh": {
+        "question": "第一站适合停在哪里？",
+        "answer": "从老城下行到圣胡安港的登船处。"
+      }
+    }
+  },
+  {
+    "slug": "museo-alejandro-cotto",
+    "localName": "Museo Alejandro Cotto",
+    "name": {
+      "es": "Museo Alejandro Cotto",
+      "en": "Alejandro Cotto Museum",
+      "zh": "亚历杭德罗·科托博物馆"
+    },
+    "area": "Suchitoto, Cuscatlán",
+    "group": "daytrip",
+    "kind": "museum",
+    "minutes": "40–65",
+    "source": "https://elsalvador.travel/esp/sitio_turistico/museo-alejandro-cotto/",
+    "practicalSource": "https://elsalvador.travel/esp/sitio_turistico/museo-alejandro-cotto/",
+    "photo": "/nearby/museo-alejandro-cotto.webp",
+    "photoSource": "https://live.staticflickr.com/65535/54430973578_9653868585_b.jpg",
+    "description": {
+      "es": "La casa museo acerca al trabajo del cineasta y promotor cultural Alejandro Cotto.",
+      "en": "This house museum explores the work of filmmaker and cultural advocate Alejandro Cotto.",
+      "zh": "这座故居博物馆介绍电影人、文化推广者亚历杭德罗·科托的作品与经历。"
+    },
+    "arrival": {
+      "es": "Busca el museo por su nombre en Suchitoto y comienza por los espacios domésticos abiertos a la visita.",
+      "en": "Find the museum by name in Suchitoto and start with the domestic rooms open to visitors.",
+      "zh": "在苏奇托托按馆名导航，从对外开放的故居房间开始参观。"
+    },
+    "highlight": {
+      "es": "Fíjate en cómo se conservan objetos personales dentro de la casa.",
+      "en": "Look at how personal objects are displayed within the house.",
+      "zh": "留意馆内如何在居住空间里陈列个人物品。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Centro histórico de Suchitoto si quieres añadir otra parada.",
+      "en": "Continue to Suchitoto Historic Center if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去苏奇托托历史中心。"
+    },
+    "background": {
+      "es": "La casa museo acerca al trabajo del cineasta y promotor cultural Alejandro Cotto.",
+      "en": "This house museum explores the work of filmmaker and cultural advocate Alejandro Cotto.",
+      "zh": "这座故居博物馆介绍电影人、文化推广者亚历杭德罗·科托的作品与经历。"
+    },
+    "photoTip": {
+      "es": "Fíjate en cómo se conservan objetos personales dentro de la casa.",
+      "en": "Look at how personal objects are displayed within the house.",
+      "zh": "留意馆内如何在居住空间里陈列个人物品。"
+    },
+    "entrance": {
+      "es": "Museo Alejandro Cotto, Suchitoto, Cuscatlán",
+      "en": "Museo Alejandro Cotto, Suchitoto, Cuscatlán",
+      "zh": "Museo Alejandro Cotto, Suchitoto, Cuscatlán"
+    },
+    "visitTip": {
+      "es": "Fíjate en cómo se conservan objetos personales dentro de la casa.",
+      "en": "Look at how personal objects are displayed within the house.",
+      "zh": "留意馆内如何在居住空间里陈列个人物品。"
+    },
+    "relatedSlugs": [
+      "suchitoto",
+      "lago-suchitlan",
+      "cascadas-los-tercios"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Por dónde conviene empezar la visita?",
+        "answer": "Busca el museo por su nombre en Suchitoto y comienza por los espacios domésticos abiertos a la visita."
+      },
+      "en": {
+        "question": "Where should I start my visit?",
+        "answer": "Find the museum by name in Suchitoto and start with the domestic rooms open to visitors."
+      },
+      "zh": {
+        "question": "进馆后先看哪里？",
+        "answer": "在苏奇托托按馆名导航，从对外开放的故居房间开始参观。"
+      }
+    }
+  },
+  {
+    "slug": "parque-ecologico-de-cinquera",
+    "localName": "Parque Ecológico de Cinquera",
+    "name": {
+      "es": "Parque Ecológico de Cinquera",
+      "en": "Cinquera Ecological Park",
+      "zh": "辛克拉生态公园"
+    },
+    "area": "Cinquera, Cabañas",
+    "group": "daytrip",
+    "kind": "park",
+    "minutes": "90–150",
+    "source": "https://elsalvador.travel/esp/sitio_turistico/parque-ecologico-de-cinquera/",
+    "practicalSource": "https://elsalvador.travel/esp/sitio_turistico/parque-ecologico-de-cinquera/",
+    "photo": "/nearby/parque-ecologico-de-cinquera.webp",
+    "photoSource": "https://cdn-pro.elsalvador.com/wp-content/uploads/2025/11/turismo-Parque-Ecologico-Bosque-de-Cinquera-7.jpg",
+    "description": {
+      "es": "El bosque de Cinquera combina regeneración natural y memoria comunitaria.",
+      "en": "Cinquera’s forest combines natural regeneration with community history.",
+      "zh": "辛克拉的森林既能看到植被恢复，也保留了当地社区的历史记忆。"
+    },
+    "arrival": {
+      "es": "Ve desde el pueblo a la entrada del parque y pregunta por el circuito habilitado.",
+      "en": "Continue from town to the park entrance and ask which trail loop is open.",
+      "zh": "从镇区前往公园入口，先问清开放的步行环线。"
+    },
+    "highlight": {
+      "es": "Haz las paradas interpretativas antes de elegir si prolongas el tramo de bosque.",
+      "en": "Read the interpretation along the trail before extending your forest walk.",
+      "zh": "先走完有解说的路段，再决定是否继续深入林间。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Centro histórico de Suchitoto si quieres añadir otra parada.",
+      "en": "Continue to Suchitoto Historic Center if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去苏奇托托历史中心。"
+    },
+    "background": {
+      "es": "El bosque de Cinquera combina regeneración natural y memoria comunitaria.",
+      "en": "Cinquera’s forest combines natural regeneration with community history.",
+      "zh": "辛克拉的森林既能看到植被恢复，也保留了当地社区的历史记忆。"
+    },
+    "photoTip": {
+      "es": "Haz las paradas interpretativas antes de elegir si prolongas el tramo de bosque.",
+      "en": "Read the interpretation along the trail before extending your forest walk.",
+      "zh": "先走完有解说的路段，再决定是否继续深入林间。"
+    },
+    "entrance": {
+      "es": "Parque Ecológico de Cinquera, Cinquera, Cabañas",
+      "en": "Parque Ecológico de Cinquera, Cinquera, Cabañas",
+      "zh": "Parque Ecológico de Cinquera, Cinquera, Cabañas"
+    },
+    "visitTip": {
+      "es": "Haz las paradas interpretativas antes de elegir si prolongas el tramo de bosque.",
+      "en": "Read the interpretation along the trail before extending your forest walk.",
+      "zh": "先走完有解说的路段，再决定是否继续深入林间。"
+    },
+    "relatedSlugs": [
+      "suchitoto"
+    ],
+    "management": {
+      "es": "La Asociación de Reconstrucción y Desarrollo Municipal de Cinquera (ARDM) trabaja en la conservación y el turismo comunitario del bosque.",
+      "en": "The Cinquera Municipal Reconstruction and Development Association (ARDM) works on forest conservation and community tourism.",
+      "zh": "辛克拉市政重建与发展协会（ARDM）参与森林保护和社区旅游。"
+    },
+    "managementSource": "https://www.elsalvador.com/turismo/rutas-y-aventuras/bosque-de-cinquera-turismo-rural-el-salvador-destinos/1247731/2025/",
+    "hours": {
+      "es": "Todos los días de 8:00 a 16:00.",
+      "en": "Daily, 8 am to 4 pm.",
+      "zh": "每日 08:00 至 16:00。"
+    },
+    "fees": {
+      "es": "El acceso se publica desde US$1.50. Pregunta por el recorrido guiado al llegar.",
+      "en": "Admission is listed from US$1.50. Ask about guided walks at the entrance.",
+      "zh": "公布的入场费用从 1.50 美元起，到入口可询问向导路线。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Qué hago al llegar al parque?",
+        "answer": "Ve desde el pueblo a la entrada del parque y pregunta por el circuito habilitado."
+      },
+      "en": {
+        "question": "What should I do when I get to the park?",
+        "answer": "Continue from town to the park entrance and ask which trail loop is open."
+      },
+      "zh": {
+        "question": "到公园后先做什么？",
+        "answer": "从镇区前往公园入口，先问清开放的步行环线。"
+      }
+    }
+  },
+  {
+    "slug": "cerro-de-las-pavas",
+    "localName": "Cerro de Las Pavas",
+    "name": {
+      "es": "Cerro de Las Pavas",
+      "en": "Cerro de Las Pavas",
+      "zh": "拉斯帕瓦斯山"
+    },
+    "area": "Cojutepeque, Cuscatlán",
+    "group": "daytrip",
+    "kind": "outdoor",
+    "minutes": "45–80",
+    "source": "https://elsalvador.travel/esp/sitio_turistico/cerro-de-las-pavas/",
+    "practicalSource": "https://elsalvador.travel/esp/sitio_turistico/cerro-de-las-pavas/",
+    "photo": "/nearby/cerro-de-las-pavas.webp",
+    "photoSource": "https://i.ytimg.com/vi/WlLHa0wn4fk/maxresdefault.jpg",
+    "description": {
+      "es": "El cerro combina vistas sobre Cojutepeque y un lugar de devoción mariana.",
+      "en": "The hill pairs views over Cojutepeque with a place of Marian devotion.",
+      "zh": "山上可俯瞰科胡特佩克，也是当地敬奉圣母的地点。"
+    },
+    "arrival": {
+      "es": "Sube desde Cojutepeque hasta el acceso del cerro y ubica el área del santuario.",
+      "en": "Head up from Cojutepeque to the hill entrance and locate the shrine area.",
+      "zh": "从科胡特佩克上山，先找到圣所所在的位置。"
+    },
+    "highlight": {
+      "es": "Haz la parada panorámica después de pasar por el área de devoción.",
+      "en": "Pause for the panorama after passing through the devotional area.",
+      "zh": "看过敬拜区后，再到观景处停留。"
+    },
+    "nextStop": {
+      "es": "Vuelve al acceso por el itinerario señalizado.",
+      "en": "Return to the entrance along the marked route.",
+      "zh": "沿有标识的路线返回入口。"
+    },
+    "background": {
+      "es": "El cerro combina vistas sobre Cojutepeque y un lugar de devoción mariana.",
+      "en": "The hill pairs views over Cojutepeque with a place of Marian devotion.",
+      "zh": "山上可俯瞰科胡特佩克，也是当地敬奉圣母的地点。"
+    },
+    "photoTip": {
+      "es": "Haz la parada panorámica después de pasar por el área de devoción.",
+      "en": "Pause for the panorama after passing through the devotional area.",
+      "zh": "看过敬拜区后，再到观景处停留。"
+    },
+    "entrance": {
+      "es": "Cerro de Las Pavas, Cojutepeque, Cuscatlán",
+      "en": "Cerro de Las Pavas, Cojutepeque, Cuscatlán",
+      "zh": "Cerro de Las Pavas, Cojutepeque, Cuscatlán"
+    },
+    "visitTip": {
+      "es": "Haz la parada panorámica después de pasar por el área de devoción.",
+      "en": "Pause for the panorama after passing through the devotional area.",
+      "zh": "看过敬拜区后，再到观景处停留。"
+    },
+    "relatedSlugs": [],
+    "visitFaq": {
+      "es": {
+        "question": "¿Dónde conviene hacer la primera parada?",
+        "answer": "Sube desde Cojutepeque hasta el acceso del cerro y ubica el área del santuario."
+      },
+      "en": {
+        "question": "Where should I make the first stop?",
+        "answer": "Head up from Cojutepeque to the hill entrance and locate the shrine area."
+      },
+      "zh": {
+        "question": "第一站适合停在哪里？",
+        "answer": "从科胡特佩克上山，先找到圣所所在的位置。"
+      }
+    }
+  },
+  {
+    "slug": "parque-recreativo-amapulapa",
+    "localName": "Parque Recreativo Amapulapa",
+    "name": {
+      "es": "Parque Recreativo Amapulapa",
+      "en": "Amapulapa Recreational Park",
+      "zh": "阿马普拉帕休闲公园"
+    },
+    "area": "San Vicente",
+    "group": "daytrip",
+    "kind": "park",
+    "minutes": "90–150",
+    "source": "https://elsalvador.travel/esp/parque-recreativo-amapulapa/",
+    "practicalSource": "https://elsalvador.travel/esp/parque-recreativo-amapulapa/",
+    "photo": "/nearby/parque-recreativo-amapulapa.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/Amapulapa-1.jpg",
+    "description": {
+      "es": "Las piscinas de agua natural y el tobogán concentran la visita familiar.",
+      "en": "Natural-water pools and a slide are the main draws for families.",
+      "zh": "天然水泳池和滑道是亲子游的主要看点。"
+    },
+    "arrival": {
+      "es": "Entra por el parque de San Vicente y mira la distribución de las piscinas de niños y adultos.",
+      "en": "Enter at the San Vicente park and locate the separate children’s and adult pools.",
+      "zh": "到圣维森特的园区入口后，先认清儿童池和成人池的位置。"
+    },
+    "highlight": {
+      "es": "Elige un área de descanso desde la que tu grupo pueda reunirse entre baños.",
+      "en": "Choose a resting area where your group can meet between swims.",
+      "zh": "选一个方便同行者在两次下水之间集合的休息处。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Centro histórico de San Vicente si quieres añadir otra parada.",
+      "en": "Continue to San Vicente Historic Center if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去圣维森特历史中心。"
+    },
+    "background": {
+      "es": "Los nacimientos de agua afloran en terreno volcánico. Busca la sombra de los amates al pasar de una piscina a otra.",
+      "en": "The springs emerge from volcanic ground. Look for the shade of amate trees as you move between pools.",
+      "zh": "泉水从火山地带涌出。往返各个泳池时，可以在大榕树的树荫下停一停。"
+    },
+    "photoTip": {
+      "es": "Elige un área de descanso desde la que tu grupo pueda reunirse entre baños.",
+      "en": "Choose a resting area where your group can meet between swims.",
+      "zh": "选一个方便同行者在两次下水之间集合的休息处。"
+    },
+    "entrance": {
+      "es": "Parque Recreativo Amapulapa, San Vicente",
+      "en": "Parque Recreativo Amapulapa, San Vicente",
+      "zh": "Parque Recreativo Amapulapa, San Vicente"
+    },
+    "visitTip": {
+      "es": "Elige un área de descanso desde la que tu grupo pueda reunirse entre baños.",
+      "en": "Choose a resting area where your group can meet between swims.",
+      "zh": "选一个方便同行者在两次下水之间集合的休息处。"
+    },
+    "relatedSlugs": [
+      "centro-historico-de-san-vicente",
+      "parque-recreativo-laguna-de-apastepeque",
+      "terminal-turistica-de-san-sebastian"
+    ],
+    "management": {
+      "es": "Instituto Salvadoreño de Turismo (ISTU).",
+      "en": "Salvadoran Tourism Institute (ISTU).",
+      "zh": "萨尔瓦多旅游研究所（ISTU）。"
+    },
+    "managementSource": "https://istu.gob.sv/",
+    "hours": {
+      "es": "Todos los días de 8:00 a 16:00.",
+      "en": "Daily, 8 am to 4 pm.",
+      "zh": "每日 08:00 至 16:00。"
+    },
+    "fees": {
+      "es": "US$1.50 para nacionales y US$3 para extranjeros.",
+      "en": "US$1.50 for Salvadorans and US$3 for international visitors.",
+      "zh": "萨尔瓦多游客 1.50 美元，外国游客 3 美元。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Qué hago al llegar al parque?",
+        "answer": "Entra por el parque de San Vicente y mira la distribución de las piscinas de niños y adultos."
+      },
+      "en": {
+        "question": "What should I do when I get to the park?",
+        "answer": "Enter at the San Vicente park and locate the separate children’s and adult pools."
+      },
+      "zh": {
+        "question": "到公园后先做什么？",
+        "answer": "到圣维森特的园区入口后，先认清儿童池和成人池的位置。"
+      }
+    }
+  },
+  {
+    "slug": "centro-historico-de-san-vicente",
+    "localName": "Centro histórico de San Vicente",
+    "name": {
+      "es": "Centro histórico de San Vicente",
+      "en": "San Vicente Historic Center",
+      "zh": "圣维森特历史中心"
+    },
+    "area": "San Vicente",
+    "group": "daytrip",
+    "kind": "town",
+    "minutes": "50–90",
+    "source": "https://elsalvador.travel/esp/centro-historico-de-san-vicente/",
+    "practicalSource": "https://elsalvador.travel/esp/centro-historico-de-san-vicente/",
+    "photo": "/nearby/centro-historico-de-san-vicente.webp",
+    "photoSource": "https://media.licdn.com/dms/image/v2/D4E22AQG4fOwqVnRJQQ/feedshare-shrink_800/B4EZve0KblHIAg-/0/1768969775643?e=2147483647&t=pPxGXEvi7dcOBaawleb5b0upVegbrFbhYBk_PhIsVjs&v=beta",
+    "description": {
+      "es": "La torre y las iglesias del casco histórico orientan el paseo por el centro.",
+      "en": "The tower and churches give this walk through the historic center its bearings.",
+      "zh": "沿老城步行时，可以用钟塔和几座教堂辨认方向。"
+    },
+    "arrival": {
+      "es": "Empieza junto a la torre en el parque central y sigue hacia El Pilar.",
+      "en": "Start by the tower in the central park and walk toward El Pilar.",
+      "zh": "从中央公园的钟塔旁出发，再往埃尔皮拉尔教堂走。"
+    },
+    "highlight": {
+      "es": "Encuadra la torre desde la plaza antes de seguir por las calles del centro.",
+      "en": "Frame the tower from the square before continuing through the downtown streets.",
+      "zh": "先从广场拍钟塔，再继续走老城街道。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Parque Recreativo Amapulapa si quieres añadir otra parada.",
+      "en": "Continue to Amapulapa Recreational Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去阿马普拉帕休闲公园。"
+    },
+    "background": {
+      "es": "La torre y las iglesias del casco histórico orientan el paseo por el centro.",
+      "en": "The tower and churches give this walk through the historic center its bearings.",
+      "zh": "沿老城步行时，可以用钟塔和几座教堂辨认方向。"
+    },
+    "photoTip": {
+      "es": "Encuadra la torre desde la plaza antes de seguir por las calles del centro.",
+      "en": "Frame the tower from the square before continuing through the downtown streets.",
+      "zh": "先从广场拍钟塔，再继续走老城街道。"
+    },
+    "entrance": {
+      "es": "Centro histórico de San Vicente, San Vicente",
+      "en": "Centro histórico de San Vicente, San Vicente",
+      "zh": "Centro histórico de San Vicente, San Vicente"
+    },
+    "visitTip": {
+      "es": "Encuadra la torre desde la plaza antes de seguir por las calles del centro.",
+      "en": "Frame the tower from the square before continuing through the downtown streets.",
+      "zh": "先从广场拍钟塔，再继续走老城街道。"
+    },
+    "relatedSlugs": [
+      "parque-recreativo-amapulapa",
+      "parque-recreativo-laguna-de-apastepeque",
+      "terminal-turistica-de-san-sebastian"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Dónde empiezo a caminar?",
+        "answer": "Empieza junto a la torre en el parque central y sigue hacia El Pilar."
+      },
+      "en": {
+        "question": "Where should I start walking?",
+        "answer": "Start by the tower in the central park and walk toward El Pilar."
+      },
+      "zh": {
+        "question": "步行游览从哪里出发？",
+        "answer": "从中央公园的钟塔旁出发，再往埃尔皮拉尔教堂走。"
+      }
+    }
+  },
+  {
+    "slug": "parque-recreativo-laguna-de-apastepeque",
+    "localName": "Parque Recreativo Laguna de Apastepeque",
+    "name": {
+      "es": "Parque Recreativo Laguna de Apastepeque",
+      "en": "Apastepeque Lagoon Recreational Park",
+      "zh": "阿帕斯特佩克潟湖休闲公园"
+    },
+    "area": "Santa Clara, San Vicente",
+    "group": "daytrip",
+    "kind": "park",
+    "minutes": "60–100",
+    "source": "https://elsalvador.travel/esp/parque-recreativo-laguna-de-apastepeque/",
+    "practicalSource": "https://elsalvador.travel/esp/parque-recreativo-laguna-de-apastepeque/",
+    "photo": "/nearby/parque-recreativo-laguna-de-apastepeque.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/Apastepeque3.jpg",
+    "description": {
+      "es": "El parque abre una vista a la laguna de origen volcánico.",
+      "en": "The park opens onto a lagoon of volcanic origin.",
+      "zh": "园区面向火山地貌形成的湖泊。"
+    },
+    "arrival": {
+      "es": "Busca el parque recreativo por su nombre para llegar al acceso de visitantes de la laguna.",
+      "en": "Search for the recreation park by name to reach the lagoon’s visitor entrance.",
+      "zh": "用休闲公园的全名导航，抵达湖泊的游客入口。"
+    },
+    "highlight": {
+      "es": "Toma primero la vista amplia del agua y recorre después las áreas recreativas habilitadas.",
+      "en": "Take in the open view of the water first, then explore the recreation areas in use.",
+      "zh": "先看开阔湖面，再走访开放的休闲区。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Centro histórico de San Vicente si quieres añadir otra parada.",
+      "en": "Continue to San Vicente Historic Center if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去圣维森特历史中心。"
+    },
+    "background": {
+      "es": "El parque abre una vista a la laguna de origen volcánico.",
+      "en": "The park opens onto a lagoon of volcanic origin.",
+      "zh": "园区面向火山地貌形成的湖泊。"
+    },
+    "photoTip": {
+      "es": "Toma primero la vista amplia del agua y recorre después las áreas recreativas habilitadas.",
+      "en": "Take in the open view of the water first, then explore the recreation areas in use.",
+      "zh": "先看开阔湖面，再走访开放的休闲区。"
+    },
+    "entrance": {
+      "es": "Parque Recreativo Laguna de Apastepeque, Santa Clara, San Vicente",
+      "en": "Parque Recreativo Laguna de Apastepeque, Santa Clara, San Vicente",
+      "zh": "Parque Recreativo Laguna de Apastepeque, Santa Clara, San Vicente"
+    },
+    "visitTip": {
+      "es": "Toma primero la vista amplia del agua y recorre después las áreas recreativas habilitadas.",
+      "en": "Take in the open view of the water first, then explore the recreation areas in use.",
+      "zh": "先看开阔湖面，再走访开放的休闲区。"
+    },
+    "relatedSlugs": [
+      "centro-historico-de-san-vicente",
+      "parque-recreativo-amapulapa",
+      "terminal-turistica-de-san-sebastian"
+    ],
+    "management": {
+      "es": "Instituto Salvadoreño de Turismo (ISTU).",
+      "en": "Salvadoran Tourism Institute (ISTU).",
+      "zh": "萨尔瓦多旅游研究所（ISTU）。"
+    },
+    "managementSource": "https://istu.gob.sv/",
+    "hours": {
+      "es": "Todos los días de 8:00 a 16:00.",
+      "en": "Daily, 8 am to 4 pm.",
+      "zh": "每日 08:00 至 16:00。"
+    },
+    "fees": {
+      "es": "Entrada para extranjeros US$3. Estacionamiento US$1 para vehículos livianos y US$2 para pesados.",
+      "en": "International admission US$3. Parking US$1 for light vehicles and US$2 for heavy vehicles.",
+      "zh": "外国游客 3 美元。轻型车辆停车 1 美元，重型车辆 2 美元。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Qué hago al llegar al parque?",
+        "answer": "Busca el parque recreativo por su nombre para llegar al acceso de visitantes de la laguna."
+      },
+      "en": {
+        "question": "What should I do when I get to the park?",
+        "answer": "Search for the recreation park by name to reach the lagoon’s visitor entrance."
+      },
+      "zh": {
+        "question": "到公园后先做什么？",
+        "answer": "用休闲公园的全名导航，抵达湖泊的游客入口。"
+      }
+    }
+  },
+  {
+    "slug": "terminal-turistica-de-san-sebastian",
+    "localName": "Terminal Turística de San Sebastián",
+    "name": {
+      "es": "Terminal Turística de San Sebastián",
+      "en": "San Sebastián Tourist Terminal",
+      "zh": "圣塞瓦斯蒂安旅游中心"
+    },
+    "area": "San Sebastián, San Vicente",
+    "group": "daytrip",
+    "kind": "culture",
+    "minutes": "30–60",
+    "source": "https://elsalvador.travel/esp/sitio_turistico/terminal-turistica-de-san-sebastian/",
+    "practicalSource": "https://elsalvador.travel/esp/sitio_turistico/terminal-turistica-de-san-sebastian/",
+    "photo": "/nearby/terminal-turistica-de-san-sebastian.webp",
+    "photoSource": "https://ecomayan-blog.com/assets/imgs/galeria/sansebastian/foto5.jpg",
+    "description": {
+      "es": "La terminal sirve como punto de orientación en un pueblo reconocido por sus textiles de telar.",
+      "en": "The terminal is an orientation point in a town known for loom-woven textiles.",
+      "zh": "这里是认识圣塞瓦斯蒂安的起点，小镇以手织纺织品闻名。"
+    },
+    "arrival": {
+      "es": "Busca la terminal turística dentro de San Sebastián y pregunta por los talleres antes de salir a pie.",
+      "en": "Find the tourist terminal in San Sebastián and ask about weaving workshops before setting out on foot.",
+      "zh": "到圣塞瓦斯蒂安旅游中心后，先问清织布工坊的位置再步行过去。"
+    },
+    "highlight": {
+      "es": "Busca diseños y tipos de tejido antes de elegir a qué taller dedicar más tiempo.",
+      "en": "Compare patterns and weaves before choosing a workshop for a longer stop.",
+      "zh": "先看各式纹样与织法，再选一家工坊慢慢看。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Centro histórico de San Vicente si quieres añadir otra parada.",
+      "en": "Continue to San Vicente Historic Center if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去圣维森特历史中心。"
+    },
+    "background": {
+      "es": "La terminal sirve como punto de orientación en un pueblo reconocido por sus textiles de telar.",
+      "en": "The terminal is an orientation point in a town known for loom-woven textiles.",
+      "zh": "这里是认识圣塞瓦斯蒂安的起点，小镇以手织纺织品闻名。"
+    },
+    "photoTip": {
+      "es": "Busca diseños y tipos de tejido antes de elegir a qué taller dedicar más tiempo.",
+      "en": "Compare patterns and weaves before choosing a workshop for a longer stop.",
+      "zh": "先看各式纹样与织法，再选一家工坊慢慢看。"
+    },
+    "entrance": {
+      "es": "Terminal Turística de San Sebastián, San Sebastián, San Vicente",
+      "en": "Terminal Turística de San Sebastián, San Sebastián, San Vicente",
+      "zh": "Terminal Turística de San Sebastián, San Sebastián, San Vicente"
+    },
+    "visitTip": {
+      "es": "Busca diseños y tipos de tejido antes de elegir a qué taller dedicar más tiempo.",
+      "en": "Compare patterns and weaves before choosing a workshop for a longer stop.",
+      "zh": "先看各式纹样与织法，再选一家工坊慢慢看。"
+    },
+    "relatedSlugs": [
+      "centro-historico-de-san-vicente",
+      "parque-recreativo-amapulapa",
+      "parque-recreativo-laguna-de-apastepeque"
+    ],
+    "management": {
+      "es": "Instituto Salvadoreño de Turismo (ISTU).",
+      "en": "Salvadoran Tourism Institute (ISTU).",
+      "zh": "萨尔瓦多旅游研究所（ISTU）。"
+    },
+    "managementSource": "https://istu.gob.sv/",
+    "visitFaq": {
+      "es": {
+        "question": "¿Por dónde conviene empezar la visita?",
+        "answer": "Busca la terminal turística dentro de San Sebastián y pregunta por los talleres antes de salir a pie."
+      },
+      "en": {
+        "question": "Where should I start my visit?",
+        "answer": "Find the tourist terminal in San Sebastián and ask about weaving workshops before setting out on foot."
+      },
+      "zh": {
+        "question": "到了以后先看哪里？",
+        "answer": "到圣塞瓦斯蒂安旅游中心后，先问清织布工坊的位置再步行过去。"
+      }
+    }
+  },
+  {
+    "slug": "parque-recreativo-cerro-verde",
+    "localName": "Parque Recreativo Cerro Verde",
+    "name": {
+      "es": "Parque Recreativo Cerro Verde",
+      "en": "Cerro Verde Recreational Park",
+      "zh": "塞罗韦尔德休闲公园"
+    },
+    "area": "Santa Ana",
+    "group": "daytrip",
+    "kind": "park",
+    "minutes": "60–120",
+    "source": "https://elsalvador.travel/esp/parque-recreativo-cerro-verde/",
+    "practicalSource": "https://elsalvador.travel/esp/parque-recreativo-cerro-verde/",
+    "photo": "/nearby/parque-recreativo-cerro-verde.webp",
+    "photoSource": "https://i0.wp.com/svelsalvador.com/wp-content/uploads/2023/10/Visita-los-miradores-del-Parque-Nacional-Cerro-Verde.jpg?resize=1200%2C900&ssl=1",
+    "description": {
+      "es": "Los senderos arbolados y miradores muestran el paisaje de los volcanes de Santa Ana e Izalco.",
+      "en": "Wooded trails and lookouts reveal the landscape around the Santa Ana and Izalco volcanoes.",
+      "zh": "沿林间步道到观景台，可以看圣安娜火山和伊萨尔科火山一带。"
+    },
+    "arrival": {
+      "es": "Sube al acceso del parque Cerro Verde y empieza por el circuito corto señalizado.",
+      "en": "Go up to the Cerro Verde park entrance and begin with the marked short loop.",
+      "zh": "开到塞罗韦尔德公园入口，从有标识的短环线走起。"
+    },
+    "highlight": {
+      "es": "Si se abre el cielo, aprovecha el mirador hacia Izalco antes de seguir caminando.",
+      "en": "If the sky clears, use the Izalco lookout before continuing the walk.",
+      "zh": "云层散开时，先去面向伊萨尔科火山的观景台，再继续走。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Volcán de Santa Ana, Ilamatepec si quieres añadir otra parada.",
+      "en": "Continue to Santa Ana Volcano, Ilamatepec if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去圣安娜火山。"
+    },
+    "background": {
+      "es": "Los senderos arbolados y miradores muestran el paisaje de los volcanes de Santa Ana e Izalco.",
+      "en": "Wooded trails and lookouts reveal the landscape around the Santa Ana and Izalco volcanoes.",
+      "zh": "沿林间步道到观景台，可以看圣安娜火山和伊萨尔科火山一带。"
+    },
+    "photoTip": {
+      "es": "Si se abre el cielo, aprovecha el mirador hacia Izalco antes de seguir caminando.",
+      "en": "If the sky clears, use the Izalco lookout before continuing the walk.",
+      "zh": "云层散开时，先去面向伊萨尔科火山的观景台，再继续走。"
+    },
+    "entrance": {
+      "es": "Parque Recreativo Cerro Verde, Santa Ana",
+      "en": "Parque Recreativo Cerro Verde, Santa Ana",
+      "zh": "Parque Recreativo Cerro Verde, Santa Ana"
+    },
+    "visitTip": {
+      "es": "Si se abre el cielo, aprovecha el mirador hacia Izalco antes de seguir caminando.",
+      "en": "If the sky clears, use the Izalco lookout before continuing the walk.",
+      "zh": "云层散开时，先去面向伊萨尔科火山的观景台，再继续走。"
+    },
+    "relatedSlugs": [
+      "volcan-de-santa-ana-ilamatepec",
+      "lago-de-coatepeque",
+      "parque-recreativo-atecozol"
+    ],
+    "management": {
+      "es": "Instituto Salvadoreño de Turismo (ISTU).",
+      "en": "Salvadoran Tourism Institute (ISTU).",
+      "zh": "萨尔瓦多旅游研究所（ISTU）。"
+    },
+    "managementSource": "https://istu.gob.sv/",
+    "hours": {
+      "es": "Todos los días de 8:00 a 20:00. Las caminatas a los otros volcanes tienen salidas propias.",
+      "en": "Daily, 8 am to 8 pm. Hikes to the other volcanoes have separate departure times.",
+      "zh": "每日 08:00 至 20:00。前往其他火山的徒步团另有发团时段。"
+    },
+    "fees": {
+      "es": "US$1.50 para nacionales y US$3 para extranjeros.",
+      "en": "US$1.50 for Salvadorans and US$3 for international visitors.",
+      "zh": "萨尔瓦多游客 1.50 美元，外国游客 3 美元。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Qué hago al llegar al parque?",
+        "answer": "Sube al acceso del parque Cerro Verde y empieza por el circuito corto señalizado."
+      },
+      "en": {
+        "question": "What should I do when I get to the park?",
+        "answer": "Go up to the Cerro Verde park entrance and begin with the marked short loop."
+      },
+      "zh": {
+        "question": "到公园后先做什么？",
+        "answer": "开到塞罗韦尔德公园入口，从有标识的短环线走起。"
+      }
+    }
+  },
+  {
+    "slug": "volcan-de-santa-ana-ilamatepec",
+    "localName": "Volcán de Santa Ana, Ilamatepec",
+    "name": {
+      "es": "Volcán de Santa Ana, Ilamatepec",
+      "en": "Santa Ana Volcano, Ilamatepec",
+      "zh": "圣安娜火山"
+    },
+    "area": "Santa Ana",
+    "group": "daytrip",
+    "kind": "outdoor",
+    "minutes": "180–240",
+    "source": "https://elsalvador.travel/esp/volcan-de-santa-ana-ilamatepec/",
+    "practicalSource": "https://elsalvador.travel/esp/volcan-de-santa-ana-ilamatepec/",
+    "photo": "/nearby/volcan-de-santa-ana-ilamatepec.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/santa-ana04.jpg",
+    "description": {
+      "es": "La subida culmina en el borde autorizado sobre la laguna del cráter.",
+      "en": "The climb ends at the authorized viewpoint above the crater lake.",
+      "zh": "沿登山线可到火山口的指定观景区，俯瞰火口湖。"
+    },
+    "arrival": {
+      "es": "Dirígete al punto de salida del ascenso y sigue el horario y las indicaciones de los guías del sendero.",
+      "en": "Head for the ascent meeting point and follow the trail guides’ departure times and directions.",
+      "zh": "到登山集合点后，按向导的出发时间和路线指引上山。"
+    },
+    "highlight": {
+      "es": "Ajusta el ritmo en los tramos expuestos y fotografía el cráter desde la zona delimitada.",
+      "en": "Pace yourself on open sections and photograph the crater from the marked area.",
+      "zh": "在无遮蔽路段放慢脚步，在标定区域内拍火山口。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Parque Recreativo Cerro Verde si quieres añadir otra parada.",
+      "en": "Continue to Cerro Verde Recreational Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去塞罗韦尔德休闲公园。"
+    },
+    "background": {
+      "es": "Ilamatepec alcanza los 2,381 m y forma parte del Complejo Los Volcanes. El viento y la nubosidad se sienten más al salir del bosque.",
+      "en": "Ilamatepec reaches 2,381 m and is part of the Los Volcanes complex. Wind and cloud become more noticeable after you leave the forest.",
+      "zh": "伊拉马特佩克海拔 2,381 米，属于火山群保护区。走出林带后，风和云雾会更明显。"
+    },
+    "photoTip": {
+      "es": "Ajusta el ritmo en los tramos expuestos y fotografía el cráter desde la zona delimitada.",
+      "en": "Pace yourself on open sections and photograph the crater from the marked area.",
+      "zh": "在无遮蔽路段放慢脚步，在标定区域内拍火山口。"
+    },
+    "entrance": {
+      "es": "Volcán de Santa Ana, Ilamatepec, Santa Ana",
+      "en": "Volcán de Santa Ana, Ilamatepec, Santa Ana",
+      "zh": "Volcán de Santa Ana, Ilamatepec, Santa Ana"
+    },
+    "visitTip": {
+      "es": "Ajusta el ritmo en los tramos expuestos y fotografía el cráter desde la zona delimitada.",
+      "en": "Pace yourself on open sections and photograph the crater from the marked area.",
+      "zh": "在无遮蔽路段放慢脚步，在标定区域内拍火山口。"
+    },
+    "relatedSlugs": [
+      "parque-recreativo-cerro-verde",
+      "lago-de-coatepeque"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Dónde conviene hacer la primera parada?",
+        "answer": "Dirígete al punto de salida del ascenso y sigue el horario y las indicaciones de los guías del sendero."
+      },
+      "en": {
+        "question": "Where should I make the first stop?",
+        "answer": "Head for the ascent meeting point and follow the trail guides’ departure times and directions."
+      },
+      "zh": {
+        "question": "第一站适合停在哪里？",
+        "answer": "到登山集合点后，按向导的出发时间和路线指引上山。"
+      }
+    }
+  },
+  {
+    "slug": "lago-de-coatepeque",
+    "localName": "Lago de Coatepeque",
+    "name": {
+      "es": "Lago de Coatepeque",
+      "en": "Lake Coatepeque",
+      "zh": "科阿特佩克湖"
+    },
+    "area": "El Congo, Santa Ana",
+    "group": "daytrip",
+    "kind": "outdoor",
+    "minutes": "90–150",
+    "source": "https://elsalvador.travel/esp/lago-de-coatepeque/",
+    "practicalSource": "https://elsalvador.travel/esp/lago-de-coatepeque/",
+    "photo": "/nearby/lago-de-coatepeque.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/lagocoatepeque-01.jpg",
+    "description": {
+      "es": "Los miradores muestran la forma de la caldera y los accesos de ribera acercan al agua.",
+      "en": "Lookouts reveal the caldera shape, while shore access brings you down to the water.",
+      "zh": "从高处能看见破火山口的轮廓，从湖滨入口可走近水边。"
+    },
+    "arrival": {
+      "es": "Elige un mirador o un acceso de ribera concreto antes de bajar desde El Congo.",
+      "en": "Pick a specific viewpoint or shore access before driving down from El Congo.",
+      "zh": "从埃尔孔戈下坡前，先选定要去的观景台或湖滨入口。"
+    },
+    "highlight": {
+      "es": "Toma la panorámica desde arriba antes de continuar a la orilla.",
+      "en": "Take the panorama from above before continuing to the shore.",
+      "zh": "先从高处拍全景，再下到湖边。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Parque Recreativo Cerro Verde si quieres añadir otra parada.",
+      "en": "Continue to Cerro Verde Recreational Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去塞罗韦尔德休闲公园。"
+    },
+    "background": {
+      "es": "Los miradores muestran la forma de la caldera y los accesos de ribera acercan al agua.",
+      "en": "Lookouts reveal the caldera shape, while shore access brings you down to the water.",
+      "zh": "从高处能看见破火山口的轮廓，从湖滨入口可走近水边。"
+    },
+    "photoTip": {
+      "es": "Toma la panorámica desde arriba antes de continuar a la orilla.",
+      "en": "Take the panorama from above before continuing to the shore.",
+      "zh": "先从高处拍全景，再下到湖边。"
+    },
+    "entrance": {
+      "es": "Lago de Coatepeque, El Congo, Santa Ana",
+      "en": "Lago de Coatepeque, El Congo, Santa Ana",
+      "zh": "Lago de Coatepeque, El Congo, Santa Ana"
+    },
+    "visitTip": {
+      "es": "Toma la panorámica desde arriba antes de continuar a la orilla.",
+      "en": "Take the panorama from above before continuing to the shore.",
+      "zh": "先从高处拍全景，再下到湖边。"
+    },
+    "relatedSlugs": [
+      "parque-recreativo-cerro-verde",
+      "volcan-de-santa-ana-ilamatepec"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Dónde conviene hacer la primera parada?",
+        "answer": "Elige un mirador o un acceso de ribera concreto antes de bajar desde El Congo."
+      },
+      "en": {
+        "question": "Where should I make the first stop?",
+        "answer": "Pick a specific viewpoint or shore access before driving down from El Congo."
+      },
+      "zh": {
+        "question": "第一站适合停在哪里？",
+        "answer": "从埃尔孔戈下坡前，先选定要去的观景台或湖滨入口。"
+      }
+    }
+  },
+  {
+    "slug": "parque-arqueologico-el-tazumal",
+    "localName": "Parque Arqueológico Tazumal",
+    "name": {
+      "es": "Parque Arqueológico Tazumal",
+      "en": "Tazumal Archaeological Park",
+      "zh": "塔苏马尔考古公园"
+    },
+    "area": "Chalchuapa, Santa Ana",
+    "group": "daytrip",
+    "kind": "culture",
+    "minutes": "60–90",
+    "source": "https://elsalvador.travel/esp/parque-arqueologico-el-tazumal/",
+    "practicalSource": "https://elsalvador.travel/esp/parque-arqueologico-el-tazumal/",
+    "photo": "/nearby/parque-arqueologico-el-tazumal.webp",
+    "photoSource": "https://www.surfcityshuttleelsalvador.com/upload/publicaciones/portada/6850eaccc7ef2.jpg",
+    "description": {
+      "es": "La estructura monumental permite leer la escala del antiguo conjunto de Chalchuapa.",
+      "en": "The monumental structure shows the scale of ancient Chalchuapa.",
+      "zh": "高大的台基让人看出古代查尔丘阿帕建筑群的规模。"
+    },
+    "arrival": {
+      "es": "Entra por la taquilla de Tazumal en Chalchuapa y usa los caminos alrededor de las estructuras.",
+      "en": "Enter at the Tazumal ticket office in Chalchuapa and follow the paths around the structures.",
+      "zh": "从查尔丘阿帕的塔苏马尔售票入口入内，沿遗迹四周步道参观。"
+    },
+    "highlight": {
+      "es": "Mira la plataforma desde dos lados antes de pasar a la exposición del sitio.",
+      "en": "View the platform from two sides before moving to the site exhibition.",
+      "zh": "从两个方向观察台基，再去看遗址展览。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Parque Arqueológico Casa Blanca si quieres añadir otra parada.",
+      "en": "Continue to Casa Blanca Archaeological Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去卡萨布兰卡考古公园。"
+    },
+    "background": {
+      "es": "Las etapas de construcción de la estructura principal ayudan a entender por qué el conjunto tiene plataformas superpuestas.",
+      "en": "The construction phases of the main structure explain the site’s overlapping platforms.",
+      "zh": "主建筑经历过多次扩建，从侧面可以看出多层台基叠加的关系。"
+    },
+    "photoTip": {
+      "es": "Mira la plataforma desde dos lados antes de pasar a la exposición del sitio.",
+      "en": "View the platform from two sides before moving to the site exhibition.",
+      "zh": "从两个方向观察台基，再去看遗址展览。"
+    },
+    "entrance": {
+      "es": "Parque Arqueológico Tazumal, Chalchuapa, Santa Ana",
+      "en": "Parque Arqueológico Tazumal, Chalchuapa, Santa Ana",
+      "zh": "Parque Arqueológico Tazumal, Chalchuapa, Santa Ana"
+    },
+    "visitTip": {
+      "es": "Mira la plataforma desde dos lados antes de pasar a la exposición del sitio.",
+      "en": "View the platform from two sides before moving to the site exhibition.",
+      "zh": "从两个方向观察台基，再去看遗址展览。"
+    },
+    "relatedSlugs": [
+      "parque-arqueologico-casa-blanca",
+      "centro-historico-de-santa-ana",
+      "parque-recreativo-sihuatehuacan"
+    ],
+    "management": {
+      "es": "Ministerio de Cultura de El Salvador.",
+      "en": "Ministry of Culture of El Salvador.",
+      "zh": "萨尔瓦多文化部。"
+    },
+    "managementSource": "https://www.cultura.gob.sv/patrimonio-e-historia-en-museos-y-parques-arqueologicos-nacionales/",
+    "hours": {
+      "es": "El Salvador Travel publica de 9:00 a 16:00. Consulta el calendario del Ministerio de Cultura antes de salir.",
+      "en": "El Salvador Travel lists 9 am to 4 pm. Check the Ministry of Culture calendar before leaving.",
+      "zh": "萨尔瓦多旅游局列出的时段为 09:00 至 16:00。出发前可查看文化部公告。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Por dónde conviene empezar la visita?",
+        "answer": "Entra por la taquilla de Tazumal en Chalchuapa y usa los caminos alrededor de las estructuras."
+      },
+      "en": {
+        "question": "Where should I start my visit?",
+        "answer": "Enter at the Tazumal ticket office in Chalchuapa and follow the paths around the structures."
+      },
+      "zh": {
+        "question": "到了以后先看哪里？",
+        "answer": "从查尔丘阿帕的塔苏马尔售票入口入内，沿遗迹四周步道参观。"
+      }
+    }
+  },
+  {
+    "slug": "parque-arqueologico-casa-blanca",
+    "localName": "Parque Arqueológico Casa Blanca",
+    "name": {
+      "es": "Parque Arqueológico Casa Blanca",
+      "en": "Casa Blanca Archaeological Park",
+      "zh": "卡萨布兰卡考古公园"
+    },
+    "area": "Chalchuapa, Santa Ana",
+    "group": "daytrip",
+    "kind": "culture",
+    "minutes": "50–80",
+    "source": "https://elsalvador.travel/esp/parque-arqueologico-casa-blanca/",
+    "practicalSource": "https://elsalvador.travel/esp/parque-arqueologico-casa-blanca/",
+    "photo": "/nearby/parque-arqueologico-casa-blanca.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/casablanca-01.jpg",
+    "description": {
+      "es": "Los montículos y el museo dan otra perspectiva del pasado prehispánico de Chalchuapa.",
+      "en": "Mounds and the museum offer another view of Chalchuapa’s pre-Hispanic past.",
+      "zh": "遗址土丘与馆内陈列呈现查尔丘阿帕前西班牙时期的历史。"
+    },
+    "arrival": {
+      "es": "Busca la taquilla de Casa Blanca y empieza por la explicación del conjunto arqueológico.",
+      "en": "Find the Casa Blanca ticket office and start with the site interpretation.",
+      "zh": "到卡萨布兰卡售票处入园，先看遗址整体介绍。"
+    },
+    "highlight": {
+      "es": "Sigue el sendero para comparar las formas de los montículos con lo que viste en el museo.",
+      "en": "Follow the path to compare the mounds with what you saw in the museum.",
+      "zh": "沿步道观察土丘形状，与馆内展示对照着看。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Parque Arqueológico Tazumal si quieres añadir otra parada.",
+      "en": "Continue to Tazumal Archaeological Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去塔苏马尔考古公园。"
+    },
+    "background": {
+      "es": "En la ventana arqueológica se distingue la capa de ceniza de Ilopango. El taller de añil ofrece otro punto de comparación con el museo.",
+      "en": "The archaeological window reveals the Ilopango ash layer. The indigo workshop offers a second stop alongside the museum.",
+      "zh": "遗址剖面可以看到伊洛潘戈火山留下的灰层。看过博物馆后，也可留意靛蓝染织工坊。"
+    },
+    "photoTip": {
+      "es": "Sigue el sendero para comparar las formas de los montículos con lo que viste en el museo.",
+      "en": "Follow the path to compare the mounds with what you saw in the museum.",
+      "zh": "沿步道观察土丘形状，与馆内展示对照着看。"
+    },
+    "entrance": {
+      "es": "Parque Arqueológico Casa Blanca, Chalchuapa, Santa Ana",
+      "en": "Parque Arqueológico Casa Blanca, Chalchuapa, Santa Ana",
+      "zh": "Parque Arqueológico Casa Blanca, Chalchuapa, Santa Ana"
+    },
+    "visitTip": {
+      "es": "Sigue el sendero para comparar las formas de los montículos con lo que viste en el museo.",
+      "en": "Follow the path to compare the mounds with what you saw in the museum.",
+      "zh": "沿步道观察土丘形状，与馆内展示对照着看。"
+    },
+    "relatedSlugs": [
+      "parque-arqueologico-el-tazumal",
+      "centro-historico-de-santa-ana",
+      "parque-recreativo-sihuatehuacan"
+    ],
+    "management": {
+      "es": "Ministerio de Cultura de El Salvador.",
+      "en": "Ministry of Culture of El Salvador.",
+      "zh": "萨尔瓦多文化部。"
+    },
+    "managementSource": "https://www.cultura.gob.sv/patrimonio-e-historia-en-museos-y-parques-arqueologicos-nacionales/",
+    "hours": {
+      "es": "El Salvador Travel publica de 9:00 a 16:00. Consulta el calendario del Ministerio de Cultura antes de salir.",
+      "en": "El Salvador Travel lists 9 am to 4 pm. Check the Ministry of Culture calendar before leaving.",
+      "zh": "萨尔瓦多旅游局列出的时段为 09:00 至 16:00。出发前可查看文化部公告。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Por dónde conviene empezar la visita?",
+        "answer": "Busca la taquilla de Casa Blanca y empieza por la explicación del conjunto arqueológico."
+      },
+      "en": {
+        "question": "Where should I start my visit?",
+        "answer": "Find the Casa Blanca ticket office and start with the site interpretation."
+      },
+      "zh": {
+        "question": "到了以后先看哪里？",
+        "answer": "到卡萨布兰卡售票处入园，先看遗址整体介绍。"
+      }
+    }
+  },
+  {
+    "slug": "parque-recreativo-atecozol",
+    "localName": "Parque Recreativo Atecozol",
+    "name": {
+      "es": "Parque Recreativo Atecozol",
+      "en": "Atecozol Recreational Park",
+      "zh": "阿特科索尔休闲公园"
+    },
+    "area": "Izalco, Sonsonate",
+    "group": "daytrip",
+    "kind": "park",
+    "minutes": "90–150",
+    "source": "https://elsalvador.travel/esp/parque-recreativo-atecozol/",
+    "practicalSource": "https://elsalvador.travel/esp/parque-recreativo-atecozol/",
+    "photo": "/nearby/parque-recreativo-atecozol.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/Atecozol3.jpg",
+    "description": {
+      "es": "Las piscinas y la sombra de los árboles permiten combinar baño y descanso.",
+      "en": "Pools and tree shade make it easy to combine a swim with a rest.",
+      "zh": "园内有泳池和树荫，下水和休息可以交替安排。"
+    },
+    "arrival": {
+      "es": "Busca la entrada de Atecozol en Izalco y localiza primero las piscinas abiertas.",
+      "en": "Find Atecozol’s entrance in Izalco and locate the open pools first.",
+      "zh": "从伊萨尔科的阿特科索尔入口入园，先找当天开放的泳池。"
+    },
+    "highlight": {
+      "es": "Elige la zona de descanso antes de repartir el tiempo entre piscinas y áreas verdes.",
+      "en": "Pick a resting spot before splitting your time between the pools and green areas.",
+      "zh": "先找休息点，再安排游泳与绿地散步的时间。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Parque Recreativo Cerro Verde si quieres añadir otra parada.",
+      "en": "Continue to Cerro Verde Recreational Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去塞罗韦尔德休闲公园。"
+    },
+    "background": {
+      "es": "Las piscinas y la sombra de los árboles permiten combinar baño y descanso.",
+      "en": "Pools and tree shade make it easy to combine a swim with a rest.",
+      "zh": "园内有泳池和树荫，下水和休息可以交替安排。"
+    },
+    "photoTip": {
+      "es": "Elige la zona de descanso antes de repartir el tiempo entre piscinas y áreas verdes.",
+      "en": "Pick a resting spot before splitting your time between the pools and green areas.",
+      "zh": "先找休息点，再安排游泳与绿地散步的时间。"
+    },
+    "entrance": {
+      "es": "Parque Recreativo Atecozol, Izalco, Sonsonate",
+      "en": "Parque Recreativo Atecozol, Izalco, Sonsonate",
+      "zh": "Parque Recreativo Atecozol, Izalco, Sonsonate"
+    },
+    "visitTip": {
+      "es": "Elige la zona de descanso antes de repartir el tiempo entre piscinas y áreas verdes.",
+      "en": "Pick a resting spot before splitting your time between the pools and green areas.",
+      "zh": "先找休息点，再安排游泳与绿地散步的时间。"
+    },
+    "relatedSlugs": [
+      "parque-recreativo-cerro-verde"
+    ],
+    "management": {
+      "es": "Instituto Salvadoreño de Turismo (ISTU).",
+      "en": "Salvadoran Tourism Institute (ISTU).",
+      "zh": "萨尔瓦多旅游研究所（ISTU）。"
+    },
+    "managementSource": "https://istu.gob.sv/",
+    "hours": {
+      "es": "Todos los días de 8:00 a 16:00.",
+      "en": "Daily, 8 am to 4 pm.",
+      "zh": "每日 08:00 至 16:00。"
+    },
+    "fees": {
+      "es": "US$1.50 para nacionales y US$3 para extranjeros.",
+      "en": "US$1.50 for Salvadorans and US$3 for international visitors.",
+      "zh": "萨尔瓦多游客 1.50 美元，外国游客 3 美元。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Qué hago al llegar al parque?",
+        "answer": "Busca la entrada de Atecozol en Izalco y localiza primero las piscinas abiertas."
+      },
+      "en": {
+        "question": "What should I do when I get to the park?",
+        "answer": "Find Atecozol’s entrance in Izalco and locate the open pools first."
+      },
+      "zh": {
+        "question": "到公园后先做什么？",
+        "answer": "从伊萨尔科的阿特科索尔入口入园，先找当天开放的泳池。"
+      }
+    }
+  },
+  {
+    "slug": "centro-historico-de-santa-ana",
+    "localName": "Centro histórico de Santa Ana",
+    "name": {
+      "es": "Centro histórico de Santa Ana",
+      "en": "Santa Ana Historic Center",
+      "zh": "圣安娜历史中心"
+    },
+    "area": "Santa Ana",
+    "group": "daytrip",
+    "kind": "town",
+    "minutes": "60–100",
+    "source": "https://elsalvador.travel/esp/santa-ana/",
+    "practicalSource": "https://elsalvador.travel/esp/santa-ana/",
+    "photo": "/nearby/centro-historico-de-santa-ana.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/CatedralSantaAna01.jpg",
+    "description": {
+      "es": "La catedral y el teatro enmarcan el paseo alrededor del Parque Libertad.",
+      "en": "The cathedral and theater frame a walk around Parque Libertad.",
+      "zh": "自由公园周边的大教堂和剧院可以串成一段老城步行路线。"
+    },
+    "arrival": {
+      "es": "Empieza en Parque Libertad y cruza a pie entre las fachadas principales.",
+      "en": "Start at Parque Libertad and walk between the main façades.",
+      "zh": "从自由公园出发，步行往返于几座主要建筑的正门。"
+    },
+    "highlight": {
+      "es": "Fotografía la catedral desde la plaza antes de acercarte a mirar sus detalles.",
+      "en": "Photograph the cathedral from the square before getting closer to its details.",
+      "zh": "先站在广场上拍大教堂全景，再走近看立面细节。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Parque Arqueológico Tazumal si quieres añadir otra parada.",
+      "en": "Continue to Tazumal Archaeological Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去塔苏马尔考古公园。"
+    },
+    "background": {
+      "es": "La catedral y el teatro enmarcan el paseo alrededor del Parque Libertad.",
+      "en": "The cathedral and theater frame a walk around Parque Libertad.",
+      "zh": "自由公园周边的大教堂和剧院可以串成一段老城步行路线。"
+    },
+    "photoTip": {
+      "es": "Fotografía la catedral desde la plaza antes de acercarte a mirar sus detalles.",
+      "en": "Photograph the cathedral from the square before getting closer to its details.",
+      "zh": "先站在广场上拍大教堂全景，再走近看立面细节。"
+    },
+    "entrance": {
+      "es": "Centro histórico de Santa Ana, Santa Ana",
+      "en": "Centro histórico de Santa Ana, Santa Ana",
+      "zh": "Centro histórico de Santa Ana, Santa Ana"
+    },
+    "visitTip": {
+      "es": "Fotografía la catedral desde la plaza antes de acercarte a mirar sus detalles.",
+      "en": "Photograph the cathedral from the square before getting closer to its details.",
+      "zh": "先站在广场上拍大教堂全景，再走近看立面细节。"
+    },
+    "relatedSlugs": [
+      "parque-arqueologico-el-tazumal",
+      "parque-arqueologico-casa-blanca",
+      "parque-recreativo-sihuatehuacan"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Dónde empiezo a caminar?",
+        "answer": "Empieza en Parque Libertad y cruza a pie entre las fachadas principales."
+      },
+      "en": {
+        "question": "Where should I start walking?",
+        "answer": "Start at Parque Libertad and walk between the main façades."
+      },
+      "zh": {
+        "question": "步行游览从哪里出发？",
+        "answer": "从自由公园出发，步行往返于几座主要建筑的正门。"
+      }
+    }
+  },
+  {
+    "slug": "parque-recreativo-sihuatehuacan",
+    "localName": "Parque Recreativo Sihuatehuacán",
+    "name": {
+      "es": "Parque Recreativo Sihuatehuacán",
+      "en": "Sihuatehuacán Recreational Park",
+      "zh": "锡瓦特瓦坎休闲公园"
+    },
+    "area": "Santa Ana",
+    "group": "daytrip",
+    "kind": "park",
+    "minutes": "90–150",
+    "source": "https://elsalvador.travel/esp/parque-recreativo-sihuatehuacan/",
+    "practicalSource": "https://elsalvador.travel/esp/parque-recreativo-sihuatehuacan/",
+    "photo": "/nearby/parque-recreativo-sihuatehuacan.webp",
+    "photoSource": "https://elsalvador.travel/esp/wp-content/uploads/2025/03/Destination-Sihuatehuacan.jpg",
+    "description": {
+      "es": "Las piscinas y áreas recreativas ofrecen un descanso fuera del circuito de plazas de Santa Ana.",
+      "en": "Pools and play areas make a break from Santa Ana’s historic-square circuit.",
+      "zh": "逛过圣安娜的老城广场后，可以来这里游泳或休息。"
+    },
+    "arrival": {
+      "es": "Busca la entrada señalizada del parque y revisa el plano antes de seguir a las piscinas.",
+      "en": "Find the marked park entrance and check the layout before continuing to the pools.",
+      "zh": "找到公园入口后先看园区导览，再往泳池走。"
+    },
+    "highlight": {
+      "es": "Reúne al grupo en una zona de descanso entre los turnos de baño.",
+      "en": "Use a rest area as a meeting point between swims.",
+      "zh": "把休息区选作集合地点，分批下水后在这里会合。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Parque Arqueológico Tazumal si quieres añadir otra parada.",
+      "en": "Continue to Tazumal Archaeological Park if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去塔苏马尔考古公园。"
+    },
+    "background": {
+      "es": "Las piscinas y áreas recreativas ofrecen un descanso fuera del circuito de plazas de Santa Ana.",
+      "en": "Pools and play areas make a break from Santa Ana’s historic-square circuit.",
+      "zh": "逛过圣安娜的老城广场后，可以来这里游泳或休息。"
+    },
+    "photoTip": {
+      "es": "Reúne al grupo en una zona de descanso entre los turnos de baño.",
+      "en": "Use a rest area as a meeting point between swims.",
+      "zh": "把休息区选作集合地点，分批下水后在这里会合。"
+    },
+    "entrance": {
+      "es": "Parque Recreativo Sihuatehuacán, Santa Ana",
+      "en": "Parque Recreativo Sihuatehuacán, Santa Ana",
+      "zh": "Parque Recreativo Sihuatehuacán, Santa Ana"
+    },
+    "visitTip": {
+      "es": "Reúne al grupo en una zona de descanso entre los turnos de baño.",
+      "en": "Use a rest area as a meeting point between swims.",
+      "zh": "把休息区选作集合地点，分批下水后在这里会合。"
+    },
+    "relatedSlugs": [
+      "parque-arqueologico-el-tazumal",
+      "parque-arqueologico-casa-blanca",
+      "centro-historico-de-santa-ana"
+    ],
+    "management": {
+      "es": "Instituto Salvadoreño de Turismo (ISTU).",
+      "en": "Salvadoran Tourism Institute (ISTU).",
+      "zh": "萨尔瓦多旅游研究所（ISTU）。"
+    },
+    "managementSource": "https://istu.gob.sv/",
+    "hours": {
+      "es": "Todos los días de 8:00 a 16:00.",
+      "en": "Daily, 8 am to 4 pm.",
+      "zh": "每日 08:00 至 16:00。"
+    },
+    "fees": {
+      "es": "US$1.50 para nacionales y US$3 para extranjeros.",
+      "en": "US$1.50 for Salvadorans and US$3 for international visitors.",
+      "zh": "萨尔瓦多游客 1.50 美元，外国游客 3 美元。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Qué hago al llegar al parque?",
+        "answer": "Busca la entrada señalizada del parque y revisa el plano antes de seguir a las piscinas."
+      },
+      "en": {
+        "question": "What should I do when I get to the park?",
+        "answer": "Find the marked park entrance and check the layout before continuing to the pools."
+      },
+      "zh": {
+        "question": "到公园后先做什么？",
+        "answer": "找到公园入口后先看园区导览，再往泳池走。"
+      }
+    }
+  },
+  {
+    "slug": "iglesia-santa-cruz-de-roma",
+    "localName": "Iglesia Santa Cruz de Roma",
+    "name": {
+      "es": "Iglesia Santa Cruz de Roma",
+      "en": "Santa Cruz de Roma Church",
+      "zh": "圣十字教堂"
+    },
+    "area": "Panchimalco, San Salvador",
+    "group": "panchimalco",
+    "kind": "church",
+    "minutes": "25–40",
+    "source": "https://avitours.com.sv/destinos/planes-de-renderos",
+    "practicalSource": "https://avitours.com.sv/destinos/planes-de-renderos",
+    "photo": "/nearby/iglesia-santa-cruz-de-roma.webp",
+    "photoSource": "https://cmsavitours.macroevo.me/wp-content/uploads/2025/05/IMG_0726.jpg",
+    "description": {
+      "es": "La fachada blanca de la iglesia colonial marca el centro de Panchimalco.",
+      "en": "The white façade of this colonial church marks the center of Panchimalco.",
+      "zh": "白色立面的殖民时期教堂是潘奇马尔科镇中心的地标。"
+    },
+    "arrival": {
+      "es": "Baja desde Los Planes de Renderos al casco de Panchimalco y empieza por el atrio de la iglesia.",
+      "en": "Head down from Los Planes de Renderos to the center of Panchimalco and begin in the church forecourt.",
+      "zh": "从洛斯普拉内斯德伦德罗斯下到潘奇马尔科镇中心，从教堂前院看起。"
+    },
+    "highlight": {
+      "es": "Mira la fachada desde la plaza y entra solo cuando el templo esté abierto a las visitas.",
+      "en": "View the façade from the square and enter during visiting hours.",
+      "zh": "先在广场看正面，教堂对外开放时再入内。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Mirador de Los Planes de Renderos si quieres añadir otra parada.",
+      "en": "Continue to Los Planes de Renderos Lookout if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去洛斯普拉内斯德伦德罗斯观景台。"
+    },
+    "background": {
+      "es": "La fachada blanca de la iglesia colonial marca el centro de Panchimalco.",
+      "en": "The white façade of this colonial church marks the center of Panchimalco.",
+      "zh": "白色立面的殖民时期教堂是潘奇马尔科镇中心的地标。"
+    },
+    "photoTip": {
+      "es": "Mira la fachada desde la plaza y entra solo cuando el templo esté abierto a las visitas.",
+      "en": "View the façade from the square and enter during visiting hours.",
+      "zh": "先在广场看正面，教堂对外开放时再入内。"
+    },
+    "entrance": {
+      "es": "Iglesia Santa Cruz de Roma, Panchimalco, San Salvador",
+      "en": "Iglesia Santa Cruz de Roma, Panchimalco, San Salvador",
+      "zh": "Iglesia Santa Cruz de Roma, Panchimalco, San Salvador"
+    },
+    "visitTip": {
+      "es": "Mira la fachada desde la plaza y entra solo cuando el templo esté abierto a las visitas.",
+      "en": "View the façade from the square and enter during visiting hours.",
+      "zh": "先在广场看正面，教堂对外开放时再入内。"
+    },
+    "relatedSlugs": [
+      "mirador-los-planes-de-renderos",
+      "panchimalco",
+      "casa-taller-encuentros",
+      "parque-natural-balboa"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Desde dónde se ve la fachada?",
+        "answer": "Baja desde Los Planes de Renderos al casco de Panchimalco y empieza por el atrio de la iglesia."
+      },
+      "en": {
+        "question": "Where can I see the façade?",
+        "answer": "Head down from Los Planes de Renderos to the center of Panchimalco and begin in the church forecourt."
+      },
+      "zh": {
+        "question": "在哪里能看到教堂正面？",
+        "answer": "从洛斯普拉内斯德伦德罗斯下到潘奇马尔科镇中心，从教堂前院看起。"
+      }
+    }
+  },
+  {
+    "slug": "casa-taller-encuentros",
+    "localName": "Casa Taller Encuentros",
+    "name": {
+      "es": "Casa Taller Encuentros",
+      "en": "Casa Taller Encuentros Art Workshop",
+      "zh": "相遇之家艺术工坊"
+    },
+    "area": "Panchimalco, San Salvador",
+    "group": "panchimalco",
+    "kind": "culture",
+    "minutes": "30–50",
+    "source": "https://webquery.ujmd.edu.sv/siab/bvirtual/BIBLIOTECA%20VIRTUAL/TESIS/03/DGR/0001837-ADTESMC.pdf#page=44",
+    "practicalSource": "https://hotelamatechan.com/casa-taller-encuentro/",
+    "photo": "/nearby/casa-taller-encuentros.webp",
+    "photoSource": "https://1.bp.blogspot.com/-20yB7LB-ob0/UHtMzvxmVJI/AAAAAAAAArw/9PKBeacxX_M/s1600/entrada%2Bde%2Bcasa%2Btaller%2Bencuentros.JPG",
+    "description": {
+      "es": "La casa taller de Miguel Ángel Ramírez vincula la pintura con la comunidad de Panchimalco.",
+      "en": "Miguel Ángel Ramírez’s studio connects painting with the Panchimalco community.",
+      "zh": "米格尔·安赫尔·拉米雷斯的工作室把绘画与潘奇马尔科的社区生活连在一起。"
+    },
+    "arrival": {
+      "es": "Localiza la casa taller dentro del casco de Panchimalco y acuerda la visita antes de ir.",
+      "en": "Find the studio in the center of Panchimalco and arrange your visit before heading over.",
+      "zh": "工坊在潘奇马尔科镇区内，出发前先约好参观。"
+    },
+    "highlight": {
+      "es": "Empieza por la fachada de la casa y pregunta qué obras o espacios están disponibles para ver.",
+      "en": "Start at the house frontage and ask which pieces or spaces are available to see.",
+      "zh": "先看房屋正面，再询问当天可参观的作品和空间。"
+    },
+    "nextStop": {
+      "es": "Continúa hacia Mirador de Los Planes de Renderos si quieres añadir otra parada.",
+      "en": "Continue to Los Planes de Renderos Lookout if you want to add another stop.",
+      "zh": "想再去一处景点，可接着去洛斯普拉内斯德伦德罗斯观景台。"
+    },
+    "background": {
+      "es": "La casa taller de Miguel Ángel Ramírez vincula la pintura con la comunidad de Panchimalco.",
+      "en": "Miguel Ángel Ramírez’s studio connects painting with the Panchimalco community.",
+      "zh": "米格尔·安赫尔·拉米雷斯的工作室把绘画与潘奇马尔科的社区生活连在一起。"
+    },
+    "photoTip": {
+      "es": "Empieza por la fachada de la casa y pregunta qué obras o espacios están disponibles para ver.",
+      "en": "Start at the house frontage and ask which pieces or spaces are available to see.",
+      "zh": "先看房屋正面，再询问当天可参观的作品和空间。"
+    },
+    "entrance": {
+      "es": "Calle Antigua, barrio San Esteban, frente a Casa de la Cultura, Panchimalco",
+      "en": "Calle Antigua, barrio San Esteban, frente a Casa de la Cultura, Panchimalco",
+      "zh": "Calle Antigua, barrio San Esteban, frente a Casa de la Cultura, Panchimalco"
+    },
+    "visitTip": {
+      "es": "Empieza por la fachada de la casa y pregunta qué obras o espacios están disponibles para ver.",
+      "en": "Start at the house frontage and ask which pieces or spaces are available to see.",
+      "zh": "先看房屋正面，再询问当天可参观的作品和空间。"
+    },
+    "relatedSlugs": [
+      "mirador-los-planes-de-renderos",
+      "panchimalco",
+      "iglesia-santa-cruz-de-roma",
+      "parque-natural-balboa"
+    ],
+    "visitFaq": {
+      "es": {
+        "question": "¿Por dónde conviene empezar la visita?",
+        "answer": "Localiza la casa taller dentro del casco de Panchimalco y acuerda la visita antes de ir."
+      },
+      "en": {
+        "question": "Where should I start my visit?",
+        "answer": "Find the studio in the center of Panchimalco and arrange your visit before heading over."
+      },
+      "zh": {
+        "question": "到了以后先看哪里？",
+        "answer": "工坊在潘奇马尔科镇区内，出发前先约好参观。"
+      }
+    },
+    "management": {
+      "es": "Casa taller fundada por el pintor Miguel Ángel Ramírez.",
+      "en": "The studio was founded by painter Miguel Ángel Ramírez.",
+      "zh": "工坊由画家米格尔·安赫尔·拉米雷斯创办。"
+    },
+    "managementSource": "https://hotelamatechan.com/casa-taller-encuentro/"
+  }
+]
