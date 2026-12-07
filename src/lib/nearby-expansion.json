@@ -337,9 +337,9 @@
       "zh": "花园在国家图书馆与国家宫旁。中美洲和加勒比地区的旗帜以及弗朗西斯科·莫拉桑陵墓都可以用来辨认位置。"
     },
     "photoTip": {
-      "es": "Fotografía la relación entre los jardines y las fachadas urbanas.",
-      "en": "Frame the garden with the surrounding city buildings.",
-      "zh": "让园内绿植和周边城市立面一起入镜。"
+      "es": "Desde el borde ajardinado, encuadra las banderas con una fachada cívica al fondo.",
+      "en": "From the edge of the planted area, frame the flags with a civic façade behind them.",
+      "zh": "站在绿化区边缘，让旗帜与后方的公共建筑立面同框。"
     },
     "entrance": {
       "es": "Jardín Centroamérica, Centro Histórico, San Salvador",
@@ -375,9 +375,46 @@
       "zh": "旗帜和弗朗西斯科·莫拉桑陵墓让花园有了中美洲区域纪念的主题。站在边缘，可把绿地与相邻建筑立面收入同一画面。"
     },
     "walk": {
-      "es": "Une el jardín y los exteriores del Palacio Nacional y la BINAES en un recorrido a pie.",
-      "en": "Link the garden, the National Palace exterior, and the BINAES exterior on foot.",
-      "zh": "步行串联花园、国家宫外观和国家图书馆外观。"
+      "es": "Empieza en la BINAES, cruza el jardín y sigue al Palacio Nacional. Deja tiempo aparte para el mausoleo de Francisco Morazán.",
+      "en": "Start at BINAES, cross the garden, and continue toward the National Palace. Allow separate time for the Francisco Morazán mausoleum.",
+      "zh": "从国家图书馆出发，穿过花园再去国家宫，若要进弗朗西斯科·莫拉桑陵墓则另留时间。"
+    },
+    "managementSource": "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2020-2029/2023/04/F7A37.PDF#page=2",
+    "management": {
+      "es": "El jardín queda dentro del Centro Histórico sujeto a la planificación y protección patrimonial de APLAN.",
+      "en": "The garden lies within the historic-center district where APLAN oversees planning and heritage protection.",
+      "zh": "花园位于圣萨尔瓦多历史中心的规划范围内，该片区的规划与遗产保护由历史中心规划管理局（APLAN）负责。"
+    },
+    "gallery": [
+      {
+        "src": "/nearby/jardin-centroamerica-flags.webp",
+        "source": "https://elsalvador.travel/esp/jardin-centroamerica-un-refugio-moderno-en-el-corazon-de-san-salvador/",
+        "caption": {
+          "es": "Jardineras y banderas entre el Palacio Nacional y la BINAES",
+          "en": "Garden beds and flags between the National Palace and BINAES",
+          "zh": "国家宫与国家图书馆之间的苗圃与旗帜"
+        }
+      }
+    ],
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Con qué paradas se combina a pie?",
+          "answer": "Enlaza el jardín con la BINAES y el Palacio Nacional. Si solo quieres la vista urbana, recorre primero los exteriores."
+        }
+      ],
+      "en": [
+        {
+          "question": "Which nearby places fit into the same walk?",
+          "answer": "Link the garden with BINAES and the National Palace. If you are only interested in the cityscape, start with the exteriors."
+        }
+      ],
+      "zh": [
+        {
+          "question": "适合和哪些近处景点一起步行参观？",
+          "answer": "可以和国家图书馆、国家宫串成一段步行路线。若主要看城市景观，先走各建筑的室外部分。"
+        }
+      ]
     }
   },
   {
@@ -1195,9 +1232,9 @@
       "zh": "港口旁的浪点适合在岸上看冲浪。"
     },
     "photoTip": {
-      "es": "Toma las fotos desde tierra y deja libre la salida de los surfistas.",
-      "en": "Take photos from shore and keep the surfers’ exit clear.",
-      "zh": "在岸上拍照，给上岸的冲浪者留出通道。"
+      "es": "Desde el malecón, busca una vista lateral de la rompiente sin bajar a las rocas.",
+      "en": "Use the promenade for a side view of the surf break from above the rocks.",
+      "zh": "在滨海步道上侧拍海浪破碎的过程，无需下到岩石上。"
     },
     "entrance": {
       "es": "Playa La Paz, Puerto de La Libertad",
@@ -1234,9 +1271,35 @@
       "zh": "破浪区是这里的主要看点。站在干燥的岸段，可观察海浪依次破碎，以及冲浪者如何沿浪返回岸边。"
     },
     "walk": {
-      "es": "Sigue el tramo seco junto al puerto y regresa por el malecón cuando la orilla quede estrecha.",
-      "en": "Follow the dry stretch by the port, then return along the boardwalk if the shore narrows.",
-      "zh": "沿港口旁的干燥岸段走，岸边变窄时从滨海步道折返。"
+      "es": "Empieza en el puerto, sigue la parte seca del malecón junto a la playa y regresa por el mismo paseo.",
+      "en": "Start at the port, follow the dry waterfront beside the beach, then return along the same promenade.",
+      "zh": "从港口出发，沿海滩旁干燥的滨海步道走一段，再沿原路折返。"
+    },
+    "managementSource": "https://www.ambiente.gob.sv/desarrollamos-jornada-de-limpieza-en-playas-de-la-libertad/",
+    "management": {
+      "es": "El Ministerio de Medio Ambiente ha coordinado la limpieza de Playa La Paz con Turismo y la alcaldía de La Libertad.",
+      "en": "The Ministry of Environment has coordinated beach cleanups with tourism authorities and La Libertad’s municipal government.",
+      "zh": "萨尔瓦多环境部曾与旅游主管部门、拉利伯塔德市政部门共同组织拉帕斯海滩清洁。"
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Dónde ver el surf sin entrar al agua?",
+          "answer": "Busca una vista lateral desde el malecón y deja libre la salida que usan los surfistas."
+        }
+      ],
+      "en": [
+        {
+          "question": "Where can I watch the surfers from land?",
+          "answer": "Use the promenade for a side view of the break and keep the surfers’ exit clear."
+        }
+      ],
+      "zh": [
+        {
+          "question": "在哪里能从岸上看冲浪？",
+          "answer": "从滨海步道找能侧看破浪带的位置，给冲浪者留出上岸通道。"
+        }
+      ]
     }
   },
   {
@@ -1474,9 +1537,9 @@
       "zh": "米粉做皮的萨尔瓦多夹馅饼是奥洛奎尔塔的特色。"
     },
     "photoTip": {
-      "es": "Pide una pupusa de arroz y compara su masa con una de maíz.",
-      "en": "Order a rice pupusa and compare its dough with a corn one.",
-      "zh": "可以各点一份米粉饼和玉米饼，对比饼皮口感。"
+      "es": "Con el permiso del puesto, fotografía la plancha desde tu mesa sin ocupar el área de trabajo.",
+      "en": "With the vendor’s permission, photograph the griddle from your table and stay out of the work area.",
+      "zh": "征得摊主同意后，从座位拍铁板制作过程，给操作区留出空间。"
     },
     "entrance": {
       "es": "Olocuilta, Olocuilta, La Paz",
@@ -1512,11 +1575,37 @@
       "zh": "米粉饼是当地特色。如果也点一份玉米饼，可以在加腌菜前比较两种饼皮的口感。"
     },
     "walk": {
-      "es": "Elige un pupusódromo como destino del traslado y camina entre puestos dentro del recinto.",
-      "en": "Choose a pupusa market as your drop-off point and walk between stalls inside the venue.",
-      "zh": "先选好一处米粉饼摊市作为下车点，再在场内步行看各家摊位。"
+      "es": "Elige un pupusódromo como destino del vehículo. Recorre los puestos y prueba una pupusa de arroz y otra de maíz con el mismo relleno.",
+      "en": "Choose a pupusa market as your drop-off point. Tour the stalls and try rice-flour and corn-flour pupusas with the same filling.",
+      "zh": "先选定一处米饼摊市作为下车点，逛一圈摊位，再用相同馅料比较米粉饼和玉米粉饼。"
     },
-    "mapQuery": "Pupusódromo de Olocuilta, Olocuilta, La Paz, El Salvador"
+    "mapQuery": "Pupusódromo de Olocuilta, Olocuilta, La Paz, El Salvador",
+    "managementSource": "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2010/07/F06AA.PDF",
+    "management": {
+      "es": "La ordenanza municipal de Olocuilta regula el funcionamiento de los pupusódromos públicos. Cada puesto atiende a sus propios clientes.",
+      "en": "Olocuilta’s municipal ordinance governs public pupusa markets. Each stall serves its own customers.",
+      "zh": "奥洛奎尔塔的市政条例规范公共米饼摊市的运营，各摊位独立接待顾客。"
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Cómo comparo las pupusas de arroz y de maíz?",
+          "answer": "Pide las dos con el mismo relleno. Prueba primero un bocado de cada una antes de añadir el curtido."
+        }
+      ],
+      "en": [
+        {
+          "question": "How can I compare rice and corn pupusas?",
+          "answer": "Order both with the same filling. Try a bite of each before adding the pickled cabbage."
+        }
+      ],
+      "zh": [
+        {
+          "question": "怎样对比米粉饼和玉米粉饼？",
+          "answer": "选同一种馅料各点一份。加腌菜之前各尝一口，饼皮的口感差异更明显。"
+        }
+      ]
+    }
   },
   {
     "slug": "suchitoto",
@@ -1560,14 +1649,14 @@
       "zh": "广场、石板街和圣卢西亚教堂构成苏奇托托老城的核心。"
     },
     "photoTip": {
-      "es": "Encuadra la fachada de Santa Lucía desde la plaza y busca detalles de las puertas en las calles laterales.",
-      "en": "Frame Santa Lucía from the square and look for door details on the side streets.",
-      "zh": "从广场拍圣卢西亚教堂正面，再到支路看老屋门窗。"
+      "es": "Desde una esquina de la plaza, encuadra la fachada de Santa Lucía y el arranque de una calle empedrada.",
+      "en": "From a corner of the square, frame Santa Lucía’s façade with the start of a cobbled street.",
+      "zh": "站在广场一角，让圣卢西亚教堂正面与石板街的起点同框。"
     },
     "entrance": {
-      "es": "Centro histórico de Suchitoto, Suchitoto, Cuscatlán",
-      "en": "Centro histórico de Suchitoto, Suchitoto, Cuscatlán",
-      "zh": "Centro histórico de Suchitoto, Suchitoto, Cuscatlán"
+      "es": "Parque Central de Suchitoto, frente a la iglesia Santa Lucía.",
+      "en": "Suchitoto Central Square, in front of Santa Lucía church.",
+      "zh": "苏奇托托中央广场，圣卢西亚教堂前。"
     },
     "visitTip": {
       "es": "Encuadra la fachada de Santa Lucía desde la plaza y busca detalles de las puertas en las calles laterales.",
@@ -1600,11 +1689,37 @@
       "zh": "广场与圣卢西亚教堂构成历史街区的核心。离开广场时，可观察石板路和连续的建筑立面如何形成街景。"
     },
     "walk": {
-      "es": "Empieza en la plaza, continúa por las calles empedradas y vuelve al centro antes de bajar al embarcadero.",
-      "en": "Start at the square, follow the cobbled streets, and return to the center before heading down to the landing.",
-      "zh": "从广场出发走石板街，先回到镇中心，再另行前往码头。"
+      "es": "Rodea la plaza de Santa Lucía, recorre una calle empedrada y vuelve al centro antes de organizar la bajada a Puerto San Juan.",
+      "en": "Circle Santa Lucía square, walk one cobbled street, then return to the center before arranging the trip down to Puerto San Juan.",
+      "zh": "先绕圣卢西亚教堂前的广场，再走一条石板街，回到镇中心后另行安排前往圣胡安港。"
     },
-    "mapQuery": "Parque Central de Suchitoto, Suchitoto, Cuscatlán, El Salvador"
+    "mapQuery": "Parque Central de Suchitoto, Suchitoto, Cuscatlán, El Salvador",
+    "managementSource": "https://gacetasuchitoto.com/wp-content/uploads/2025/08/Ordenanzo-conjunto-historico-de-suchitoto.pdf#page=2",
+    "management": {
+      "es": "La ordenanza municipal de protección del patrimonio edificado define la actuación de la alcaldía de Suchitoto en el conjunto histórico.",
+      "en": "A municipal heritage ordinance defines Suchitoto’s role in protecting the historic district’s buildings.",
+      "zh": "苏奇托托历史街区的建筑遗产受地方条例保护，条例明确了市政部门在街区保护中的职责。"
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Incluye el paseo a pie la visita al lago?",
+          "answer": "El circuito del casco vuelve a la plaza. Reserva otro tramo para bajar al embarcadero de Puerto San Juan."
+        }
+      ],
+      "en": [
+        {
+          "question": "Does the walking loop include the lake?",
+          "answer": "The historic-center loop returns to the square. Allow a separate leg to reach the Puerto San Juan landing."
+        }
+      ],
+      "zh": [
+        {
+          "question": "老城步行路线包括湖边吗？",
+          "answer": "老城步行环线回到广场结束，下到圣胡安港码头另排一段行程。"
+        }
+      ]
+    }
   },
   {
     "slug": "cascadas-los-tercios",
@@ -2025,9 +2140,9 @@
       "zh": "山上可俯瞰科胡特佩克，也是当地敬奉圣母的地点。"
     },
     "photoTip": {
-      "es": "Haz la parada panorámica después de pasar por el área de devoción.",
-      "en": "Pause for the panorama after passing through the devotional area.",
-      "zh": "看过敬拜区后，再到观景处停留。"
+      "es": "Reserva la panorámica para un claro y deja libre el acceso devocional del santuario.",
+      "en": "Use a clearing for the panorama and keep the sanctuary approach clear for worshippers.",
+      "zh": "在开阔处拍全景，把圣所出入口留给参访者。"
     },
     "entrance": {
       "es": "Cerro de Las Pavas, Cojutepeque, Cuscatlán",
@@ -2060,9 +2175,35 @@
       "zh": "山上的宗教活动是理解这处景点的线索。宜在较安静时参观圣所，把全景拍摄留到开阔处。"
     },
     "walk": {
-      "es": "Si llegas en vehículo, separa la subida por carretera del paseo entre el santuario y los claros del cerro.",
-      "en": "If arriving by vehicle, treat the drive up and the walk between the sanctuary and open areas as separate legs.",
-      "zh": "开车上山时，把公路上山段和圣所至开阔处的步行段分开安排。"
+      "es": "Para una parada breve, sube en vehículo y reserva la caminata para el tramo entre el santuario y los claros accesibles.",
+      "en": "For a short stop, ride up and save the walking for the stretch between the sanctuary and accessible clearings.",
+      "zh": "若只安排短游，可以乘车上山，把步行留在圣所与可达的开阔地之间。"
+    },
+    "managementSource": "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/1A0A88B2-3C8D-4CE4-84B1-B37B43299733.pdf#page=2",
+    "management": {
+      "es": "El decreto de protección encargó a la municipalidad de Cojutepeque elaborar el plan de manejo del cerro, con asesoría y aprobación del Ministerio de Medio Ambiente.",
+      "en": "The protection decree assigned Cojutepeque’s municipal government responsibility for drafting the hill’s management plan, with advice and approval from the Ministry of Environment.",
+      "zh": "保护法令将山地管理计划的编制交给科胡特佩克市政部门，由环境部提供指导并负责审批。"
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Cómo hago una parada corta?",
+          "answer": "Sube en vehículo, recorre a pie los claros próximos al santuario y vuelve al mismo punto de recogida."
+        }
+      ],
+      "en": [
+        {
+          "question": "How can I visit on a short stop?",
+          "answer": "Ride up, walk the clearings near the sanctuary, then return to the same pickup point."
+        }
+      ],
+      "zh": [
+        {
+          "question": "只安排短游怎么走？",
+          "answer": "乘车上山，步行看圣所附近的开阔地，再返回同一上车点。"
+        }
+      ]
     }
   },
   {
@@ -2209,14 +2350,14 @@
       "zh": "沿老城步行时，可以用钟塔和几座教堂辨认方向。"
     },
     "photoTip": {
-      "es": "Encuadra la torre desde la plaza antes de seguir por las calles del centro.",
-      "en": "Frame the tower from the square before continuing through the downtown streets.",
-      "zh": "先从广场拍钟塔，再继续走老城街道。"
+      "es": "Encuadra la torre en vertical desde el borde del parque y cambia a una vista frontal ante El Pilar.",
+      "en": "Frame the tower vertically from the park edge, then switch to a frontal view at El Pilar.",
+      "zh": "在公园边缘竖拍钟塔，到皮拉尔教堂换成正面取景。"
     },
     "entrance": {
-      "es": "Centro histórico de San Vicente, San Vicente",
-      "en": "Centro histórico de San Vicente, San Vicente",
-      "zh": "Centro histórico de San Vicente, San Vicente"
+      "es": "Torre Vicentina, Parque Antonio José Cañas, San Vicente.",
+      "en": "Vicentina Tower, Parque Antonio José Cañas, San Vicente.",
+      "zh": "圣维森特安东尼奥·何塞·卡尼亚斯公园，维森特钟塔。"
     },
     "visitTip": {
       "es": "Encuadra la torre desde la plaza antes de seguir por las calles del centro.",
@@ -2248,11 +2389,37 @@
       "zh": "维森特钟塔是中央公园的垂直地标。去皮拉尔教堂前先走到广场另一侧，从两个方向看老城轮廓。"
     },
     "walk": {
-      "es": "Empieza junto a la torre, cruza el parque central y continúa a pie hacia Nuestra Señora del Pilar.",
-      "en": "Start at the tower, cross the central park, and continue on foot to Nuestra Señora del Pilar.",
-      "zh": "从钟塔起步，穿过中央公园，再步行前往皮拉尔圣母教堂。"
+      "es": "Empieza en la Torre Vicentina, cruza el parque central y sigue a pie hasta El Pilar.",
+      "en": "Start at the Vicentina Tower, cross the central park, and continue on foot to El Pilar church.",
+      "zh": "从维森特钟塔起步，穿过中央公园，再步行到皮拉尔教堂。"
     },
-    "mapQuery": "Torre Vicentina, Parque Antonio José Cañas, San Vicente, El Salvador"
+    "mapQuery": "Torre Vicentina, Parque Antonio José Cañas, San Vicente, El Salvador",
+    "managementSource": "https://cms.diarioelsalvador.com/devida/lanzan-un-nuevo-festival-gastronomico-en-san-vicente/640271",
+    "management": {
+      "es": "La Alcaldía de San Vicente Sur organiza actividades culturales y gastronómicas en el centro histórico. Los templos tienen horarios propios.",
+      "en": "San Vicente Sur’s municipal government organizes cultural and food events in the historic center. Churches set their own visiting schedules.",
+      "zh": "圣维森特南部市政部门在历史中心组织文化与美食活动。各教堂的参观时间由场馆自行安排。"
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Qué punto uso como referencia para empezar?",
+          "answer": "Usa la Torre Vicentina del parque central. Cruza el parque antes de seguir hacia El Pilar."
+        }
+      ],
+      "en": [
+        {
+          "question": "What landmark should I use to start?",
+          "answer": "Start at the Vicentina Tower in the central park. Cross the square before continuing to El Pilar church."
+        }
+      ],
+      "zh": [
+        {
+          "question": "从哪个地标开始步行？",
+          "answer": "从中央公园的维森特钟塔出发，穿过公园再去皮拉尔教堂。"
+        }
+      ]
+    }
   },
   {
     "slug": "parque-recreativo-laguna-de-apastepeque",
@@ -2592,9 +2759,9 @@
       "zh": "伊拉马特佩克海拔 2,381 米，属于火山群保护区。走出林带后，风和云雾会更明显。"
     },
     "photoTip": {
-      "es": "Ajusta el ritmo en los tramos expuestos y fotografía el cráter desde la zona delimitada.",
-      "en": "Pace yourself on open sections and photograph the crater from the marked area.",
-      "zh": "在无遮蔽路段放慢脚步，在标定区域内拍火山口。"
+      "es": "Desde el mirador habilitado, incluye parte de la pared del cráter al fotografiar la laguna.",
+      "en": "From the designated viewpoint, frame the crater lake with part of the wall for scale.",
+      "zh": "从指定观景区拍火山口湖，同时纳入一段岩壁，方便判断尺度。"
     },
     "entrance": {
       "es": "Volcán de Santa Ana, Ilamatepec, Santa Ana",
@@ -2630,9 +2797,35 @@
       "zh": "上山途中会从林地进入开阔路段。抵达指定观景台后，在标记区域内观察火山口内壁与湖面位置。"
     },
     "walk": {
-      "es": "Preséntate en el punto de salida autorizado y sigue las indicaciones del personal en los cruces del sendero.",
-      "en": "Start at the authorized departure point and follow staff directions at trail junctions.",
-      "zh": "从指定集合点出发，在步道岔口按工作人员指引前进。"
+      "es": "Llega al punto de reunión antes de la salida y organiza como tramos separados la subida, la pausa en el mirador y el descenso.",
+      "en": "Reach the meeting point before departure. Allow separate time for the ascent, the viewpoint stop, and the descent.",
+      "zh": "出发前抵达集合处，把上山、观景台停留和下山分别计入行程。"
+    },
+    "managementSource": "https://istu.gob.sv/preguntas-frecuentes/",
+    "management": {
+      "es": "El ISTU publica las condiciones de las caminatas que salen de Cerro Verde. En el sendero rigen las indicaciones del equipo de la ruta.",
+      "en": "The Salvadoran Tourism Institute publishes departure arrangements for hikes from Cerro Verde. On the trail, follow the route staff’s instructions.",
+      "zh": "萨尔瓦多旅游局公布从塞罗韦尔德出发的徒步安排。步道上按现场工作人员与向导的指引前进。"
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Cuándo debo llegar al punto de reunión?",
+          "answer": "Llega antes de la salida indicada por el ISTU y deja tiempo para el ingreso al parque y la organización del grupo."
+        }
+      ],
+      "en": [
+        {
+          "question": "When should I arrive at the meeting point?",
+          "answer": "Arrive before the ISTU’s listed departure and allow time for park entry and joining the group."
+        }
+      ],
+      "zh": [
+        {
+          "question": "几点到登山集合点合适？",
+          "answer": "按萨尔瓦多旅游局公布的出发时间提前到场，为入园和集合留出时间。"
+        }
+      ]
     }
   },
   {
@@ -3062,14 +3255,14 @@
       "zh": "自由公园周边的大教堂和剧院可以串成一段老城步行路线。"
     },
     "photoTip": {
-      "es": "Fotografía la catedral desde la plaza antes de acercarte a mirar sus detalles.",
-      "en": "Photograph the cathedral from the square before getting closer to its details.",
-      "zh": "先站在广场上拍大教堂全景，再走近看立面细节。"
+      "es": "Cambia de esquina para aislar primero las agujas de la catedral y luego la fachada del teatro.",
+      "en": "Change corners to frame the cathedral spires first and the theatre’s frontage separately.",
+      "zh": "在自由公园换一个街角，分别拍大教堂尖塔与剧院正面。"
     },
     "entrance": {
-      "es": "Centro histórico de Santa Ana, Santa Ana",
-      "en": "Centro histórico de Santa Ana, Santa Ana",
-      "zh": "Centro histórico de Santa Ana, Santa Ana"
+      "es": "Parque Libertad, junto a la Catedral y el Teatro de Santa Ana.",
+      "en": "Parque Libertad, beside Santa Ana Cathedral and Theatre.",
+      "zh": "自由公园，圣安娜大教堂与剧院旁。"
     },
     "visitTip": {
       "es": "Fotografía la catedral desde la plaza antes de acercarte a mirar sus detalles.",
@@ -3101,11 +3294,37 @@
       "zh": "自由公园两侧的大教堂与剧院呈现不同的建筑风格。换个街角站位，比较每个视角下哪座建筑最突出。"
     },
     "walk": {
-      "es": "Haz un circuito alrededor del Parque Libertad y deja para después cada interior que esté abierto.",
-      "en": "Walk a loop around Parque Libertad and save time afterward for any interiors that are open.",
-      "zh": "先绕自由公园走一圈，再按开放情况走进各建筑参观。"
+      "es": "Rodea el Parque Libertad pasando por la catedral y el teatro; organiza los interiores según los horarios de cada recinto.",
+      "en": "Circle Parque Libertad past the cathedral and theatre. Schedule any indoor visits around each venue’s hours.",
+      "zh": "绕自由公园，经过大教堂与剧院，再按各场馆开放时间安排室内参观。"
     },
-    "mapQuery": "Parque Libertad, Centro Histórico de Santa Ana, Santa Ana, El Salvador"
+    "mapQuery": "Parque Libertad, Centro Histórico de Santa Ana, Santa Ana, El Salvador",
+    "managementSource": "https://lapaztimes.com/gustavo-acevedo-reafirma-su-compromiso-con-la-recuperacion-de-espacios-publicos-en-santa-ana-centro/",
+    "management": {
+      "es": "La Alcaldía de Santa Ana Centro interviene en el mantenimiento del espacio público del casco histórico. Catedral y teatro reciben visitantes por separado.",
+      "en": "Santa Ana Centro’s municipal government carries out maintenance in historic-district public spaces. The cathedral and theatre receive visitors separately.",
+      "zh": "圣安娜中部市政部门参与历史街区公共空间的维护。大教堂和剧院分别接待访客。"
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Cómo visito la catedral y el teatro en una sola vuelta?",
+          "answer": "Recorre el borde del Parque Libertad para ver ambas fachadas. Vuelve después al recinto cuyo interior quieras visitar."
+        }
+      ],
+      "en": [
+        {
+          "question": "How can I see the cathedral and theatre in one loop?",
+          "answer": "Walk around Parque Libertad to see both façades, then return to whichever building you want to enter."
+        }
+      ],
+      "zh": [
+        {
+          "question": "怎样走一圈看完教堂与剧院？",
+          "answer": "沿自由公园边缘走一圈看两座建筑外观，再回到想进内参观的场馆。"
+        }
+      ]
+    }
   },
   {
     "slug": "parque-recreativo-sihuatehuacan",
