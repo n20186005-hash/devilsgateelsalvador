@@ -56,6 +56,8 @@
       "zh": "先看山景，再找一家店吃萨尔瓦多夹馅玉米饼。"
     },
     "relatedSlugs": [
+      "casa-del-escritor-salarrue",
+      "santuario-de-fatima-planes-de-renderos",
       "parque-natural-balboa",
       "panchimalco",
       "casa-cultura-panchimalco",
@@ -415,9 +417,9 @@
       "zh": "想再去一处景点，可接着去圣何塞公园。"
     },
     "background": {
-      "es": "Las atracciones familiares permiten alternar juegos y descansos cerca del centro.",
-      "en": "Family rides make it easy to alternate play and breaks near the city center.",
-      "zh": "这座市区游乐园适合亲子游，玩过几项设施后可以在园内休息。"
+      "es": "El antiguo Jardín Infantil pasó de la administración municipal a otros organismos públicos antes de incorporarse al ISTU en 2024. Los juegos actuales ocupan ese espacio recreativo histórico.",
+      "en": "The historic Children’s Garden passed from municipal administration to other public bodies before joining the ISTU in 2024. Today’s rides occupy the same recreation grounds.",
+      "zh": "儿童花园最早由市政管理，之后由其他公共机构接手，2024 年纳入萨尔瓦多旅游局管理。今天的游乐设施仍坐落在这处历史休闲场地内。"
     },
     "photoTip": {
       "es": "Elige juntos el primer juego y deja los demás para después de un descanso.",
@@ -466,7 +468,8 @@
       "es": "Haz una vuelta corta de reconocimiento antes de elegir qué juegos visitar.",
       "en": "Make a short orientation loop before choosing which rides to visit.",
       "zh": "先在园内走一小圈认路，再决定玩哪些设施。"
-    }
+    },
+    "historySource": "https://www.transparencia.gob.sv/institutions/istu/documents/534528/download#page=18"
   },
   {
     "slug": "parque-saburo-hirao",
@@ -505,9 +508,9 @@
       "zh": "想再去一处景点，可接着去萨尔瓦多军事历史博物馆。"
     },
     "background": {
-      "es": "Los jardines de San Jacinto permiten combinar paseo y una visita al museo de historia natural.",
-      "en": "The gardens in San Jacinto pair a walk with a natural history museum visit.",
-      "zh": "圣哈辛托的这座公园适合散步，也能顺访园内的自然历史博物馆。"
+      "es": "El parque lleva el nombre de Saburo Hirao por la donación que facilitó la creación de este jardín recreativo en San Jacinto. El museo de historia natural añade una visita bajo techo.",
+      "en": "The park is named for Saburo Hirao after a donation helped create this recreational garden in San Jacinto. The natural history museum adds an indoor visit.",
+      "zh": "这座圣哈辛托花园的建设得到捐助，并以平尾三郎命名。园内的自然历史博物馆适合另安排一段室内参观。"
     },
     "photoTip": {
       "es": "Reserva tiempo aparte para las salas del MUHNES.",
@@ -557,7 +560,8 @@
       "es": "Recorre primero los jardines y deja el museo para un segundo tramo según su horario.",
       "en": "Walk the gardens first, then visit the museum during its own opening hours.",
       "zh": "先走花园，再按博物馆的开放时段安排第二段。"
-    }
+    },
+    "historySource": "https://istu.gob.sv/parques-naturales/parque-natural-saburo-hirao/"
   },
   {
     "slug": "sala-de-exposiciones-san-jacinto",
@@ -572,7 +576,7 @@
     "kind": "culture",
     "minutes": "40–60",
     "source": "https://elsalvador.travel/esp/sitio_turistico/sala-de-exposiciones-san-jacinto/",
-    "practicalSource": "https://elsalvador.travel/esp/sitio_turistico/sala-de-exposiciones-san-jacinto/",
+    "practicalSource": "https://www.cultura.gob.sv/sala-de-exposiciones-san-jacinto/",
     "photo": "/nearby/sala-de-exposiciones-san-jacinto.webp",
     "photoSource": "https://www.cultura.gob.sv/wp-content/uploads/2021/11/N5A0542-1024x683.jpg",
     "description": {
@@ -606,9 +610,9 @@
       "zh": "看展时也留意建筑本身的门窗和空间布局。"
     },
     "entrance": {
-      "es": "Sala de Exposiciones San Jacinto, San Jacinto, San Salvador",
-      "en": "Sala de Exposiciones San Jacinto, San Jacinto, San Salvador",
-      "zh": "Sala de Exposiciones San Jacinto, San Jacinto, San Salvador"
+      "es": "10.ª Avenida Sur, final de calle México, antigua Casa Presidencial, barrio San Jacinto.",
+      "en": "10th Avenue South at the end of Calle México, former Presidential House, Barrio San Jacinto.",
+      "zh": "圣哈辛托街区，南第十大道与墨西哥街尽头，旧总统府内。"
     },
     "visitTip": {
       "es": "Alterna la lectura de las piezas con una mirada a la arquitectura del inmueble.",
@@ -649,7 +653,37 @@
       "en": "Read the exhibition program at the entrance and follow the gallery order indicated.",
       "zh": "进门先看展览安排，按场馆指示依次参观。"
     },
-    "mapQuery": "Sala de Exposiciones San Jacinto, ex Casa Presidencial, San Jacinto, San Salvador, El Salvador"
+    "mapQuery": "Sala de Exposiciones San Jacinto, ex Casa Presidencial, San Jacinto, San Salvador, El Salvador",
+    "hours": {
+      "es": "Miércoles a domingo, de 9:00 a 16:00.",
+      "en": "Wednesday to Sunday, 9 am to 4 pm.",
+      "zh": "周三至周日 09:00–16:00。"
+    },
+    "fees": {
+      "es": "Entrada gratuita.",
+      "en": "Free admission.",
+      "zh": "免费入场。"
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Dónde está la colección nacional?",
+          "answer": "En las salas de la antigua Casa Presidencial. Consulta al entrar cuáles albergan la colección y cuáles tienen exposiciones temporales."
+        }
+      ],
+      "en": [
+        {
+          "question": "Where do I find the national collection?",
+          "answer": "Inside the former Presidential House. At the entrance, ask which rooms hold the collection and which house temporary exhibitions."
+        }
+      ],
+      "zh": [
+        {
+          "question": "国家艺术收藏在哪里看？",
+          "answer": "展厅位于旧总统府内。进门可询问哪些房间展示国家藏品，哪些是临展。"
+        }
+      ]
+    }
   },
   {
     "slug": "museo-y-tienda-fernando-llort",
@@ -847,7 +881,7 @@
     "kind": "park",
     "minutes": "90–150",
     "source": "https://elsalvador.travel/esp/sitio_turistico/los-chorros/",
-    "practicalSource": "https://elsalvador.travel/esp/sitio_turistico/los-chorros/",
+    "practicalSource": "https://istu.gob.sv/blog/2026/01/02/tarifas-y-horarios-en-los-parques-recreativos/",
     "photo": "/nearby/los-chorros.webp",
     "photoSource": "https://elsalvadorinfo.net/wp-content/uploads/2025/04/Los-Chorros-Recreational-Park.jpg",
     "description": {
@@ -923,6 +957,11 @@
       "es": "Desde la entrada, localiza primero las zonas habilitadas y vuelve por el mismo camino seco.",
       "en": "From the entrance, locate the open areas and return along the same dry path.",
       "zh": "从入口先找到开放区域，沿原来的干燥步道返回。"
+    },
+    "hours": {
+      "es": "Todos los días, de 8:00 a 16:00 según el horario general del ISTU.",
+      "en": "Daily, 8 am to 4 pm on the ISTU’s standard schedule.",
+      "zh": "按萨尔瓦多旅游局的一般安排，每日 08:00–16:00。"
     }
   },
   {
@@ -3276,7 +3315,39 @@
           "zh": "圣十字教堂的石拱与祭坛雕刻屏饰"
         }
       }
-    ]
+    ],
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Desde dónde se aprecia la fachada completa?",
+          "answer": "Empieza desde la plaza. Retrocede hacia el borde del espacio abierto para incluir la portada y la parte superior en la foto."
+        },
+        {
+          "question": "¿Qué hago si hay una celebración?",
+          "answer": "Deja la visita interior para después y continúa mientras tanto hacia Calle Antigua o el mercado."
+        }
+      ],
+      "en": [
+        {
+          "question": "Where can I see the whole façade?",
+          "answer": "Start in the square. Step back toward the edge of the open space to bring the entrance and the upper façade into frame."
+        },
+        {
+          "question": "What if a service is taking place?",
+          "answer": "Save the interior for later and continue to Calle Antigua or the market in the meantime."
+        }
+      ],
+      "zh": [
+        {
+          "question": "在哪里能看全教堂立面？",
+          "answer": "从广场看起，退到开阔区边缘，可以把入口和立面上部一并拍进画面。"
+        },
+        {
+          "question": "遇到礼拜怎么办？",
+          "answer": "可先去安蒂瓜街或市立市场，等礼拜结束再回教堂看室内。"
+        }
+      ]
+    }
   },
   {
     "slug": "casa-taller-encuentros",
@@ -3472,7 +3543,27 @@
       "en": "Visit the rooms that are open before crossing to the studio, where arranging a visit is advisable.",
       "zh": "先看文化之家开放的展室，再过街去最好提前约好的工坊。"
     },
-    "mapQuery": "Casa de la Cultura y Convivencia de Panchimalco, Calle Antigua, Barrio San Esteban, Panchimalco, El Salvador"
+    "mapQuery": "Casa de la Cultura y Convivencia de Panchimalco, Calle Antigua, Barrio San Esteban, Panchimalco, El Salvador",
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Dónde empiezo si tengo poco tiempo?",
+          "answer": "Dedica el primer tramo a la pinacoteca Sergio Clará y a las fotos de la Feria de las Flores y las Palmas."
+        }
+      ],
+      "en": [
+        {
+          "question": "Where should I start on a short visit?",
+          "answer": "Start with the Sergio Clará gallery and the photographs of the Flowers and Palms fair."
+        }
+      ],
+      "zh": [
+        {
+          "question": "停留时间短，先看哪里？",
+          "answer": "先看塞尔希奥·克拉拉画廊与鲜花棕榈节照片。"
+        }
+      ]
+    }
   },
   {
     "slug": "parque-acuatico-jorge-mejia-vides",
@@ -3567,6 +3658,26 @@
       "es": "La ficha de la Universidad de El Salvador clasifica el recinto como privado. La información de acceso y piscinas se consulta en la entrada.",
       "en": "The University of El Salvador inventory lists the venue as private. Ask at the entrance about admission and pool access.",
       "zh": "萨尔瓦多大学的旅游资源调查将这里列为私人场所。入场与泳池开放安排可在入口询问。"
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Qué destino introduzco en el mapa?",
+          "answer": "Busca JR59+H6X Panchimalco, que sitúa el parque dentro del casco urbano."
+        }
+      ],
+      "en": [
+        {
+          "question": "What should I enter in the map?",
+          "answer": "Search for JR59+H6X Panchimalco to pinpoint the park within the town."
+        }
+      ],
+      "zh": [
+        {
+          "question": "地图里输入什么比较准确？",
+          "answer": "输入 JR59+H6X Panchimalco，可定位镇区内的水上公园。"
+        }
+      ]
     }
   },
   {
@@ -3665,6 +3776,294 @@
       "es": "El funcionamiento del mercado se regula mediante la ordenanza municipal de Panchimalco. La venta corresponde a cada puesto.",
       "en": "The market operates under Panchimalco’s municipal ordinance. Individual vendors handle their own sales.",
       "zh": "市场运营受潘奇马尔科市立市场条例规范，各摊位自行经营。"
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Qué llevo para una compra rápida?",
+          "answer": "Lleva billetes pequeños y una bolsa. Haz la vuelta por los puestos abiertos sin bloquear el paso."
+        }
+      ],
+      "en": [
+        {
+          "question": "What should I bring for a quick purchase?",
+          "answer": "Carry small bills and a bag. Walk past the stalls that are open and keep the aisles clear."
+        }
+      ],
+      "zh": [
+        {
+          "question": "想顺手买东西要带什么？",
+          "answer": "带小额纸钞和袋子，沿开放摊位走一圈，给通道留出空间。"
+        }
+      ]
     }
+  },
+  {
+    "slug": "casa-del-escritor-salarrue",
+    "localName": "Casa del Escritor y Museo Salarrué",
+    "name": {
+      "es": "Casa del Escritor y Museo Salarrué",
+      "en": "Writer’s House and Salarrué Museum",
+      "zh": "萨拉鲁埃故居博物馆"
+    },
+    "kind": "museum",
+    "minutes": "25–45",
+    "source": "https://www.cultura.gob.sv/la-casa-del-escritor-tiene-nuevo-rol/",
+    "practicalSource": "https://www.cultura.gob.sv/la-casa-del-escritor-tiene-nuevo-rol/",
+    "photoSource": "https://repositorio.ues.edu.sv/bitstreams/c4d4d04e-e90e-4cb4-bf65-206953650371/download#page=17",
+    "historySource": "https://www.cultura.gob.sv/la-casa-del-escritor-tiene-nuevo-rol/",
+    "mapQuery": "Casa del Escritor y Museo Salarrué, calle Balboa km 10, Los Planes de Renderos, El Salvador",
+    "description": {
+      "es": "La casa de Salarrué reúne libros, fotografías y recuerdos del escritor en el camino hacia Balboa.",
+      "en": "Salarrué’s former home brings together his books, photographs, and personal objects on the way to Balboa.",
+      "zh": "在去巴尔博亚公园的路上，走进作家萨拉鲁埃的故居，看他的书籍、照片与个人物件。"
+    },
+    "management": {
+      "es": "El Ministerio de Cultura, a través de la Dirección Nacional de Bibliotecas, Archivo y Publicaciones, presenta la oferta cultural de la Casa del Escritor.",
+      "en": "The Ministry of Culture presents the Writer’s House programs through the National Directorate of Libraries, Archives and Publications.",
+      "zh": "萨尔瓦多文化部通过国家图书馆、档案与出版主管部门安排故居文化活动。"
+    },
+    "managementSource": "https://www.cultura.gob.sv/la-casa-del-escritor-tiene-nuevo-rol/",
+    "background": {
+      "es": "El escritor Salvador Salazar Arrué, conocido como Salarrué, vivió en esta casa. Su uso cultural incluye lecturas, conversaciones y talleres de escritura.",
+      "en": "The Salvadoran writer Salvador Salazar Arrué, known as Salarrué, lived in this house. Its cultural program includes readings, talks, and writing workshops.",
+      "zh": "萨尔瓦多作家萨尔瓦多·萨拉萨尔·阿鲁埃以萨拉鲁埃为笔名，曾住在这里。故居也用于举办朗读、座谈和写作工坊。"
+    },
+    "arrival": {
+      "es": "En la calle a Balboa busca el kilómetro 10 y baja frente al santuario de Fátima. Cruza por un punto con buena visibilidad.",
+      "en": "On the road to Balboa, get off around kilometer 10 opposite the Fátima sanctuary. Cross where you have a clear view of traffic.",
+      "zh": "沿巴尔博亚方向的公路，在约 10 公里处、法蒂玛圣所对面下车，选能看清来车的位置过街。"
+    },
+    "entrance": {
+      "es": "Calle Balboa, km 10, frente al Santuario Nuestra Señora de Fátima.",
+      "en": "Calle Balboa, km 10, opposite the Our Lady of Fátima Sanctuary.",
+      "zh": "巴尔博亚公路 10 公里处，法蒂玛圣母圣所对面。"
+    },
+    "hours": {
+      "es": "Para una visita a las salas, consulta el calendario de atención del Ministerio de Cultura.",
+      "en": "Use the Ministry of Culture’s visitor schedule when planning a visit to the rooms.",
+      "zh": "参观室内展室前，可先查看文化部公布的访客安排。"
+    },
+    "fees": {
+      "es": "La entrada general figura como gratuita en la ficha del Ministerio de Cultura.",
+      "en": "The Ministry of Culture lists general admission as free.",
+      "zh": "萨尔瓦多文化部列出的一般入场费用为免费。"
+    },
+    "highlight": {
+      "es": "Busca las fotos familiares y compáralas con los objetos personales para situar los libros en la vida del escritor.",
+      "en": "Compare the family photographs with the personal objects to put the books in the context of the writer’s life.",
+      "zh": "对照家庭照片与个人物件，看看作家的作品与日常生活有什么联系。"
+    },
+    "observation": {
+      "es": "El patio documentado en la fotografía de archivo muestra la escala doméstica del inmueble. Dentro, la lectura de fotos, libros y recuerdos da sentido a cada sala.",
+      "en": "The courtyard in the archival photo shows the building’s domestic scale. Inside, photographs, books, and keepsakes give context to the rooms.",
+      "zh": "档案照里的庭院保留了住宅的尺度。走进室内，再通过照片、书籍与纪念物理解各展室的用途。"
+    },
+    "walk": {
+      "es": "Empieza con las salas abiertas, sigue hacia el patio y vuelve a la calle Balboa por el acceso principal.",
+      "en": "Start with the open rooms, continue toward the courtyard, then return to Calle Balboa through the main entrance.",
+      "zh": "从开放的展室看起，再到庭院，最后从主入口回巴尔博亚公路。"
+    },
+    "visitTip": {
+      "es": "Reserva tiempo aparte si vas a asistir a una lectura o a un taller.",
+      "en": "Set aside extra time if you are coming for a reading or workshop.",
+      "zh": "若要参加朗读会或工坊，另外预留活动时间。"
+    },
+    "photoTip": {
+      "es": "Encuadra el patio con un borde de la casa y pregunta al personal antes de fotografiar documentos dentro.",
+      "en": "Frame the courtyard with part of the house and ask staff before photographing documents indoors.",
+      "zh": "拍庭院时带上一段房屋边缘；在室内拍文件前，先问工作人员。"
+    },
+    "nextStop": {
+      "es": "Cruza hacia Fátima o sigue en vehículo hasta la entrada de Balboa.",
+      "en": "Cross to Fátima or continue by vehicle to the Balboa entrance.",
+      "zh": "可过街去法蒂玛圣所，或继续乘车去巴尔博亚公园入口。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿La casa y el santuario quedan juntos?",
+        "answer": "Están a lados opuestos de calle Balboa, a la altura del kilómetro 10."
+      },
+      "en": {
+        "question": "Are the house and sanctuary close together?",
+        "answer": "They are on opposite sides of Calle Balboa around kilometer 10."
+      },
+      "zh": {
+        "question": "故居与圣所离得近吗？",
+        "answer": "两处在巴尔博亚公路约 10 公里处隔路相望。"
+      }
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Cuánto tiempo necesito para ver las salas?",
+          "answer": "Reserva entre 25 y 45 minutos para fotos, libros y objetos. Los talleres requieren tiempo aparte."
+        },
+        {
+          "question": "¿Dónde comienza el recorrido?",
+          "answer": "Entra por la puerta de calle Balboa y pregunta qué salas forman parte del recorrido del día."
+        }
+      ],
+      "en": [
+        {
+          "question": "How long should I allow for the rooms?",
+          "answer": "Allow 25 to 45 minutes for the photographs, books, and objects. Budget extra time for a workshop."
+        },
+        {
+          "question": "Where does the visit begin?",
+          "answer": "Enter from Calle Balboa and ask which rooms are included in that day’s visit."
+        }
+      ],
+      "zh": [
+        {
+          "question": "看展室预留多久？",
+          "answer": "看照片、书籍与个人物件可留 25 至 45 分钟。工坊另留时间。"
+        },
+        {
+          "question": "从哪里开始参观？",
+          "answer": "从巴尔博亚公路的入口进，先问当天可以参观哪些房间。"
+        }
+      ]
+    },
+    "group": "panchimalco",
+    "area": "Los Planes de Renderos, San Salvador",
+    "photo": "/nearby/casa-del-escritor-salarrue.webp",
+    "relatedSlugs": [
+      "santuario-de-fatima-planes-de-renderos",
+      "parque-natural-balboa",
+      "mirador-los-planes-de-renderos",
+      "panchimalco"
+    ]
+  },
+  {
+    "slug": "santuario-de-fatima-planes-de-renderos",
+    "localName": "Santuario Nuestra Señora de Fátima",
+    "name": {
+      "es": "Santuario Nuestra Señora de Fátima",
+      "en": "Our Lady of Fátima Sanctuary",
+      "zh": "法蒂玛圣母圣所"
+    },
+    "kind": "church",
+    "minutes": "15–25",
+    "source": "https://parroquiasanantonioplanes.jimdofree.com/santuario/",
+    "managementSource": "https://parroquiasanantonioplanes.jimdofree.com/santuario/",
+    "practicalSource": "https://parroquiasanantonioplanes.jimdofree.com/santuario/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Santuario_de_Fatima.JPEG",
+    "mapQuery": "Santuario Nuestra Señora de Fátima, Calle Balboa km 10, Los Planes de Renderos, El Salvador",
+    "description": {
+      "es": "Santuario franciscano frente a la antigua casa de Salarrué, en el tramo de calle Balboa.",
+      "en": "A Franciscan sanctuary on Calle Balboa, opposite Salarrué’s former home.",
+      "zh": "巴尔博亚公路上的方济各会圣所，与萨拉鲁埃故居隔路相望。"
+    },
+    "management": {
+      "es": "La Parroquia San Antonio presenta este santuario, custodiado por los frailes franciscanos.",
+      "en": "San Antonio Parish provides information for the sanctuary, which is cared for by Franciscan friars.",
+      "zh": "圣安东尼堂区提供圣所的参观与礼拜资料，圣所由方济各会修士照管。"
+    },
+    "background": {
+      "es": "La parroquia fecha la consagración del santuario a Nuestra Señora de Fátima en 1938. El nombre local «Santuario de Fátima» identifica este templo en el camino a Balboa.",
+      "en": "The parish dates the sanctuary’s dedication to Our Lady of Fátima to 1938. Locally, the name Fátima Sanctuary identifies this church on the road to Balboa.",
+      "zh": "据堂区记载，圣所于 1938 年奉献给法蒂玛圣母。当地所说的「法蒂玛圣所」，就是去巴尔博亚公园路上的这座教堂。"
+    },
+    "arrival": {
+      "es": "Llega por calle Balboa y toma la Casa del Escritor, al otro lado de la vía, como referencia.",
+      "en": "Arrive via Calle Balboa and use the Writer’s House across the road as a landmark.",
+      "zh": "沿巴尔博亚公路抵达，可用马路对面的作家故居辨认位置。"
+    },
+    "entrance": {
+      "es": "Calle Balboa, km 10, frente a Casa del Escritor y Museo Salarrué.",
+      "en": "Calle Balboa, km 10, opposite the Writer’s House and Salarrué Museum.",
+      "zh": "巴尔博亚公路 10 公里处，萨拉鲁埃故居博物馆对面。"
+    },
+    "hours": {
+      "es": "La programación de culto y visitas se consulta con la parroquia, en el +503 2280-8224.",
+      "en": "Call the parish on +503 2280-8224 for worship and visiting times.",
+      "zh": "礼拜及参观时段可向堂区查询，电话 +503 2280-8224。"
+    },
+    "highlight": {
+      "es": "Desde el acceso observa el frente del templo y su relación con la pendiente de la calle.",
+      "en": "From the entrance, look back at the front of the church and how it sits on the sloping street.",
+      "zh": "在入口一带观察教堂正面与坡道的关系。"
+    },
+    "observation": {
+      "es": "Lee primero la fachada desde el exterior. Si las puertas están abiertas, recorre el eje de la nave con discreción y deja libre el paso hacia el altar.",
+      "en": "Take in the façade outside first. If the doors are open, follow the nave quietly and keep the aisle toward the altar clear.",
+      "zh": "先在外面看立面。当门开放时，可安静地沿中殿走一段，让出通往祭坛的通道。"
+    },
+    "walk": {
+      "es": "Haz una pausa ante la fachada y entra solo por los accesos abiertos al público. Regresa a calle Balboa por la entrada principal.",
+      "en": "Pause in front of the façade and use the entrances open to the public. Return to Calle Balboa through the main entrance.",
+      "zh": "先在正面停留，只从对公众开放的入口进入，最后从主入口回巴尔博亚公路。"
+    },
+    "visitTip": {
+      "es": "Deja el interior para un momento sin celebración si tu objetivo es observar la arquitectura.",
+      "en": "If you are coming to look at the architecture, choose a time outside services for the interior.",
+      "zh": "若主要想看建筑，可把室内参观安排在礼拜以外的时段。"
+    },
+    "photoTip": {
+      "es": "Toma la fachada desde un punto apartado del tráfico. Durante una celebración, guarda la cámara dentro del templo.",
+      "en": "Photograph the façade from a spot clear of traffic. During services, put your camera away inside.",
+      "zh": "在远离车流的位置拍教堂正面，礼拜进行时把相机收起来。"
+    },
+    "nextStop": {
+      "es": "Completa la parada con la Casa del Escritor al otro lado de la vía.",
+      "en": "Finish this stop at the Writer’s House across the road.",
+      "zh": "再到马路对面的作家故居，组成一站短游。"
+    },
+    "visitFaq": {
+      "es": {
+        "question": "¿Con quién consulto el horario?",
+        "answer": "La parroquia atiende en el +503 2280-8224. Pregunta por el acceso fuera de las celebraciones."
+      },
+      "en": {
+        "question": "Who can help with visiting times?",
+        "answer": "Call the parish on +503 2280-8224 and ask about entry outside services."
+      },
+      "zh": {
+        "question": "向哪里查询开放时间？",
+        "answer": "联系堂区 +503 2280-8224，可询问礼拜以外的进场时段。"
+      }
+    },
+    "extraFaq": {
+      "es": [
+        {
+          "question": "¿Se puede ver la fachada sin entrar?",
+          "answer": "Sí. La parada exterior funciona por sí sola y se enlaza con la Casa del Escritor."
+        },
+        {
+          "question": "¿Es el templo colonial de Panchimalco?",
+          "answer": "Este santuario está en Los Planes de Renderos. Para Santa Cruz de Roma, continúa hacia el casco urbano de Panchimalco."
+        }
+      ],
+      "en": [
+        {
+          "question": "Can I see the façade without going inside?",
+          "answer": "Yes. The exterior works as a short stop on its own and pairs with the Writer’s House."
+        },
+        {
+          "question": "Is it the colonial church in Panchimalco?",
+          "answer": "This sanctuary is in Los Planes de Renderos. Continue to central Panchimalco for Santa Cruz de Roma."
+        }
+      ],
+      "zh": [
+        {
+          "question": "不进教堂能看到立面吗？",
+          "answer": "可以。外观可单独作为短暂停留点，再接上作家故居。"
+        },
+        {
+          "question": "这里是潘奇马尔科的殖民时期教堂吗？",
+          "answer": "这座圣所在洛斯普拉内斯德伦德罗斯。要看圣十字教堂，继续去潘奇马尔科镇中心。"
+        }
+      ]
+    },
+    "group": "panchimalco",
+    "area": "Los Planes de Renderos, San Salvador",
+    "photo": "/nearby/santuario-de-fatima-planes-de-renderos.webp",
+    "relatedSlugs": [
+      "casa-del-escritor-salarrue",
+      "parque-natural-balboa",
+      "mirador-los-planes-de-renderos",
+      "panchimalco"
+    ]
   }
 ]

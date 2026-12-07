@@ -2,7 +2,7 @@ export const labels = {
   en: {
     title: 'Places to visit near Devil’s Gate', intro: 'Start with the hill country around Panchimalco, then choose a walk through San Salvador or a separate day trip.',
     home: 'Devil’s Gate guide', directory: 'All nearby places', map: 'Open in Google Maps', reviews: 'Visitor reviews', readReviews: 'Read reviews for this place on Google Maps',
-    about: 'About', operator: 'Management and visitor information', operatorDetails: 'For local access and management arrangements, see the visitor information below.', namedMap: 'Open {name} in Google Maps', routeQuestion: 'What order should I visit in?', gallery: 'On-site photographs', background: 'History and details to look for', basics: 'Practical information', location: 'Entrance or area', localName: 'Local name', type: 'Type',
+    about: 'About', operator: 'Management and visitor information', operatorDetails: 'For local access and management arrangements, see the visitor information below.', namedMap: 'Open {name} in Google Maps', routeQuestion: 'What order should I visit in?', gallery: 'On-site photographs', background: 'History and details to look for', basics: 'Practical information', location: 'Entrance or area', localName: 'Local name', type: 'Type', area: 'Town or area', country: 'Country', ratings: 'Google Maps ratings and reviews',
     hours: 'Opening hours', admission: 'Admission', transport: 'Getting there', route: 'How to explore', photo: 'Photo stop', photoSource: 'Photo source', plan: 'Plan the visit',
     explore: "Explore", tips: "Visit tips", highlights: "Highlights", notices: "Things to know", lodging: "Where to stay", directions: "Address and map", duration: "Suggested visit length", minuteUnit: "min", howLong: "How much time should I allow?", howToPlan: "What will make the visit easier?",
     faq: 'Frequently asked questions', source: 'Visitor information', related: 'More places in this area',
@@ -17,7 +17,7 @@ export const labels = {
   es: {
     title: 'Lugares que visitar cerca de la Puerta del Diablo', intro: 'Empieza por las alturas de Panchimalco y sigue con un paseo por San Salvador o una excursión aparte.',
     home: 'Guía de la Puerta del Diablo', directory: 'Todos los lugares cercanos', map: 'Abrir en Google Maps', reviews: 'Opiniones de visitantes', readReviews: 'Lee las opiniones de este lugar en Google Maps',
-    about: 'Acerca de', operator: 'Gestión e información para visitantes', operatorDetails: 'Para conocer las condiciones de acceso y la gestión del lugar, consulta la información de visita.', namedMap: 'Abrir {name} en Google Maps', routeQuestion: '¿Qué recorrido conviene hacer?', gallery: 'Fotos del lugar', background: 'Historia y detalles para observar', basics: 'Información práctica', location: 'Entrada o sector', localName: 'Nombre local', type: 'Tipo',
+    about: 'Acerca de', operator: 'Gestión e información para visitantes', operatorDetails: 'Para conocer las condiciones de acceso y la gestión del lugar, consulta la información de visita.', namedMap: 'Abrir {name} en Google Maps', routeQuestion: '¿Qué recorrido conviene hacer?', gallery: 'Fotos del lugar', background: 'Historia y detalles para observar', basics: 'Información práctica', location: 'Entrada o sector', localName: 'Nombre local', type: 'Tipo', area: 'Municipio o sector', country: 'País', ratings: 'Valoraciones y opiniones en Google Maps',
     hours: 'Horario de visita', admission: 'Entrada', transport: 'Cómo llegar', route: 'Cómo recorrer el lugar', photo: 'Punto para fotos', photoSource: 'Origen de la foto', plan: 'Organiza tu visita',
     explore: "Explora el lugar", tips: "Consejos de visita", highlights: "Qué destaca", notices: "Antes de ir", lodging: "Dónde alojarte", directions: "Dirección y mapa", duration: "Tiempo sugerido", minuteUnit: "min", howLong: "¿Cuánto tiempo conviene reservar?", howToPlan: "¿Cómo organizo mejor la visita?",
     faq: 'Preguntas frecuentes', source: 'Información para visitantes', related: 'Más lugares en esta zona',
@@ -32,7 +32,7 @@ export const labels = {
   zh: {
     title: '魔鬼之门周边景点', intro: '先游览潘奇马尔科山区，再选一段圣萨尔瓦多市区步行路线，或另留时间去郊外。',
     home: '魔鬼之门游览指南', directory: '全部周边景点', map: '在 Google 地图中打开', reviews: '游客评价', readReviews: '查看该景点的 Google 地图评价',
-    about: '关于', operator: '管理主体与参观信息', operatorDetails: '现场管理与开放安排可通过下方参观资料查询。', namedMap: '在 Google 地图打开{name}', routeQuestion: '到达后怎样安排游览顺序？', gallery: '景点实景照片', background: '历史背景与观察重点', basics: '基础信息', location: '入口或所在区域', localName: '当地名称', type: '景点类型',
+    about: '关于', operator: '管理主体与参观信息', operatorDetails: '现场管理与开放安排可通过下方参观资料查询。', namedMap: '在 Google 地图打开{name}', routeQuestion: '到达后怎样安排游览顺序？', gallery: '景点实景照片', background: '历史背景与观察重点', basics: '基础信息', location: '入口或所在区域', localName: '当地名称', type: '景点类型', area: '所在城镇或地区', country: '国家', ratings: '查看 Google 地图评分与评价',
     hours: '开放时间', admission: '门票与费用', transport: '交通方式', route: '游览路线', photo: '拍照机位', photoSource: '照片出处', plan: '行程与住宿',
     explore: "探索景点", tips: "游览建议", highlights: "景区特色", notices: "游览须知", lodging: "住宿建议", directions: "交通指南", duration: "建议停留时间", minuteUnit: "分钟", howLong: "这里建议预留多久？", howToPlan: "怎样安排游览更顺路？",
     faq: '常见问题', source: '游览信息', related: '同一区域更多景点',

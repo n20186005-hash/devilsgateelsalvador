@@ -34,6 +34,7 @@ export type Place = {
   management?: Localized;
   managementSource?: string;
   relatedSlugs?: string[];
+  extraFaq?: Record<SiteLocale, { question: string; answer: string }[]>;
   visitFaq: Record<SiteLocale, { question: string; answer: string }>;
 };
 export const places: Place[] = [...placesData, ...expansion] as Place[];

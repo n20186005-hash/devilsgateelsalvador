@@ -4,6 +4,8 @@ import { labels } from '@/lib/nearby-labels';
 import type { SiteLocale } from '@/lib/site';
 
 const routeSlugs = [
+  'casa-del-escritor-salarrue',
+  'santuario-de-fatima-planes-de-renderos',
   'parque-natural-balboa',
   'iglesia-santa-cruz-de-roma',
   'mercado-municipal-panchimalco',

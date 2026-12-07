@@ -80,6 +80,7 @@ export default async function NearbyPlacePage({ params }: Props) {
     [t.howLong, duration],
     [t.howToPlan, place.visitTip[locale]],
     ...(place.walk ? [[t.routeQuestion, place.walk[locale]]] : []),
+    ...(place.extraFaq?.[locale] ?? []).map(({ question, answer }) => [question, answer]),
   ];
 
   return (
@@ -96,7 +97,7 @@ export default async function NearbyPlacePage({ params }: Props) {
             <p className="mt-4">{hours}</p>
             <div className="flex flex-wrap gap-x-5 gap-y-2 mt-4">
               <a href={map} className="underline">{mapLabel}</a>
-              <a href={map} className="underline">{t.reviews}</a>
+              <a href={map} className="underline">{t.ratings}</a>
             </div>
           </div>
         </div>
@@ -119,6 +120,8 @@ export default async function NearbyPlacePage({ params }: Props) {
                 {[
                   [t.localName, place.localName],
                   [t.type, t[place.kind]],
+                  [t.area, place.area],
+                  [t.country, locale === 'zh' ? '萨尔瓦多' : 'El Salvador'],
                   [t.location, place.entrance[locale]],
                   ...(management ? [[t.operator, management]] : []),
                   [t.duration, duration],
@@ -140,7 +143,7 @@ export default async function NearbyPlacePage({ params }: Props) {
               <p>{fees}</p>
               {place.practicalSource && <p><a href={place.practicalSource} className="underline">{t.source}</a></p>}
             </Section>
-            <Section title={t.transport}><p>{place.arrival[locale]}</p></Section>
+            <Section title={t.transport}><p>{place.arrival[locale]}</p><p><a href={map} className="underline">{mapLabel}</a></p></Section>
             {place.observation && place.background[locale] !== description && (
               <Section title={t.background}>
                 <p>{place.observation[locale]}</p>
