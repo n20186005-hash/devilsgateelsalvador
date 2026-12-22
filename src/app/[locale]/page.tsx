@@ -14,6 +14,7 @@ import RouteSection from '@/components/RouteSection';
 import HoursSection from '@/components/HoursSection';
 import WeatherSection from '@/components/WeatherSection';
 import TicketsSection from '@/components/TicketsSection';
+import OptionalTour from '@/components/OptionalTour';
 import TransportSection from '@/components/TransportSection';
 import Gallery from '@/components/Gallery';
 import Reviews from '@/components/Reviews';
@@ -111,6 +112,7 @@ export default async function HomePage({
         <BasicInfo />
         <HoursSection />
         <TicketsSection />
+        {locale === 'es' && <OptionalTour />}
         <TransportSection />
         <NearbySection />
         <FacilitiesSection />
