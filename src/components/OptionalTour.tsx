@@ -1,8 +1,8 @@
-// Public build-time URL supplied by the official affiliate link builder.
-// An absent or invalid URL keeps this optional offer hidden.
+// Official public affiliate link; a valid explicit build-time override may be supplied.
+const defaultAffiliateUrl = 'https://www.viator.com/es-ES/tours/San-Salvador/Colonial-Towns-Ruta-de-los-Panchos/d5585-15237P12?pid=P00339361&mcid=42383&medium=link&campaign=devils-gate-panchimalco';
+
 function affiliateUrl(): string | null {
-  const value = process.env.NEXT_PUBLIC_VIATOR_DEVILS_GATE_URL?.trim();
-  if (!value) return null;
+  const value = process.env.NEXT_PUBLIC_VIATOR_DEVILS_GATE_URL?.trim() || defaultAffiliateUrl;
   try {
     const url = new URL(value);
     return url.protocol === 'https:' && !url.username && !url.password ? url.href : null;
